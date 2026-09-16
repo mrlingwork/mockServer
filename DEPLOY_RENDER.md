@@ -1,9 +1,8 @@
 # Render 免费层部署指南（当前推荐方案）
 
 > 背景：Hugging Face Spaces 自 2026 年起创建 Docker/Gradio Space 需要 PRO 付费订阅，
-> 免费仅剩 Static Spaces（只能托管静态页面，无法运行 Python 服务），故放弃 HF 方案
-> （原 `DEPLOY_HF.md` 已归档仅作参考）。改用 **Render.com 免费层**：免信用卡、支持 Docker、
-> 自动 HTTPS、送 `*.onrender.com` 固定域名。
+> 免费仅剩 Static Spaces（只能托管静态页面，无法运行 Python 服务），故放弃 HF 方案。
+> 改用 **Render.com 免费层**：免信用卡、支持 Docker、自动 HTTPS、送 `*.onrender.com` 固定域名。
 
 ## 一、Render 免费层关键事实（2026-09 核实）
 
@@ -15,30 +14,42 @@
 | **休眠策略** | **15 分钟无请求自动休眠，下次请求冷启动约 50~60 秒** |
 | 域名 | `https://<服务名>.onrender.com` 固定不变，自动 HTTPS |
 | 持久化 | 文件系统**临时**（重启/重新部署后运行时改动丢失，以仓库内报文为准） |
-| 部署方式 | 连接 GitHub 仓库自动构建部署；无 GitHub 也可用 Render 镜像/CLI，但推荐 GitHub |
+| 部署方式 | ① 连 GitHub/GitLab/Bitbucket 账号（可读私有仓库、push 自动部署）；② **Public Git Repository** 填公开仓库 URL（无需绑定账号，**但不支持自动部署**）；③ 预构建 Docker 镜像 |
 
 ## 二、部署步骤（约 10 分钟）
 
-### 1. 代码推到 GitHub
-GitHub 上新建**私有仓库**（Private 即可，Render 有权限读取），推送本项目：
+### 1. 代码放到 Git 仓库
+本项目代码已托管在 **Gitee**：`https://gitee.com/linglei/mock-server.git`（默认分支 `master`），无需重建仓库。若需在别处另建：
 
 ```bash
-cd qcc-mock-server
-git init   # 若已有 .git 可跳过
-git add .
-git commit -m "deploy qcc-mock-server to render"
-git remote add origin https://github.com/<你的用户名>/<仓库名>.git
+git remote add origin <你的仓库地址>
 git push -u origin master
 ```
 
+**Render 拉代码的三条路径**（对应上面「部署方式」①②③，按你的仓库平台选）：
+
+| 路径 | 适用 | 自动部署 |
+|---|---|---|
+| Git Provider 账号连接 | GitHub / GitLab / Bitbucket（公开或私有） | ✅ push 即自动重新部署 |
+| **Public Git Repository** | 任何**公开**仓库，填 URL 即可。Gitee 走这条 | ❌ 需在面板手动 **Manual Deploy** |
+| Existing Image | 已构建好镜像 | — |
+
+> Gitee 用户注意：Render 的 Git Provider 授权**只支持 GitHub/GitLab/Bitbucket**，所以
+> ① Gitee 公开仓库 → 用 **Public Git Repository** 填 `https://gitee.com/linglei/mock-server.git`；
+> ② Gitee 私有仓库目前无法直连（Render 不持有 Gitee 凭据，Public URL 方式也读不到私有库）——
+> 这也是本仓库当前保持公开的原因之一。若希望「私有仓库 + 自动部署」，需把代码镜像一份到 GitHub。
+
 > 分支名以仓库实际默认分支为准：本项目当前为 `master`（Gitee 仓库默认分支）。若你的仓库默认是 `main`，把上面最后一行换成 `git push -u origin main`，并在 Render 创建服务时把 **Branch** 选成对应分支。
 
-`.gitignore` 已排除 `.workbuddy/`、`*.bak` 等敏感/缓存文件，可直接推。
+`.gitignore` 已排除 `.workbuddy/`、`*.bak`、`logs/`、`certs/` 等敏感/缓存文件，可直接推。
 
 ### 2. Render 创建 Web Service
-1. 注册/登录 [render.com](https://render.com)（可用 GitHub 账号直接登录）。
+1. 注册/登录 [render.com](https://render.com)（可用 GitHub/Google/邮箱注册，**不需要信用卡**）。
 2. Dashboard → **New +** → **Web Service**。
-3. 选择刚推送的 GitHub 仓库（首次需授权 Render 访问）。
+3. 选择代码来源：
+   - 用 **Public Git Repository** → 填 `https://gitee.com/linglei/mock-server.git` → Connect；
+   - 或先用 **Git Provider** 连接 GitHub 账号再选仓库（支持自动部署）。
+   注意把 **Branch** 选为 `master`。
 4. 配置：
    - **Name**：`qcc-mock-server`（决定公网域名）
    - **Region**：Singapore（离国内最近，延迟最低）
@@ -78,8 +89,9 @@ git push -u origin master
 2. **认证**：`config/sources/qcc.json` 的 `auth.type` 若为 `none`，业务接口完全裸奔（联调方便但有滥用风险）。建议：
    - 恢复 `"type": "qcc"` 并更换默认 secretKey；或
    - 用环境变量 `QCCMOCK_SECRET_KEY` / `QCCMOCK_APP_KEY` 在 Render 面板注入真实凭据（配置文件保持占位值，**凭据不进仓库**）。
-3. **仓库可见性**：GitHub 仓库选 Private；Render 服务本身不公开代码。
-4. **HTTPS**：Render 自动提供 HTTPS，Basic 凭据以密文传输；请勿在纯 HTTP 环境使用 Basic 认证。
+3. **仓库可见性**：用 **Public Git Repository** 方式部署的前提就是**仓库公开**（这正是 Render 无需凭据即可拉取的代价）——任何人都能看到仓库内容，包括 `responses/` 下全部报文。若报文含真实企业/个人信息，请改为「GitHub 私有仓库 + Git Provider」方式，或先脱敏再公开。Render 服务本身不公开代码。
+4. **改动代码后的重新部署**：Public Git Repository 方式**没有自动部署**，push 完需回 Render 面板点 **Manual Deploy → Deploy latest commit**；只有 Git Provider 方式才能 push 即自动部署。
+5. **HTTPS**：Render 自动提供 HTTPS，Basic 凭据以密文传输；请勿在纯 HTTP 环境使用 Basic 认证。
 
 ## 四、冷启动说明与应对
 
