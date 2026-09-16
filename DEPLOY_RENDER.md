@@ -28,8 +28,10 @@ git init   # 若已有 .git 可跳过
 git add .
 git commit -m "deploy qcc-mock-server to render"
 git remote add origin https://github.com/<你的用户名>/<仓库名>.git
-git push -u origin main
+git push -u origin master
 ```
+
+> 分支名以仓库实际默认分支为准：本项目当前为 `master`（Gitee 仓库默认分支）。若你的仓库默认是 `main`，把上面最后一行换成 `git push -u origin main`，并在 Render 创建服务时把 **Branch** 选成对应分支。
 
 `.gitignore` 已排除 `.workbuddy/`、`*.bak` 等敏感/缓存文件，可直接推。
 
