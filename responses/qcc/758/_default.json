@@ -1,0 +1,33 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 99
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "68d0c45d6ce6115c340e31674b45cd62",
+        "CaseNo": "（2018）浙1082执2303号",
+        "Court": "临海市人民法院",
+        "EndDate": "2019-07-25",
+        "LianDate": "2018-07-03",
+        "ExecuteSubject": "1000000",
+        "UnperformedAmt": "562781"
+      },
+      {
+        "Id": "f0a872a32391a3e76ba1bb5867a846b3",
+        "CaseNo": "（2019）浙1082执1025号",
+        "Court": "临海市人民法院",
+        "EndDate": "2019-07-24",
+        "LianDate": "2019-02-26",
+        "ExecuteSubject": "55000",
+        "UnperformedAmt": "55000"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "ENDEXECUTECASECHECK2020071618302760849972"
+}

@@ -1,0 +1,56 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "COURTANNOCHECK2022112918462257690214",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 1864
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "47cf75xxxxxxxxxxx6d8d0d2",
+        "CaseNo": "（2022）xxxxxxxxxxxxx号",
+        "CaseReason": "侵害作品信息网络传播权纠纷",
+        "Court": "江苏省苏州市虎丘区人民法院",
+        "CourtTime": "2023-01-09 13:45:00",
+        "PartyList": [
+          {
+            "Name": "xxxxxxxxxxxxxxxx股份有限公司",
+            "RoleType": "2",
+            "Keyno": "xxxxxxxxxxxxxxxc1ebb6c9846"
+          },
+          {
+            "Name": "xxxxxxxxxxxxxxxxx有限公司",
+            "RoleType": "1",
+            "Keyno": "9493xxxxxxxxxxxxxxxxeddbdeb"
+          }
+        ],
+        "RoleList": [
+          {
+            "RoleType": "0",
+            "RoleName": "原告",
+            "RoleItemList": [
+              {
+                "KeyNo": "xxxxxxxxxxxxxb6c9846",
+                "Name": "xxxxxxxxxxxxx股份有限公司"
+              }
+            ]
+          },
+          {
+            "RoleType": "1",
+            "RoleName": "被告",
+            "RoleItemList": [
+              {
+                "KeyNo": "9xxxxxxxxxxxxx39eddbdeb",
+                "Name": "xxxxxxxxxxxxx有限公司"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ADMINLICENSECHECK2024062410364448535166",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 17
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "4a5siy9mr9jbji3jixxxxaivbpbikrbhm",
+        "Source": "苏州工业园区规划建设委员会",
+        "LicenseNo": "苏园规建消审字﹝2023﹞第xxxx号",
+        "LicenseName": "特殊建设工程消防设计审查意见书",
+        "ValidityFrom": "2023-05-12",
+        "ValidityTo": "2099-12-31",
+        "LicensOffice": "苏州工业园区规划建设委员会",
+        "LicensContent": "xxxxxxx地块（1#研发总部大楼）苏州企查查总部办公室装修项目（设计变更）",
+        "DocumentNo": "苏园规建消审字﹝2023﹞第xxxx号",
+        "PermissionNo": "苏园规建消审字【2023】第xxxx号"
+      }
+    ]
+  }
+}

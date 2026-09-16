@@ -1,0 +1,59 @@
+{
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "TaskNo": "310000201904161023",
+        "TaskName": "2019年上海市市场监管局餐饮服务监督检查（餐饮企业等）",
+        "CheckOrg": "陆家嘴市场监管所",
+        "CompleteDate": "2019-10-17",
+        "CheckDetailList": [
+          {
+            "Item": "自媒体广告内容的检查",
+            "Result": "未发现问题"
+          },
+          {
+            "Item": "原料控制（含食品添加剂）情况的检查",
+            "Result": "未发现问题"
+          },
+          {
+            "Item": "食品经营许可情况的检查",
+            "Result": "未发现问题"
+          },
+          {
+            "Item": "食品安全管理情况的检查",
+            "Result": "未发现问题"
+          },
+          {
+            "Item": "人员管理情况的检查",
+            "Result": "未发现问题"
+          },
+          {
+            "Item": "加工制作过程的检查",
+            "Result": "未发现问题"
+          },
+          {
+            "Item": "供餐、用餐与配送情况的检查",
+            "Result": "未发现问题"
+          },
+          {
+            "Item": "场所和设施清洁维护情况的检查",
+            "Result": "未发现问题"
+          },
+          {
+            "Item": "餐饮具清洗消毒情况的检查",
+            "Result": "未发现问题"
+          }
+        ]
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "DOUBLERANDOMCHECK2021042917113336503875"
+}

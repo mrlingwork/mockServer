@@ -1,0 +1,30 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "PERSONSEFREEZECHECK2025031415021261794698",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "19pk5yp9irm3mikj9erelikhs5iv35smp3",
+        "ExecuteName": "xxx",
+        "ExecuteKeyNo": "p99liy393pe5mhsjiramaajvha3ivh59mj",
+        "EquityAmount": "92071.428572万元人民币",
+        "ExecuteCourt": "山西省临汾市中级人民法院",
+        "ExecutionNoticeNum": "（2023）晋xx执xxx号",
+        "Status": "股权冻结|冻结",
+        "FreezeStartDate": "2023-11-28",
+        "FreezeEndDate": "2026-11-27",
+        "RelatedInfo": {
+          "KeyNo": "99sesyv35kmvpvbjpesv5jsl9kjmkiphpk",
+          "Name": "xxxx（北京）有限公司"
+        }
+      }
+    ]
+  }
+}

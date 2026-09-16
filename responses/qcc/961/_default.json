@@ -1,0 +1,25 @@
+{
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "OperateFlag": "1",
+      "OperateDetail": {
+        "TMFLag": "1",
+        "OpusCopyFlag": "1",
+        "CertFlag": "1",
+        "WebSiteFlag": "1",
+        "TaxCreFlag": "1",
+        "TenderFlag": "1",
+        "RecruitFlag": "1",
+        "CreRatingFlag": "0",
+        "ImpExFlag": "0",
+        "AdLicFlag": "0",
+        "TaxPayerFlag": "0",
+        "DobCheckFlag": "0"
+      }
+    }
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "BUSINESSREALTRACECHECK2021060717134767995777"
+}

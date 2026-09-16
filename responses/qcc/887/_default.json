@@ -1,0 +1,48 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 1763
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "xxxxxxxxxxxx",
+        "CaseName": "xxxxxxxxxx",
+        "CaseReason": "信用卡纠纷",
+        "CaseNo": "xxxxxxxxxxxx号",
+        "Amount": "19622.41",
+        "IsProsecutor": "true",
+        "IsDefendant": "false",
+        "JudgeResult": "xxxxxxxxxxxxxxxxxxxxxxxx",
+        "JudgeDate": "2021-08-24",
+        "PublishDate": "2021-10-13",
+        "PartyList": [
+          {
+            "Name": "xxxxxxxxx",
+            "RoleType": "原告",
+            "Keyno": "xxxxxxxxxxxxxx",
+            "Statement": "对方撤诉"
+          },
+          {
+            "Name": "xxxxxxxxxxxx",
+            "RoleType": "代理律师",
+            "Keyno": "xxxxxxxxxxx",
+            "Statement": ""
+          },
+          {
+            "Name": "xxxxxxxx",
+            "RoleType": "被告",
+            "Keyno": "",
+            "Statement": ""
+          }
+        ],
+        "CaseType": "ms"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "JUDGMENTDOCCHECK2021101810051052195642"
+}

@@ -1,0 +1,20 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HKANNOUNCEMENTLIST2025020715273925085469",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": [
+    {
+      "DocNumber": "2310xxxx854",
+      "Title": "(英)表格ＮＡＲ１ - 周年申报表",
+      "Type": "周年申报表",
+      "Year": "2024",
+      "Date": "2024-05-10",
+      "ViewStatus": "1"
+    }
+  ]
+}

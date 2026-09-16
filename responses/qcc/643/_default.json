@@ -1,0 +1,150 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ACTUALCONTROL2022061615195677983235",
+  "Result": {
+    "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "CompanyName": "xxxxxxxxxxxxxxxxxxxxxxx",
+    "UpdateTime": "2022-06-16 09:02:24",
+    "ControllerData": {
+      "KeyNo": "xxxxxxxxxxxxxxxxxxxxxx",
+      "Name": "xxx",
+      "Percent": "",
+      "PercentTotal": "50.938%",
+      "Level": "1,2,2",
+      "PathCount": "3",
+      "Paths": [
+        [
+          {
+            "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxxx",
+            "Name": "xxx",
+            "Percent": "37.4829%",
+            "PercentTotal": "37.4829%",
+            "Level": "1"
+          }
+        ],
+        [
+          {
+            "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "Name": "xxxxxxxxxxxxxxxxxxxxxx",
+            "Percent": "11.6168%",
+            "PercentTotal": "11.6168%",
+            "Level": "1"
+          },
+          {
+            "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "Name": "xxx",
+            "Percent": "90%",
+            "PercentTotal": "10.4551%",
+            "Level": "2"
+          }
+        ],
+        [
+          {
+            "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "Name": "xxxxxxxxxxxxxxxxxxxxx",
+            "Percent": "6%",
+            "PercentTotal": "6%",
+            "Level": "1"
+          },
+          {
+            "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxxxxx",
+            "Name": "xxx",
+            "Percent": "50%",
+            "PercentTotal": "3%",
+            "Level": "2"
+          }
+        ]
+      ],
+      "ControlPercent": "55.0997%"
+    },
+    "ActualControl": {
+      "PersonList": [
+        {
+          "Org": 2,
+          "Name": "xxx",
+          "KeyNo": "xxxxxxxx",
+          "PercentTotal": "3%"
+        }
+      ],
+      "StockPercent": ""
+    },
+    "ControllerDataList": [
+      {
+        "KeyNo": "xxxxxxxxxxxxxxxxxxx",
+        "Name": "xxxxxxxxxxxxxxxxxxxxxxx",
+        "IsActual": "0",
+        "JudgeReason": "企业控制权最大；最终受益股份最高（最终受益股份14.428%）",
+        "ConInfo": {
+          "VotePercent": "45.52%",
+          "PathInfoList": [
+            {
+              "PercentTotal": "0%",
+              "PathList": [
+                {
+                  "Name": "xxxxxxxxxxxx",
+                  "Level": "1",
+                  "Percent": "1.21%"
+                },
+                {
+                  "Name": "xxxxxxxxxxxxxxxxx",
+                  "Level": "2",
+                  "Percent": "100%"
+                },
+                {
+                  "Name": "xxxxxxxxxxxxxxxxxxx",
+                  "Level": "3",
+                  "Percent": "95%"
+                },
+                {
+                  "Name": "xxxxxxxxxxxxxxx",
+                  "Level": "4",
+                  "Percent": "5%"
+                },
+                {
+                  "Name": "xxxxxxxxxxxxxxx",
+                  "Level": "5",
+                  "Percent": "3.7039%"
+                },
+                {
+                  "Name": "xxxxxxxxxxxxxxxxxxxx",
+                  "Level": "6",
+                  "Percent": "18.08%"
+                },
+                {
+                  "Name": "xxxxxxxxxxxxxxxxxxxxxxx",
+                  "Level": "7",
+                  "Percent": "3.3784%"
+                },
+                {
+                  "Name": "xxxxxxxxxxxxxx",
+                  "Level": "8",
+                  "Percent": "50%"
+                },
+                {
+                  "Name": "xxxxxxxxxxxxxxxxxxxxxx",
+                  "Level": "9",
+                  "Percent": "100%"
+                },
+                {
+                  "Name": "xxxxxxxxxxxxxxxxxxxxx",
+                  "Level": "10",
+                  "Percent": "32.53%"
+                }
+              ]
+            }
+          ]
+        },
+        "StockInfo": null
+      },
+      {
+        "KeyNo": "xxxxxxxxxxxxxxxxx",
+        "Name": "xx",
+        "IsActual": "0",
+        "JudgeReason": "担任董事长,董事",
+        "ConInfo": null,
+        "StockInfo": null
+      }
+    ]
+  }
+}

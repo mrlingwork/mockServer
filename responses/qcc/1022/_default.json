@@ -1,0 +1,23 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HISTORYTAXOWENOTICECHECK2022050916563519925965",
+  "Paging": {
+    "PageSize": 11,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "xxxxxxxxxxxxxxxxxx",
+        "Title": "营业税、城市维护建设税、房产税、印花税、城镇土地使用税、土地增值税",
+        "Amount": "14224001.53",
+        "NewAmount": "60994.56",
+        "PublishDate": "2020-10-23",
+        "IssuedBy": "国家税务总局佛山市税务局"
+      }
+    ]
+  }
+}

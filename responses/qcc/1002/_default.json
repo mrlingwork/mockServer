@@ -1,0 +1,104 @@
+{
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "SubjectList": [
+          {
+            "NodeId": "157993950",
+            "KeyNo": "xxxxxxxx",
+            "Name": "xxxxx"
+          },
+          {
+            "NodeId": "78771175",
+            "KeyNo": "xxxxxx",
+            "Name": "xxxxx"
+          },
+          {
+            "NodeId": "56418931",
+            "KeyNo": "xxxxx",
+            "Name": "xxxxx"
+          }
+        ],
+        "RelationList": [
+          {
+            "StartNodeId": "157993950",
+            "EndNodeId": "56418931",
+            "PropertyList": [
+              {
+                "Type": "EMPLOY",
+                "LabelText": "经理,执行董事"
+              },
+              {
+                "Type": "LEGAL",
+                "LabelText": "法定代表人"
+              },
+              {
+                "Type": "INVEST",
+                "LabelText": "投资90%"
+              }
+            ]
+          },
+          {
+            "StartNodeId": "157993950",
+            "EndNodeId": "78771175",
+            "PropertyList": [
+              {
+                "Type": "HISEMPLOY",
+                "LabelText": "历史董事长"
+              },
+              {
+                "Type": "HISLEGAL",
+                "LabelText": "历史法定代表人"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "SubjectList": [
+          {
+            "NodeId": "78771175",
+            "KeyNo": "xxxxx",
+            "Name": "xxxxx"
+          },
+          {
+            "NodeId": "230909517",
+            "KeyNo": "xxxxxxx",
+            "Name": "xxxx"
+          },
+          {
+            "NodeId": "56418931",
+            "KeyNo": "xxxxxx",
+            "Name": "xxxxxx"
+          }
+        ],
+        "RelationList": [
+          {
+            "StartNodeId": "230909517",
+            "EndNodeId": "56418931",
+            "PropertyList": [
+              {
+                "Type": "INVEST",
+                "LabelText": "投资10%"
+              }
+            ]
+          },
+          {
+            "StartNodeId": "230909517",
+            "EndNodeId": "78771175",
+            "PropertyList": [
+              {
+                "Type": "HISEMPLOY",
+                "LabelText": "历史监事会主席"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ECIRELATIONSHIPS2022011914180811792160"
+}

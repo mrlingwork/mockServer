@@ -1,0 +1,26 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "IPOANNOUNCEMENT2023060815480717386096",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 1979
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "CompanyName": "xxxxxxx有限公司",
+        "KeyNo": "xxxxxxxxxxxxxx525d8cf0cb",
+        "ShortName": "xxxxx",
+        "StockCode": "xxxx33",
+        "Title": "2022年年度利润分配实施公告",
+        "PublishDate": "2023-05-25",
+        "Category": "权益分派",
+        "AttachedUrl": "http://qccdata.qichacha.com/ReportData/PDF/xxxxxxxxxxxxx.pdf",
+        "ImageUrl": null
+      }
+    ]
+  }
+}

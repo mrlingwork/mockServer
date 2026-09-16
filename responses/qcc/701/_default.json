@@ -1,0 +1,81 @@
+{
+  "GroupItems": [
+    {
+      "Key": "tags",
+      "Items": []
+    },
+    {
+      "Key": "topicid",
+      "Items": [
+        {
+          "Value": "00000",
+          "Desc": "其他",
+          "Count": "280"
+        }
+      ]
+    },
+    {
+      "Key": "keynos",
+      "Items": [
+        {
+          "Value": "f625a5b661058ba5082ca508f99ffe1b",
+          "Desc": "企查查科技有限公司",
+          "Count": "4999"
+        }
+      ]
+    },
+    {
+      "Key": "impact",
+      "Items": [
+        {
+          "Value": "none",
+          "Desc": "中立",
+          "Count": "2083"
+        },
+        {
+          "Value": "positive",
+          "Desc": "积极",
+          "Count": "1369"
+        },
+        {
+          "Value": "negative",
+          "Desc": "消极",
+          "Count": "1548"
+        }
+      ]
+    },
+    {
+      "Key": "personids",
+      "Items": [
+        {
+          "Value": "pb9ac28faba8285ca3d516ab6a91235f",
+          "Desc": "陈德强",
+          "Count": "20"
+        }
+      ]
+    }
+  ],
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 5000
+  },
+  "Result": [
+    {
+      "Id": "d8ebde55-d72e-4322-87bb-ba143a93dd22",
+      "NewsId": "q88f82f6d1d701d99b11b7f456a05794",
+      "Source": "企查查",
+      "Title": "机器视觉迎百亿蓝海！我国机器视觉企业超2600家，广东独占六成",
+      "Url": "https://apph5.qichacha.com/h5/app/news-template/index-dynamics?_bridge=1&newsId=q88f82f6d1d701d99b11b7f456a05794",
+      "PublishTime": "2021-07-02 16:51:02",
+      "EmotionType": "none",
+      "Category": "14010",
+      "CategoryDesc": "会议相关",
+      "NewsTags": "注册量,同比减少,总数,注册资本,广东省",
+      "Content": ""
+    }
+  ],
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "COMPANYNEWS2021070316215317914229"
+}

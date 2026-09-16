@@ -1,0 +1,54 @@
+{
+  "_comment": "企查查 Mock 服务主配置。所有项均可被环境变量覆盖，见 README「配置项与环境变量」。",
+
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8087,
+    "https": false,
+    "certFile": "certs/server.crt",
+    "keyFile": "certs/server.key",
+    "contextPath": "",
+    "responseDelayMs": 0,
+    "adminEnabled": true,
+    "adminPrefix": "/admin",
+    "rootRedirect": true,
+    "adminAuth": {
+      "_comment": "管理后台登录保护（HTTP Basic）。公网部署务必改默认密码；可用 QCCMOCK_ADMIN_USER / QCCMOCK_ADMIN_PASSWORD 环境变量覆盖；enabled=false 关闭登录保护",
+      "enabled": true,
+      "username": "admin",
+      "password": "123456",
+      "realm": "QCC Mock Admin",
+      "exemptHealth": true
+    }
+  },
+
+  "mock": {
+    "_comment": "多数据源：扫描 config/sources/ 下每个 <code>.json 构建一个数据源；每个源自带 basePath/鉴权/报文目录/信封类型",
+    "sourcesDir": "config/sources",
+    "hotReload": true,
+    "hotReloadIntervalSeconds": 5
+  },
+
+  "log": {
+    "level": "INFO",
+    "console": true,
+    "file": true,
+    "dir": "logs",
+    "maxBodyChars": 2000,
+    "logRequestHeaders": true
+  },
+
+  "errorCode": {
+    "_comment": "错误码取自企查查官网《请求状态码》页，可按联调需要调整",
+    "signInvalid": { "status": "107", "message": "【无效请求】被禁止的IP或者签名错误" },
+    "keyInvalid": { "status": "101", "message": "【无效请求】当前的KEY无效或者还未生效中" },
+    "timespanExpired": { "status": "115", "message": "【无效请求】身份验证错误或者已过期" },
+    "paramMissing": { "status": "202", "message": "【有效请求】查询参数错误，请检查" },
+    "paramInvalid": { "status": "125", "message": "【无效请求】查询参数错误" },
+    "paramTooShort": { "status": "213", "message": "【有效请求】参数长度不能小于2" },
+    "notFound": { "status": "201", "message": "【有效请求】查询无结果" },
+    "apiNotFound": { "status": "113", "message": "【无效请求】当前接口已被删除，请重新申请" },
+    "methodNotAllowed": { "status": "118", "message": "【无效请求】当前接口不支持此方式的调用" },
+    "serverError": { "status": "199", "message": "【无效请求】系统未知错误，请联系技术客服" }
+  }
+}

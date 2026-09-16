@@ -1,0 +1,42 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "OPERATIONCHECK2022060709324766684283",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "xxxxxxxxxxxxx",
+        "RegGov": "营口海关",
+        "TradeType": "进出口货物收发货人",
+        "RegDate": "1997-10-28",
+        "RegNo": "2108950466",
+        "AdminArea": "辽宁省营口市",
+        "EconoArea": "一般经济区域",
+        "SpecialArea": "非特殊区域",
+        "CancelFlag": "",
+        "AnnualStatus": "",
+        "ValidityDate": "",
+        "IndustryType": "",
+        "EBusinessType": "",
+        "IdentifyDate": "2022-04-12",
+        "IdentifyLevel": "一般信用企业",
+        "IdentifyCode": "",
+        "PunishList": [
+          {
+            "No": "1",
+            "DecisionNo": "xxxxxxxxxxxxxxx号",
+            "Party": "xxxxxxxxxxxx公司",
+            "PunishDate": "2018-09-05",
+            "CaseProp": "违规"
+          }
+        ]
+      }
+    ]
+  }
+}

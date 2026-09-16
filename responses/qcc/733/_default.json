@@ -1,0 +1,22 @@
+{
+  "OrderNumber": "ECIBRANCH2020042117372044921323",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": [
+    {
+      "KeyNo": "8dc057af59eXXXXXX05d74de114134",
+      "Name": "XXXXXX",
+      "CreditCode": "9150010XXXXXX0785L",
+      "Status": "注销",
+      "OperInfo": {
+        "KeyNo": "p283698248c8c18693974f0ed8e2c488",
+        "Name": "XXX"
+      }
+    }
+  ],
+  "Status": "200",
+  "Message": "查询成功"
+}

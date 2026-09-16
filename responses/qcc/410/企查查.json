@@ -1,0 +1,57 @@
+{
+  "KeyNo": "f625a5b661058ba5082ca508f99ffe1b",
+  "Name": "企查查科技股份有限公司",
+  "No": "320594000267799",
+  "BelongOrg": "苏州工业园区行政审批局",
+  "OperId": "p9d0f8a6c1e2b3d4a5f60718293a4b5c",
+  "OperName": "陈德强",
+  "DesignatedRepresentativeList": [],
+  "StartDate": "2014-01-14",
+  "EndDate": "",
+  "Status": "存续（在营、开业、在册）",
+  "Province": "JS",
+  "UpdatedDate": "2026-07-31",
+  "CreditCode": "91320594088140947F",
+  "RegistCapi": "11060.5836万元人民币",
+  "RegisteredCapital": "11060.5836",
+  "RegisteredCapitalUnit": "万元",
+  "RegisteredCapitalCCY": "人民币",
+  "EconKind": "股份有限公司(非上市、自然人投资或控股)",
+  "Address": "苏州工业园区苏州大道西2号国际大厦20层",
+  "Scope": "技术开发、技术咨询、技术服务、技术转让；软件开发；信息系统集成服务；数据处理和存储支持服务；企业信用信息采集、分析、服务；市场调查；企业管理咨询。（依法须经批准的项目，经相关部门批准后方可开展经营活动）",
+  "TermStart": "2014-01-14",
+  "TermEnd": "",
+  "CheckDate": "2026-03-18",
+  "OrgNo": "08814094-7",
+  "IsOnStock": "0",
+  "StockNumber": "",
+  "StockType": "",
+  "OriginalName": [
+    {
+      "Name": "企查查科技有限公司",
+      "ChangeDate": "2023-06-15"
+    },
+    {
+      "Name": "苏州朗动网络科技有限公司",
+      "ChangeDate": "2019-08-21"
+    }
+  ],
+  "ImageUrl": "https://co-image.qcc.com/f625a5b661058ba5082ca508f99ffe1b.jpg",
+  "EntType": "1",
+  "RecCap": "11060.5836万元人民币",
+  "PaidUpCapital": "11060.5836111",
+  "PaidUpCapitalUnit": "万元",
+  "PaidUpCapitalCCY": "人民币",
+  "RevokeInfo": {
+    "CancelDate": "",
+    "CancelReason": "",
+    "RevokeDate": "",
+    "RevokeReason": ""
+  },
+  "Area": {
+    "Province": "江苏省",
+    "City": "苏州市",
+    "County": "苏州工业园区"
+  },
+  "AreaCode": "320594"
+}

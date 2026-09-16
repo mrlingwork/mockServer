@@ -1,0 +1,25 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "IPRPLEDGECHECK2022060811172913508845",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 996
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Type": "专利",
+        "Name": "车辆供电系统及车辆",
+        "RegNo": "xxxxxxxxxxxxxxx",
+        "PublishDate": "2021-12-31",
+        "PledgeeName": "xxxxxxxxxxxxxxx公司",
+        "PledgorName": "xxxxxxxxxxxxxxx公司",
+        "StartDate": "2021-12-13",
+        "EndDate": "2023-12-13"
+      }
+    ]
+  }
+}

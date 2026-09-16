@@ -1,0 +1,23 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "TAXILLEGALCHECK2022022818215041024752",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 5
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "xxxxxxxxxxxxx",
+        "PublishDate": "2020-11-05",
+        "CaseNature": "经税务机关检查确认走逃（失联）",
+        "TaxGov": "国家税务总局xxxxxxxxxxxx",
+        "IllegalContent": "xxxxxxxxxxxxxxxxxxxxxxxxx",
+        "PunishContent": "依照《中华人民共和国税收征收管理法》等相关法律法规的有关规定，对其处以追缴税款9.64万元的行政处理、处以罚款9.21万元的行政处罚。"
+      }
+    ]
+  }
+}

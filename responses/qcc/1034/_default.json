@@ -1,0 +1,33 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "STANDARDCHECK2022102517084938811037",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 1468
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Num": "GB/T 38xxx.3-2022",
+        "Level": "国家标准",
+        "Kind": "推荐性",
+        "Name": "电磁兼容 风险评估 第3部分：设备风险分析方法",
+        "DraftsmanList": [
+          {
+            "KeyNo": "xxxxxxxxxxxxxxxxxxxxx",
+            "Name": "xxxx科学研究院"
+          },
+          {
+            "KeyNo": "xxxxxxxxxxxxxxxxxxxxxx",
+            "Name": "四川省xxxxxx研究院(四川省xxxx检测中心)"
+          }
+        ],
+        "PublishDate": "2022-10-14",
+        "Status": "即将实施"
+      }
+    ]
+  }
+}

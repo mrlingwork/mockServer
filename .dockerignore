@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.bak
+.workbuddy/
+.git/
+.gitignore
+.DS_Store
+._*
+*.zip
+qcc-mock-server_*.zip

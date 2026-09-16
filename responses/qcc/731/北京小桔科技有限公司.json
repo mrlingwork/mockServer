@@ -1,0 +1,83 @@
+[
+  {
+    "KeyNo": "p283698248c8c18693974f0ed8e2c488",
+    "StockName": "程维",
+    "StockType": "自然人股东",
+    "StockPercent": "49.1900%",
+    "ShouldCapi": "491.9",
+    "SubscribedCapital": "491.9",
+    "SubscribedCapitalUnit": "万元",
+    "SubscribedCapitalCCY": "人民币",
+    "ShoudDate": "2032-07-01",
+    "StakeDate": "2012-07-10",
+    "CreditCode": "",
+    "Area": "中国",
+    "SubscribedList": [
+      {
+        "ContributionType": "货币",
+        "Capital": "491.9",
+        "Date": "2032-07-01"
+      }
+    ]
+  },
+  {
+    "KeyNo": "p8af150193605524f769fd8de78f9bf0",
+    "StockName": "王刚",
+    "StockType": "自然人股东",
+    "StockPercent": "48.2250%",
+    "ShouldCapi": "482.25",
+    "SubscribedCapital": "482.25",
+    "SubscribedCapitalUnit": "万元",
+    "SubscribedCapitalCCY": "人民币",
+    "ShoudDate": "2032-07-01",
+    "StakeDate": "2012-07-10",
+    "CreditCode": "",
+    "Area": "中国",
+    "SubscribedList": []
+  },
+  {
+    "KeyNo": "pbd67b003e5006fa2147953e17495228",
+    "StockName": "张博",
+    "StockType": "自然人股东",
+    "StockPercent": "1.5530%",
+    "ShouldCapi": "15.53",
+    "SubscribedCapital": "15.53",
+    "SubscribedCapitalUnit": "万元",
+    "SubscribedCapitalCCY": "人民币",
+    "ShoudDate": "2032-07-01",
+    "StakeDate": "2012-07-10",
+    "CreditCode": "",
+    "Area": "中国",
+    "SubscribedList": []
+  },
+  {
+    "KeyNo": "pa0cfb811658ed88d645cbf45f495cce",
+    "StockName": "吴睿",
+    "StockType": "自然人股东",
+    "StockPercent": "0.7230%",
+    "ShouldCapi": "7.23",
+    "SubscribedCapital": "7.23",
+    "SubscribedCapitalUnit": "万元",
+    "SubscribedCapitalCCY": "人民币",
+    "ShoudDate": "2032-07-01",
+    "StakeDate": "2012-07-10",
+    "CreditCode": "",
+    "Area": "中国",
+    "SubscribedList": []
+  },
+  {
+    "KeyNo": "pf9428a8a2afb5057a10f3e4802b9eee",
+    "StockName": "陈汀",
+    "StockType": "自然人股东",
+    "StockPercent": "0.3090%",
+    "ShouldCapi": "3.09",
+    "SubscribedCapital": "3.09",
+    "SubscribedCapitalUnit": "万元",
+    "SubscribedCapitalCCY": "人民币",
+    "ShoudDate": "2032-07-01",
+    "StakeDate": "2012-07-10",
+    "CreditCode": "",
+    "Area": "中国",
+    "SubscribedList": []
+  }
+]

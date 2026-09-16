@@ -1,0 +1,167 @@
+{
+  "KeyNo": "f625a5b661058ba5082ca508f99ffe1b",
+  "Name": "企查查科技股份有限公司",
+  "No": "320594000267799",
+  "BelongOrg": "苏州工业园区行政审批局",
+  "OperId": "p9d0f8a6c1e2b3d4a5f60718293a4b5c",
+  "OperName": "陈德强",
+  "StartDate": "2014-01-14",
+  "EndDate": "",
+  "Status": "存续（在营、开业、在册）",
+  "Province": "JS",
+  "UpdatedDate": "2026-07-31",
+  "CreditCode": "91320594088140947F",
+  "RegistCapi": "11060.5836万元人民币",
+  "RegisteredCapital": "11060.5836",
+  "RegisteredCapitalUnit": "万元",
+  "RegisteredCapitalCCY": "人民币",
+  "RecCap": "11060.5836万元人民币",
+  "EconKind": "股份有限公司(非上市、自然人投资或控股)",
+  "Address": "苏州工业园区苏州大道西2号国际大厦20层",
+  "Scope": "技术开发、技术咨询、技术服务、技术转让；软件开发；信息系统集成服务；数据处理和存储支持服务；企业信用信息采集、分析、服务。（依法须经批准的项目，经相关部门批准后方可开展经营活动）",
+  "TermStart": "2014-01-14",
+  "TermEnd": "",
+  "CheckDate": "2026-03-18",
+  "OrgNo": "08814094-7",
+  "IsOnStock": "0",
+  "StockNumber": "",
+  "StockType": "",
+  "EntType": "1",
+  "InsuredCount": "1286",
+  "EnglishName": "QCC TECHNOLOGY CO., LTD.",
+  "PersonScope": "1000-4999人",
+  "IXCode": "",
+  "ImageUrl": "https://co-image.qcc.com/f625a5b661058ba5082ca508f99ffe1b.jpg",
+  "OriginalName": [
+    {
+      "Name": "企查查科技有限公司",
+      "ChangeDate": "2023-06-15"
+    },
+    {
+      "Name": "苏州朗动网络科技有限公司",
+      "ChangeDate": "2019-08-21"
+    }
+  ],
+  "Area": {
+    "Province": "江苏省",
+    "City": "苏州市",
+    "County": "苏州工业园区"
+  },
+  "AreaCode": "320594",
+  "Industry": {
+    "IndustryCode": "I",
+    "Industry": "信息传输、软件和信息技术服务业",
+    "SubIndustryCode": "65",
+    "SubIndustry": "软件和信息技术服务业",
+    "MiddleCategoryCode": "651",
+    "MiddleCategory": "软件开发",
+    "SmallCategoryCode": "6513",
+    "SmallCategory": "应用软件开发"
+  },
+  "ContactInfo": {
+    "WebSiteList": [
+      "https://www.qcc.com"
+    ],
+    "Email": "service@qcc.com",
+    "MoreEmail": "bd@qcc.com",
+    "Tel": "0512-58581234",
+    "MoreTel": "400-020-1000",
+    "Address": "苏州工业园区苏州大道西2号国际大厦20层"
+  },
+  "RevokeInfo": {
+    "CancelDate": "",
+    "CancelReason": "",
+    "RevokeDate": "",
+    "RevokeReason": ""
+  },
+  "TagList": [
+    {
+      "Type": "1",
+      "Name": "高新技术企业"
+    },
+    {
+      "Type": "2",
+      "Name": "科技型中小企业"
+    }
+  ],
+  "EconKindCodeList": [
+    "1130"
+  ],
+  "Partners": [
+    {
+      "KeyNo": "p9d0f8a6c1e2b3d4a5f60718293a4b5c",
+      "StockName": "陈德强",
+      "StockType": "自然人股东",
+      "StockPercent": "35.6200%",
+      "ShouldCapi": "3939.7",
+      "ShoudDate": "2035-12-31",
+      "StakeDate": "2014-01-14",
+      "CreditCode": "",
+      "Area": "中国"
+    },
+    {
+      "KeyNo": "c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6",
+      "StockName": "苏州工业园区某某创业投资合伙企业(有限合伙)",
+      "StockType": "企业法人股东",
+      "StockPercent": "18.4500%",
+      "ShouldCapi": "2040.68",
+      "ShoudDate": "2035-12-31",
+      "StakeDate": "2017-05-20",
+      "CreditCode": "91320594MA1XXXXX5N",
+      "Area": "江苏省苏州市"
+    }
+  ],
+  "Employees": [
+    {
+      "KeyNo": "p9d0f8a6c1e2b3d4a5f60718293a4b5c",
+      "Name": "陈德强",
+      "Job": "董事长,总经理"
+    },
+    {
+      "KeyNo": "p1a2b3c4d5e6f708192a3b4c5d6e7f80",
+      "Name": "李某某",
+      "Job": "董事"
+    },
+    {
+      "KeyNo": "p3c4d5e6f708192a3b4c5d6e7f8091a2",
+      "Name": "赵某某",
+      "Job": "监事会主席"
+    }
+  ],
+  "Branches": [
+    {
+      "KeyNo": "8dc057af59e6c0a05d74de1141341001",
+      "Name": "企查查科技股份有限公司北京分公司",
+      "CreditCode": "91110108MA01AB1C2D",
+      "Status": "存续",
+      "OperInfo": {
+        "KeyNo": "p9d0f8a6c1e2b3d4a5f60718293a4b5c",
+        "Name": "陈德强"
+      }
+    },
+    {
+      "KeyNo": "8dc057af59e6c0a05d74de1141341002",
+      "Name": "企查查科技股份有限公司上海分公司",
+      "CreditCode": "91310115MA1K3E4F5G",
+      "Status": "存续",
+      "OperInfo": {
+        "KeyNo": "p1a2b3c4d5e6f708192a3b4c5d6e7f80",
+        "Name": "李某某"
+      }
+    }
+  ],
+  "ChangeRecords": [
+    {
+      "ProjectName": "企业名称变更",
+      "BeforeContent": "企查查科技有限公司",
+      "AfterContent": "企查查科技股份有限公司",
+      "ChangeDate": "2023-06-15"
+    },
+    {
+      "ProjectName": "注册资本变更",
+      "BeforeContent": "10000.000000万元人民币",
+      "AfterContent": "11060.5836万元人民币",
+      "ChangeDate": "2022-11-08"
+    }
+  ]
+}

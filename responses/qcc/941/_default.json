@@ -1,0 +1,23 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 1307
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "66b75662ad40e042c5ffb63a7c258006",
+        "Address": "东胜区伊金霍洛西街16号",
+        "MortgageAcreage": "0.1935",
+        "StartDate": "2013-12-16",
+        "EndDate": "2016-12-15",
+        "MortgagePrice": "2060.0000"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "HISTORYLANDMORTGAGECHECK2021011818342781495842"
+}

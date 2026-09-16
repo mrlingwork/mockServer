@@ -1,0 +1,408 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ENTERPRISEINFO2023040110353488211611",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "KeyNo": "xxxxxxxxxxx73bc2120479d31",
+      "Name": "xxxx有限责任公司",
+      "CreditCode": "9111xxxxxxxxxxxx82Q",
+      "OperName": "xxx",
+      "DesignatedRepresentativeList": [
+        {
+          "PartnerName": "xxx股权投资有限公司",
+          "DelegatedName": "xxx"
+        }
+      ],
+      "Status": "存续（在营、开业、在册）",
+      "StartDate": "2010-03-03",
+      "RegistCapi": "185000万元",
+      "RegisteredCapital": "185000",
+      "RegisteredCapitalUnit": "万",
+      "RegisteredCapitalCCY": "CNY",
+      "RealCapi": "185000万元",
+      "PaidUpCapital": "185000",
+      "PaidUpCapitalUnit": "万",
+      "PaidUpCapitalCCY": "CNY",
+      "OrgNo": "xxxx8508-x",
+      "No": "xxxxxxxx012660422",
+      "TaxNo": "9xxxxxxxxxx85082Q",
+      "EconKind": "有限责任公司（自然人投资或控股）",
+      "TermStart": "2010-03-03",
+      "TermEnd": "2025-05-01",
+      "TaxpayerType": "一般纳税人",
+      "PersonScope": "10000以上",
+      "InsuredCount": "81",
+      "CheckDate": "2022-07-20",
+      "AreaCode": "110108",
+      "Area": {
+        "Province": "北京市",
+        "City": "北京市",
+        "County": "海淀区"
+      },
+      "BelongOrg": "北京市海淀区市场监督管理局",
+      "ImExCode": "11xxxxxxxxxx082",
+      "Industry": {
+        "IndustryCode": "M",
+        "Industry": "科学研究和技术服务业",
+        "SubIndustryCode": "75",
+        "SubIndustry": "科技推广和应用服务业",
+        "MiddleCategoryCode": "751",
+        "MiddleCategory": "技术推广服务",
+        "SmallCategoryCode": "7519",
+        "SmallCategory": "其他技术推广服务"
+      },
+      "EnglishName": "Xiaomi Inc.",
+      "Address": "北京市海淀区西xxxxxxxxxxx号",
+      "AddressPostalCode": "100085",
+      "AnnualAddress": "北京市朝阳区xxxxxxxx号",
+      "AnnualAddressPostalCode": "100085",
+      "Scope": "技术开发；货物进出口、技术进出口、代理进出口；销售通讯设备、厨房用品、卫生用品（含个人护理用品）、日用杂货、化妆品、医疗器械Ⅰ类、Ⅱ类、避孕器具、玩具、体育用品、文化用品、服装鞋帽、钟表眼镜、针纺织品、家用电器、家具（不从事实体店铺经营）、花、草及观赏植物、不再分装的包装种子、照相器材、工艺品、礼品、计算机、软件及辅助设备、珠宝首饰、食用农产品、宠物食品、电子产品、摩托车、电动车、自行车及零部件、智能卡、五金交电（不从事实体店铺经营）、建筑材料（不从事实体店铺经营）；维修仪器仪表；维修办公设备；承办展览展示活动；会议服务；筹备、策划、组织大型庆典；设计、制作、代理、发布广告；摄影扩印服务；文艺演出票务代理、体育赛事票务代理、展览会票务代理、博览会票务代理；手机技术开发；手机生产、手机服务；从事互联网文化活动；出版物零售；出版物批发；销售第三类医疗器械；销售食品；零售药品；广播电视节目制作；经营电信业务。（市场主体依法自主选择经营项目，开展经营活动；从事互联网文化活动、出版物批发、出版物零售、销售食品、经营电信业务、广播电视节目制作、零售药品、销售第三类医疗器械以及依法须经批准的项目，经相关部门批准后依批准的内容开展经营活动；不得从事国家和本市产业政策禁止和限制类项目的经营活动。）",
+      "EntType": "0",
+      "OrgCodeList": [
+        {
+          "PrimaryCode": "100100",
+          "SecondaryCode": "100101"
+        }
+      ],
+      "ImageUrl": "https://image.qcc.com/logo/xxxxxxxxxxxx20479d31.jpg",
+      "RevokeInfo": {
+        "CancelDate": "2022-09-01",
+        "CancelReason": "决议解散",
+        "RevokeDate": "2023-01-21",
+        "RevokeReason": "《中华人民共和国公司法》第二百一十一条第一款"
+      },
+      "OriginalName": [
+        {
+          "Name": "xxxx有限责任公司",
+          "ChangeDate": "2013-07-30"
+        }
+      ],
+      "StockInfo": {
+        "StockNumber": "xxxxxx",
+        "StockType": "新三板"
+      },
+      "ContactInfo": {
+        "WebSiteList": [
+          "http://www.xxxx.com"
+        ],
+        "Email": "xxxxxxxxxxx@xxxx.com",
+        "MoreEmailList": [
+          {
+            "Email": "xxxxxxxxx@xx.com",
+            "Source": "2021年报"
+          }
+        ],
+        "Tel": "010-6xxxxxxxxxx6",
+        "MoreTelList": [
+          {
+            "Tel": "010-6xxxxxxxx8",
+            "Source": "2021年报"
+          },
+          {
+            "Tel": "40xxxxxxxx88",
+            "Source": "互联网"
+          }
+        ],
+        "MoreAddressList": [
+          {
+            "Address": "北京市海淀区西二旗中路xxxx号",
+            "Type": "注册地址",
+            "Source": "工商官网"
+          },
+          {
+            "Address": "北京市海淀区西二旗中路xx号院xxx科技园",
+            "Type": "通信地址",
+            "Source": "2024年报"
+          }
+        ]
+      },
+      "LongLat": {
+        "Longitude": "116.321582690887",
+        "Latitude": "40.062387328797"
+      },
+      "BankInfo": {
+        "Bank": "xxxx有限公司xxxxx支行",
+        "BankAccount": "xxxxxxxxxxxxx6962",
+        "Name": "xxxx有限责任公司",
+        "CreditCode": "xxxxxxxxxxxxx1385082Q",
+        "Address": "北京市海淀区西xxxxxxxxxxxxxxxx号",
+        "Tel": "010-6xxxxxxxx6"
+      },
+      "IsSmall": "0",
+      "Scale": "L",
+      "QccIndustry": {
+        "AName": "消费",
+        "BName": "文娱传媒",
+        "CName": "出版",
+        "DName": "报纸杂志"
+      },
+      "IsOfficialEnglish": "1",
+      "CompanyType": "5",
+      "FinancialInstitutionType": "资金互助社",
+      "MainProductList": [
+        "企业大数据",
+        "知识图谱平台",
+        "企业工商信息"
+      ],
+      "PartnerList": [
+        {
+          "KeyNo": "p9xxxxxxxxxxxxxe3d099c542",
+          "StockName": "xxx",
+          "StockType": "自然人股东",
+          "StockPercent": "10.0665%",
+          "ShouldCapi": "18623.099",
+          "SubscribedCapital": "18623.099",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "ShoudDate": "2015-10-30",
+          "StakeDate": "2010-05-12",
+          "CreditCode": "xxxxxxxxxxxxxx",
+          "Area": "",
+          "SubscribedList": [
+            {
+              "ContributionType": "货币",
+              "Capital": "8623.099",
+              "Date": "2023-06-30"
+            },
+            {
+              "ContributionType": "货币",
+              "Capital": "1000",
+              "Date": "2016-10-31"
+            }
+          ]
+        }
+      ],
+      "PubPartnerList": [
+        {
+          "StockName": "贾xx",
+          "StockPercent": "15.00%",
+          "HoldType": "1",
+          "Amount": "598,360,728",
+          "SubscribedCapital": "",
+          "SubscribedCapitalUnit": "",
+          "SubscribedCapitalCCY": "",
+          "SubscriptionDate": "2022-12-21",
+          "CreditCode": "xxxxxxxxxxxxxxxxxxx",
+          "Area": ""
+        }
+      ],
+      "EmployeeList": [
+        {
+          "KeyNo": "p191xxxxxxxxxxxxx1cd44",
+          "Name": "xxx",
+          "Job": "董事长,经理,法定代表人"
+        }
+      ],
+      "PubEmployeeList": [
+        {
+          "Name": "刘xx",
+          "Job": "监事会主席"
+        }
+      ],
+      "BranchList": [
+        {
+          "KeyNo": "exxxxxxxxxxxb8aeb",
+          "Name": "xxxx有限责任公司xxxx分公司",
+          "CreditCode": "9111xxxxxxxxxxxx82Q",
+          "OperName": "xxx",
+          "StartDate": "2022-03-04",
+          "Status": "存续",
+          "Area": {
+            "Province": "河北省",
+            "City": "保定市",
+            "County": "莲池区"
+          }
+        }
+      ],
+      "ChangeList": [
+        {
+          "ProjectName": "经营范围变更（含业务范围变更）",
+          "ChangeDate": "2021-04-27",
+          "BeforeList": [
+            "技术开发",
+            "货物进出口、技术进出口、代理进出口",
+            "销售通讯设备、厨房用品、卫生用品（含个人护理用品）、日用杂货、化妆品、医疗器械Ⅰ类、Ⅱ类、避孕器具、玩具、体育用品、文化用品、服装鞋帽、钟表眼镜、针纺织品、家用电器、家具（不从事实体店铺经营）、花、草及观赏植物、不再分装的包装种子、照相器材、工艺品、礼品、计算机、软件及辅助设备、珠宝首饰、食用农产品、宠物食品、电子产品、摩托车、电动车、自行车及零部件、智能卡、五金交电（不从事实体店铺经营）、建筑材料（不从事实体店铺经营）",
+            "维修仪器仪表",
+            "维修办公设备",
+            "承办展览展示活动",
+            "会议服务",
+            "筹备、策划、组织大型庆典",
+            "设计、制作、代理、发布广告",
+            "摄影扩印服务",
+            "文艺演出票务代理、体育赛事票务代理、展览会票务代理、博览会票务代理",
+            "手机技术开发",
+            "手机生产、手机服务（限海淀区永捷北路2号二层经营）",
+            "从事互联网文化活动",
+            "出版物零售",
+            "出版物批发",
+            "销售第三类医疗器械",
+            "销售食品",
+            "零售药品",
+            "广播电视节目制作",
+            "经营电信业务。（市场主体依法自主选择经营项目,开展经营活动",
+            "从事互联网文化活动、出版物批发、出版物零售、销售食品、经营电信业务、广播电视节目制作、零售药品、销售第三类医疗器械以及依法须经批准的项目,经相关部门批准后依批准的内容开展经营活动",
+            "不得从事国家和本市产业政策禁止和限制类项目的经营活动。）"
+          ],
+          "AfterList": [
+            "技术开发",
+            "货物进出口、技术进出口、代理进出口",
+            "销售通讯设备、厨房用品、卫生用品（含个人护理用品）、日用杂货、化妆品、医疗器械Ⅰ类、Ⅱ类、避孕器具、玩具、体育用品、文化用品、服装鞋帽、钟表眼镜、针纺织品、家用电器、家具（不从事实体店铺经营）、花、草及观赏植物、不再分装的包装种子、照相器材、工艺品、礼品、计算机、软件及辅助设备、珠宝首饰、食用农产品、宠物食品、电子产品、摩托车、电动车、自行车及零部件、智能卡、五金交电（不从事实体店铺经营）、建筑材料（不从事实体店铺经营）",
+            "维修仪器仪表",
+            "维修办公设备",
+            "承办展览展示活动",
+            "会议服务",
+            "筹备、策划、组织大型庆典",
+            "设计、制作、代理、发布广告",
+            "摄影扩印服务",
+            "文艺演出票务代理、体育赛事票务代理、展览会票务代理、博览会票务代理",
+            "手机技术开发",
+            "手机生产、手机服务",
+            "从事互联网文化活动",
+            "出版物零售",
+            "出版物批发",
+            "销售第三类医疗器械",
+            "销售食品",
+            "零售药品",
+            "广播电视节目制作",
+            "经营电信业务。（市场主体依法自主选择经营项目,开展经营活动",
+            "从事互联网文化活动、出版物批发、出版物零售、销售食品、经营电信业务、广播电视节目制作、零售药品、销售第三类医疗器械以及依法须经批准的项目,经相关部门批准后依批准的内容开展经营活动",
+            "不得从事国家和本市产业政策禁止和限制类项目的经营活动。）"
+          ],
+          "ChangeSubject": "经营范围变更"
+        }
+      ],
+      "TagList": [
+        {
+          "Type": "99",
+          "Name": "曾用名"
+        },
+        {
+          "Type": "208",
+          "Name": "投资机构"
+        }
+      ],
+      "Parent": {
+        "KeyNo": "9ccxxxxxxxxxxxx79d31",
+        "Name": "xxxx有限责任公司",
+        "OperName": "xx",
+        "StartDate": "2010-03-03",
+        "Status": "存续",
+        "RegistCapi": "185000万元"
+      },
+      "BeneficiaryList": [
+        {
+          "KeyNo": "p1xxxxxxxxxx1d61cd44",
+          "Name": "xx",
+          "FinalBenefitPercent": "77.8022%",
+          "Reason": "穿透识别出直接或间接拥有超过25%公司股权或者表决权的自然人"
+        }
+      ],
+      "ActualControllerList": [
+        {
+          "KeyNo": "p19xxxxxxxxx1d61cd44",
+          "Name": "xx",
+          "FinalBenefitPercent": "77.8022%",
+          "ControlPercent": "77.8022%",
+          "IsActual": "1"
+        }
+      ],
+      "EmergingIndustyList": [],
+      "GroupInfo": {
+        "GroupId": "mxxxxxxxxxxxxx479d31",
+        "Name": "xx集团",
+        "Logo": "https://image.qcc.com/group/mcxxxxxxxxxxx3bc2120479d31.jpg"
+      },
+      "InvestmentList": [
+        {
+          "KeyNo": "xxxxxxxxxxxxxxx6caa4d422d3",
+          "Name": "xxxxxxxx有限公司",
+          "StartDate": "2013-12-26",
+          "Status": "存续",
+          "FundedRatio": "100%",
+          "ShouldCapi": "247655.7552万元",
+          "SubscribedCapital": "247655.7552",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "J",
+            "Industry": "金融业",
+            "SubIndustryCode": "67",
+            "SubIndustry": "资本市场服务",
+            "MiddleCategoryCode": "673",
+            "MiddleCategory": "非公开募集证券投资基金",
+            "SmallCategoryCode": "6731",
+            "SmallCategory": "创业投资基金"
+          },
+          "Area": {
+            "Province": "天津市",
+            "City": "天津市",
+            "County": "东丽区"
+          }
+        }
+      ],
+      "ProductList": [
+        {
+          "Name": "xxxx有限责任公司",
+          "StartDate": "2010-03-03",
+          "RoundDesc": "",
+          "Location": "北京",
+          "Description": "xxxx是xxx公司旗下基于Android系统深度优化、定制、开发的第三方手机操作系统，也是xxxx的第一个产品。从2010年8月16日首个内测版发布至今，xxxx目前已经拥有国内外2.8亿用户，覆盖55种语言，支持142个国家与地区。"
+        }
+      ],
+      "AdminLicenseList": [
+        {
+          "LicensDocNo": "京网文xxxxxxxxxxx号",
+          "LicensDocName": "网络文化经营许可证",
+          "ValidityFrom": "2023-01-11",
+          "ValidityTo": "2026-01-12",
+          "LicensOffice": "北京市文化和旅游局",
+          "LicensContent": "xxxx有限责任公司申请设立经营性互联网文化单位审批(延续)",
+          "Source": "信用中国"
+        }
+      ],
+      "ApproveSiteList": [
+        {
+          "Name": "xxxx有限责任公司",
+          "WebAddress": "www.xxxxxx.com",
+          "DomainName": "xxxxxx.com",
+          "LesenceNo": "京ICP备xxxxxx号-7",
+          "AuditDate": "2022-07-08"
+        }
+      ],
+      "SpotCheckList": [
+        {
+          "ExecutiveOrg": "淮滨县市场监督管理局",
+          "Type": "检查",
+          "Date": "2022-08-01",
+          "Consequence": "符合"
+        }
+      ],
+      "TaxCreditList": [
+        {
+          "TaxNo": "9111xxxxxxxxxxx2Q",
+          "Year": "2020",
+          "Level": "A",
+          "Org": "国家税务总局"
+        }
+      ],
+      "FinancialInformation": {
+        "AccountTitle": "营业收入",
+        "Amount": "4.23亿元",
+        "Year": "2022"
+      },
+      "IndustryChainList": [
+        {
+          "IndustryChainName": "大数据",
+          "NodeList": [
+            {
+              "NodeName": "企业大数据",
+              "RelevanceLevel": "强"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

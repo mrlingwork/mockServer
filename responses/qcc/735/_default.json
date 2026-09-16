@@ -1,0 +1,210 @@
+{
+  "Result": {
+    "Partners": [
+      {
+        "KeyNo": "xxxxxxxxxxxxxxxxxxxxx",
+        "QccCode": "QCNXXXXXXX",
+        "StockName": "xxx",
+        "StockType": "自然人股东",
+        "StockPercent": "28.8334%",
+        "ShouldCapi": "1441.67",
+        "SubscribedCapital": "1441.67",
+        "SubscribedCapitalUnit": "万",
+        "SubscribedCapitalCCY": "CNY",
+        "ShoudDate": "",
+        "InvestType": "",
+        "InvestName": null,
+        "RealCapi": "1441.67",
+        "PaidUpCapital": "1441.67",
+        "PaidUpCapitalUnit": "万",
+        "PaidUpCapitalCCY": "CNY",
+        "CapiDate": null,
+        "TagsList": [
+          "大股东",
+          "实际控制人",
+          "最终受益人"
+        ],
+        "FinalBenefitPercent": "39.9559%",
+        "RelatedProduct": null,
+        "RelatedOrg": null,
+        "Area": ""
+      },
+      {
+        "KeyNo": "xxxxxxxxxxxxxxxxxx",
+        "StockName": "xxxxxxxxxxxx",
+        "StockType": "企业法人",
+        "StockPercent": "18.0000%",
+        "ShouldCapi": "900",
+        "ShoudDate": "2020-06-30",
+        "InvestType": "",
+        "InvestName": null,
+        "RealCapi": null,
+        "CapiDate": null,
+        "TagsList": [],
+        "FinalBenefitPercent": "18.0989%",
+        "RelatedProduct": {
+          "Id": "xxxxxxxxxxxxxxxxxxx",
+          "Name": "Wind资讯",
+          "Round": "战略投资",
+          "FinancingCount": "4"
+        },
+        "Area": "法国"
+      }
+    ],
+    "Employees": [
+      {
+        "KeyNo": "xxxxxxxxxxxxxxxxxx",
+        "Name": "xxx",
+        "Job": "董事长"
+      },
+      {
+        "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxxxx",
+        "Name": "xxx",
+        "Job": "董事"
+      }
+    ],
+    "Branches": [
+      {
+        "CompanyId": "e6445fxxxxxe501e23",
+        "RegNo": "MAExxxFW-7",
+        "Name": "xxxxxxxxxxxx",
+        "BelongOrg": "乌鲁木齐市经济技术开发区（头屯河区）市场监督管理局",
+        "CreditCode": "916501xxxxWYNFW7D",
+        "OperName": ""
+      }
+    ],
+    "ChangeRecords": [
+      {
+        "ProjectName": "注册资本变更（注册资金、资金数额等变更）",
+        "BeforeContent": "36000.000000万元",
+        "AfterContent": "36225.000000万元（+225万元）",
+        "ChangeDate": "2023-10-30"
+      },
+      {
+        "ProjectName": "名称变更（字号名称、集团名称等）",
+        "BeforeContent": "xxxxxxxxxxxxx",
+        "AfterContent": "xxxxxxxxxxxx",
+        "ChangeDate": "2020-08-25"
+      }
+    ],
+    "ContactInfo": {
+      "WebSite": [
+        {
+          "Name": null,
+          "Url": "www.qcc.com"
+        }
+      ],
+      "PhoneNumber": "0512-62519280",
+      "Email": "kefu@qichacha.com"
+    },
+    "Industry": {
+      "IndustryCode": "M",
+      "Industry": "科学研究和技术服务业",
+      "SubIndustryCode": "73",
+      "SubIndustry": "研究和试验发展",
+      "MiddleCategoryCode": null,
+      "MiddleCategory": null,
+      "SmallCategoryCode": null,
+      "SmallCategory": null
+    },
+    "Area": {
+      "Province": "江苏省",
+      "City": "苏州市",
+      "County": "苏州工业园区"
+    },
+    "AreaCode": "320571",
+    "EmergingIndustyList": [],
+    "RevokeInfo": null,
+    "InsuredCount": "331",
+    "EnglishName": "Qichacha Tec Co., Ltd.",
+    "PersonScope": "300-399人",
+    "IXCode": null,
+    "TagList": [
+      {
+        "Type": "903",
+        "Name": "存续"
+      },
+      {
+        "Type": "99",
+        "Name": "曾用名"
+      },
+      {
+        "Type": "3",
+        "Name": "C轮"
+      },
+      {
+        "Type": "108",
+        "Name": "高新技术企业"
+      },
+      {
+        "Type": "102",
+        "Name": "独角兽企业"
+      },
+      {
+        "Type": "91",
+        "Name": "科技型中小企业"
+      },
+      {
+        "Type": "95",
+        "Name": "江苏省民营科技企业"
+      }
+    ],
+    "ARContactList": [
+      {
+        "ContactNo": "4009282212",
+        "EmailAddress": "不公示",
+        "Address": "苏州市工业园区东长路88号C1幢5层503室"
+      }
+    ],
+    "EconKindCodeList": [
+      "10"
+    ],
+    "KeyNo": "xxxxxxxxxxxxxxxxxx",
+    "Name": "xxxxxxxxxx",
+    "No": "xxxxxxxxxxxxx",
+    "BelongOrg": "苏州工业园区市场监督管理局",
+    "OperId": "xxxxxxxxxxxxxxxxxxx",
+    "OperName": "xxx",
+    "DesignatedRepresentativeList": [
+      {
+        "PartnerName": "xxx股权投资有限公司",
+        "DelegatedName": "xxx"
+      }
+    ],
+    "StartDate": "2014-03-12 00:00:00",
+    "EndDate": "",
+    "Status": "存续（在营、开业、在册）",
+    "Province": "JS",
+    "UpdatedDate": "2021-07-03 07:40:40",
+    "CreditCode": "xxxxxxxxxxxxxxxxx",
+    "RegistCapi": "5000万元",
+    "RegisteredCapital": "5000",
+    "RegisteredCapitalUnit": "万",
+    "RegisteredCapitalCCY": "CNY",
+    "EconKind": "有限责任公司",
+    "Address": "苏州工业园区东长路88号C1幢5层503室",
+    "Scope": "计算机软件开发、计算机信息技术服务；通信系统自动化软硬件的开发，并提供技术咨询、技术服务；计算机软硬件的销售及维护；软件设计及技术转让，并提供相关技术服务；企业管理咨询；市场调查；企业征信业务；企业信用评估；信用管理咨询。（依法须经批准的项目，经相关部门批准后方可开展经营活动）许可项目：第二类增值电信业务；互联网信息服务（依法须经批准的项目，经相关部门批准后方可开展经营活动，具体经营项目以审批结果为准）一般项目：互联网数据服务；大数据服务；人工智能应用软件开发（除依法须经批准的项目外，凭营业执照依法自主开展经营活动）",
+    "TermStart": "2014-03-12 00:00:00",
+    "TermEnd": "2029-06-28 00:00:00",
+    "CheckDate": "2020-08-25 00:00:00",
+    "OrgNo": "08814094-7",
+    "IsOnStock": "0",
+    "StockNumber": null,
+    "StockType": null,
+    "OriginalName": [
+      {
+        "Name": "xxxxxxxxxxxxxxxxxxxx",
+        "ChangeDate": "2020-08-26"
+      }
+    ],
+    "ImageUrl": "https://image.qcc.com/logo/f625xxxx2ca508f99ffe1b.jpg",
+    "EntType": "0",
+    "RecCap": "5000万元",
+    "PaidUpCapital": "5000",
+    "PaidUpCapitalUnit": "万",
+    "PaidUpCapitalCCY": "CNY"
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ECI2021070315333295644981"
+}

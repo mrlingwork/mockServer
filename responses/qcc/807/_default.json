@@ -1,0 +1,23 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "PERSONHISZXCHECK2022121310213134122262",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 74
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "xxxxxxxxxxxxxxxxxxxxxx",
+        "Liandate": "2022-07-14",
+        "Anno": "（2022）xxxxxxx46号",
+        "ExecuteGov": "西安铁路运输中级法院",
+        "Biaodi": "1045270080",
+        "SuspectedApplicant": "xxxxxxxx有限公司"
+      }
+    ]
+  }
+}

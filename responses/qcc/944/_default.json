@@ -1,0 +1,28 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 10
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxx",
+        "Name": "上海xx信息技术有限公司",
+        "RegistCapi": "210000万元",
+        "RegisteredCapital": "210000",
+        "RegisteredCapitalUnit": "万",
+        "RegisteredCapitalCCY": "CNY",
+        "Province": "上海市",
+        "Status": "存续",
+        "SubIndustry": "软件和信息技术服务业",
+        "PostStartDate": "",
+        "PostEndDate": "2020.03"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "PERSONHISOPERCOMPANYCHECK2021011818384845123202"
+}

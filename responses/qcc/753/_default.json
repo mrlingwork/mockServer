@@ -1,0 +1,37 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 101
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "0d4674c680bdc5cc98c83bca14e1aec5",
+        "Name": "浙江华通控股集团有限公司",
+        "KeyNo": "6d6784acc8d65f8addc980fb12d0a36c",
+        "CompanyName": "浙江世纪华通集团股份有限公司",
+        "CompanyKeyNo": "802c558ff3ed2a821f8b0915cd086e88",
+        "PledgeAmount": "2720.00万",
+        "PledgeValue": "4.16亿",
+        "Status": "未达预警线",
+        "NoticeDate": "2020-07-02"
+      },
+      {
+        "Id": "689e19e17e99db837d3689b59b4a9099",
+        "Name": "浙江华通控股集团有限公司",
+        "KeyNo": "6d6784acc8d65f8addc980fb12d0a36c",
+        "CompanyName": "浙江世纪华通集团股份有限公司",
+        "CompanyKeyNo": "802c558ff3ed2a821f8b0915cd086e88",
+        "PledgeAmount": "2122.00万",
+        "PledgeValue": "2.93亿",
+        "Status": "未达预警线",
+        "NoticeDate": "2020-06-20"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "STOCKRIGHTPLEDGECHECK2020071618191195313724"
+}

@@ -1,0 +1,41 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 3
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "CaseNo": "（2018）xxxxxxx号",
+        "LimitList": [
+          {
+            "KeyNo": "xxxxxxxxxxc0f",
+            "Name": "王xxx"
+          }
+        ],
+        "ExecutedList": [
+          {
+            "KeyNo": "xxxxxxxxxdd2014424",
+            "Name": "xxxxxx有限公司"
+          }
+        ],
+        "ExecutedAddress": "xxxxxxxxxxxxx东侧",
+        "ApplicantList": [
+          {
+            "KeyNo": "xxxxxxxxx04851498e",
+            "Name": "xxxxxx有限公司"
+          }
+        ],
+        "Amount": "1120000",
+        "Court": "上海海事法院",
+        "CourtTel": "67735331",
+        "PublishDate": "2019-01-08"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "LIMITEXITCHECK2021082311552393530756"
+}

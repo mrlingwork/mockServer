@@ -1,0 +1,23 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HISTORYZHIXINGCHECK2022121310384056741709",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 250
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "941xxxxxxxxxxxxxxxx01",
+        "CaseNo": "（2022）xxxxxxxxxxxxxxx号",
+        "LiAnDate": "2022-09-21",
+        "ExecuteGov": "北京市朝阳区人民法院",
+        "BiaoDi": "1387500",
+        "SuspectedApplicant": "xxxxxxxxxxxxxxxxx有限公司"
+      }
+    ]
+  }
+}

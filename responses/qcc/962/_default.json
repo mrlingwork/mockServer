@@ -1,0 +1,146 @@
+{
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "KeyNo": "f625a5b661058ba5082ca508f99ffe1b",
+      "Name": "企查查科技有限公司",
+      "RelateList": [
+        {
+          "NodeName": "法定代表人",
+          "NodeDataList": [
+            {
+              "Id": "pb9ac28faba8285ca3d516ab6a91235f",
+              "Name": "陈德强",
+              "Percent": null,
+              "Job": null
+            }
+          ]
+        },
+        {
+          "NodeName": "实际控制人",
+          "NodeDataList": [
+            {
+              "Id": "pb9ac28faba8285ca3d516ab6a91235f",
+              "Name": "陈德强",
+              "Percent": "39.9559%",
+              "Job": null
+            }
+          ]
+        },
+        {
+          "NodeName": "最终受益人",
+          "NodeDataList": [
+            {
+              "Id": "pb9ac28faba8285ca3d516ab6a91235f",
+              "Name": "陈德强",
+              "Percent": "39.9559%",
+              "Job": null
+            }
+          ]
+        },
+        {
+          "NodeName": "股东",
+          "NodeDataList": [
+            {
+              "Id": "pb9ac28faba8285ca3d516ab6a91235f",
+              "Name": "陈德强",
+              "Percent": "28.8334%",
+              "Job": null
+            }
+          ]
+        },
+        {
+          "NodeName": "高管",
+          "NodeDataList": [
+            {
+              "Id": "pb9ac28faba8285ca3d516ab6a91235f",
+              "Name": "陈德强",
+              "Percent": null,
+              "Job": "董事长"
+            }
+          ]
+        },
+        {
+          "NodeName": "对外投资",
+          "NodeDataList": [
+            {
+              "Id": "fcbfdc8de99157cef22bb08777f60ef7",
+              "Name": "苏州客找找网络科技有限公司",
+              "Percent": "100%",
+              "Job": null
+            }
+          ]
+        },
+        {
+          "NodeName": "控股企业",
+          "NodeDataList": [
+            {
+              "Id": "0a826401935caacd3494d06ecf0084d3",
+              "Name": "北京知彼科技有限公司",
+              "Percent": "100%",
+              "Job": null
+            }
+          ]
+        },
+        {
+          "NodeName": "供应商",
+          "NodeDataList": [
+            {
+              "Id": "dfe954b9ca7952c31363da29bc32e485",
+              "Name": "红蚂蚁装饰股份有限公司",
+              "Percent": null,
+              "Job": null
+            }
+          ]
+        },
+        {
+          "NodeName": "客户",
+          "NodeDataList": [
+            {
+              "Id": "a23f61f323f5bc8ce37cf69ae6184190",
+              "Name": "中国水利电力物资集团有限公司",
+              "Percent": null,
+              "Job": null
+            }
+          ]
+        },
+        {
+          "NodeName": "历史对外投资",
+          "NodeDataList": [
+            {
+              "Id": "fc6443e4774f789f81b4f5a6e95e46dd",
+              "Name": "苏州众汇聚合信息科技有限公司",
+              "Percent": "10.0%",
+              "Job": null
+            }
+          ]
+        },
+        {
+          "NodeName": "历史法人",
+          "NodeDataList": [
+            {
+              "Id": "pf3f380c15374ccde2e9e08f4fa70369",
+              "Name": "马群",
+              "Percent": null,
+              "Job": null
+            }
+          ]
+        },
+        {
+          "NodeName": "历史股东",
+          "NodeDataList": [
+            {
+              "Id": "08de25e86d0aa1d11677a17eeca6988e",
+              "Name": "苏州企查查网络科技有限公司",
+              "Percent": null,
+              "Job": null
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "COMPANYGRAPHCHECK2021070316571014533069"
+}

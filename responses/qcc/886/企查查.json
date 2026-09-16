@@ -1,0 +1,32 @@
+[
+  {
+    "KeyNo": "f625a5b661058ba5082ca508f99ffe1b",
+    "Name": "企查查科技股份有限公司",
+    "CreditCode": "91320594088140947F",
+    "StartDate": "2014-01-14",
+    "OperName": "陈德强",
+    "Status": "存续",
+    "No": "320594000267799",
+    "Address": "苏州工业园区苏州大道西2号国际大厦20层"
+  },
+  {
+    "KeyNo": "a1c2e3f4b5d6a7c8e9f0b1d2c3e4f5a6",
+    "Name": "企查查数据科技（苏州）有限公司",
+    "CreditCode": "91320594MA1XXXXX2B",
+    "StartDate": "2019-04-22",
+    "OperName": "陈德强",
+    "Status": "存续",
+    "No": "320594000512345",
+    "Address": "苏州工业园区星湖街328号创意产业园"
+  },
+  {
+    "KeyNo": "b2d3f4a5c6e7b8d9f0a1c2e3d4f5a6b7",
+    "Name": "北京企查查信息技术有限公司",
+    "CreditCode": "91110108MA01XXXX7Y",
+    "StartDate": "2018-11-05",
+    "OperName": "王某某",
+    "Status": "存续",
+    "No": "110108023456789",
+    "Address": "北京市海淀区中关村大街18号"
+  }
+]

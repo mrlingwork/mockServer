@@ -1,0 +1,32 @@
+[
+  {
+    "KeyNo": "p9d0f8a6c1e2b3d4a5f60718293a4b5c",
+    "Name": "陈德强",
+    "Job": "董事长,总经理"
+  },
+  {
+    "KeyNo": "p1a2b3c4d5e6f708192a3b4c5d6e7f80",
+    "Name": "李某某",
+    "Job": "董事"
+  },
+  {
+    "KeyNo": "p2b3c4d5e6f708192a3b4c5d6e7f8091",
+    "Name": "王某某",
+    "Job": "董事"
+  },
+  {
+    "KeyNo": "p3c4d5e6f708192a3b4c5d6e7f8091a2",
+    "Name": "赵某某",
+    "Job": "监事会主席"
+  },
+  {
+    "KeyNo": "p4d5e6f708192a3b4c5d6e7f8091a2b3",
+    "Name": "孙某某",
+    "Job": "财务负责人"
+  },
+  {
+    "KeyNo": "p5e6f708192a3b4c5d6e7f8091a2b3c4",
+    "Name": "周某某",
+    "Job": "职工代表监事"
+  }
+]

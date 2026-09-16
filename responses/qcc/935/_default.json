@@ -1,0 +1,55 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HISTORYCOURTANNOCHECK2022112919162141453280",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 24
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "28fbxxxxxxxxxxx7781ba7",
+        "CaseNo": "（2019）xxxxxxxxxxxx号",
+        "CaseReason": "侵害作品信息网络传播权纠纷",
+        "CourtTime": "2019-11-25 14:00:00",
+        "PartyList": [
+          {
+            "Name": "xxxxxxxxxxxxxx股份有限公司",
+            "RoleType": "2",
+            "Keyno": "xxxxxxxxxxxxxxxx0d875c1ebb6c9846"
+          },
+          {
+            "Name": "xxxxxxxxxxxxx有限公司",
+            "RoleType": "1",
+            "Keyno": "xxxxxxxxxxxxxx9197ffb1d9f6"
+          }
+        ],
+        "RoleList": [
+          {
+            "RoleType": "0",
+            "RoleName": "原告",
+            "RoleItemList": [
+              {
+                "KeyNo": "xxxxxxxxxxxxxxxxc1ebb6c9846",
+                "Name": "xxxxxxxxxxxxxxxxx股份有限公司"
+              }
+            ]
+          },
+          {
+            "RoleType": "1",
+            "RoleName": "被告",
+            "RoleItemList": [
+              {
+                "KeyNo": "xxxxxxxxxxxxxx97ffb1d9f6",
+                "Name": "xxxxxxxxxxxxxxxxxx有限公司"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

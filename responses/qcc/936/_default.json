@@ -1,0 +1,47 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HISTORYEQUITYPLEDGEDCHECK2022041919014117176038",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 2
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "RegistNo": "xxxxxxxxx",
+        "PledgorInfo": {
+          "Name": "xxx",
+          "KeyNo": "xxxxxxxxxxxxxxx",
+          "No": ""
+        },
+        "PledgeeInfo": {
+          "Name": "xxxxxxxxxxx",
+          "KeyNo": "xxxxxxxxxxxxxxxxxxxxx",
+          "No": ""
+        },
+        "RegDate": "2017-01-17",
+        "Status": "无效",
+        "RelatedCompanyInfo": {
+          "Name": "xxxxxxxxxxxxx有限公司",
+          "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxxxxx"
+        },
+        "PledgedAmount": "13500万股",
+        "PledgeeList": [
+          {
+            "Name": "xxxxxxxxxxxxxxxxxxxx",
+            "KeyNo": "xxxxxxxxxxxxxxx"
+          }
+        ],
+        "PledgorList": [
+          {
+            "Name": "xxx",
+            "KeyNo": "xxxxxxxxxxxxxxxxxxxx"
+          }
+        ]
+      }
+    ]
+  }
+}

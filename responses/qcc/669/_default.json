@@ -1,0 +1,210 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ECISENIORPERSON2022060614352812044347",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 14
+  },
+  "GroupItems": [
+    {
+      "Key": "type",
+      "Items": [
+        {
+          "Value": "0",
+          "Desc": "担任法定代表人的企业",
+          "Count": "9"
+        },
+        {
+          "Value": "1",
+          "Desc": "投资的企业",
+          "Count": "7"
+        },
+        {
+          "Value": "2",
+          "Desc": "任职的企业",
+          "Count": "9"
+        }
+      ]
+    },
+    {
+      "Key": "province",
+      "Items": [
+        {
+          "Value": "BJ",
+          "Desc": "北京",
+          "Count": "10"
+        },
+        {
+          "Value": "SX",
+          "Desc": "山西",
+          "Count": "2"
+        },
+        {
+          "Value": "GD",
+          "Desc": "广东",
+          "Count": "1"
+        },
+        {
+          "Value": "SH",
+          "Desc": "上海",
+          "Count": "1"
+        }
+      ]
+    },
+    {
+      "Key": "status",
+      "Items": [
+        {
+          "Value": "20",
+          "Desc": "存续",
+          "Count": "7"
+        },
+        {
+          "Value": "99,95,97,127,128,118,130,9910",
+          "Desc": "注销",
+          "Count": "7"
+        }
+      ]
+    },
+    {
+      "Key": "industry",
+      "Items": [
+        {
+          "Value": "M",
+          "Desc": "科学研究和技术服务业",
+          "Count": "6"
+        },
+        {
+          "Value": "F",
+          "Desc": "批发和零售业",
+          "Count": "2"
+        },
+        {
+          "Value": "L",
+          "Desc": "租赁和商务服务业",
+          "Count": "2"
+        },
+        {
+          "Value": "R",
+          "Desc": "文化、体育和娱乐业",
+          "Count": "2"
+        },
+        {
+          "Value": "I",
+          "Desc": "信息传输、软件和信息技术服务业",
+          "Count": "1"
+        },
+        {
+          "Value": "J",
+          "Desc": "金融业",
+          "Count": "1"
+        }
+      ]
+    },
+    {
+      "Key": "regcap",
+      "Items": [
+        {
+          "Value": "5",
+          "Desc": "5000万以上",
+          "Count": "4"
+        },
+        {
+          "Value": "4",
+          "Desc": "1000~5000万",
+          "Count": "4"
+        },
+        {
+          "Value": "3",
+          "Desc": "500~1000万",
+          "Count": "0"
+        },
+        {
+          "Value": "2",
+          "Desc": "200~500万",
+          "Count": "1"
+        },
+        {
+          "Value": "1",
+          "Desc": "200万以下",
+          "Count": "5"
+        }
+      ]
+    },
+    {
+      "Key": "percent",
+      "Items": [
+        {
+          "Value": "0,5",
+          "Desc": "不到5%",
+          "Count": "8"
+        },
+        {
+          "Value": "5",
+          "Desc": "5%以上",
+          "Count": "6"
+        },
+        {
+          "Value": "25",
+          "Desc": "25%以上",
+          "Count": "5"
+        },
+        {
+          "Value": "50",
+          "Desc": "50%以上",
+          "Count": "4"
+        },
+        {
+          "Value": "90",
+          "Desc": "90%以上",
+          "Count": "2"
+        }
+      ]
+    }
+  ],
+  "Result": [
+    {
+      "Area": {
+        "City": "北京市",
+        "County": "朝阳区",
+        "Province": "北京市"
+      },
+      "Date": "2011-09-08",
+      "EconKind": "",
+      "ImageUrl": "https://image.qcc.com/logo/9da51287f433eb974e5e4e764765582b.jpg",
+      "Industry": {
+        "Industry": "租赁和商务服务业",
+        "IndustryCode": "L",
+        "SubIndustry": "商务服务业",
+        "SubIndustryCode": "72"
+      },
+      "KeyNo": "xxxxxxxxxxxxxxxxxxxx",
+      "Name": "xxxxxxxxxxxxxxxx",
+      "OperName": "xx",
+      "OperPersonId": "xxxxxxxxxxxxxxxxxxxxxx",
+      "OperType": "1",
+      "RegCap": "100000万元",
+      "RegisteredCapital": "100000",
+      "RegisteredCapitalUnit": "万",
+      "RegisteredCapitalCCY": "CNY",
+      "RelationList": [
+        {
+          "Type": "1",
+          "TypeDesc": "股东",
+          "Value": "92.0714%"
+        },
+        {
+          "Type": "2",
+          "TypeDesc": "任职",
+          "Value": "执行董事"
+        }
+      ],
+      "SXCount": "12",
+      "Status": "存续",
+      "ZXCount": "9",
+      "CreditCode": "xxxxxxxxxxxxxxxxxx"
+    }
+  ]
+}

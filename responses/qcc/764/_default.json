@@ -1,0 +1,26 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 4
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "db8ba1a49a35f0784af64d31d1d3b0f02",
+        "Liandate": "2021-02-02",
+        "Anno": "（2021）京03执恢34号",
+        "Executegov": "北京市第三中级人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2021-09-27",
+        "Executeno": "2019中国贸仲京裁字第0939号",
+        "ActionRemark": "违反财产报告制度",
+        "Amount": "287514248.4"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "PERSONSXCHECK2022022815210497796429"
+}

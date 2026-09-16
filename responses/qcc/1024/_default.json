@@ -1,0 +1,32 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "GUARANTORCHECK2022051010544341533884",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 35
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "GuaranteeType": "连带责任担保,保证担保",
+        "Guarantee": "xxxxxxxxx有限公司",
+        "Vouchee": "xxxxxxxxxxxx有限公司",
+        "PublicDate": "2022-04-23",
+        "Amount": "2000",
+        "Currency": "人民币",
+        "Period": "3",
+        "StartDate": "2021-07-09",
+        "EndDate": "2024-07-08",
+        "IsCompleted": "否",
+        "IsRelated": "否",
+        "TradeDate": "2021-07-09",
+        "ReportDate": "2021-12-31",
+        "ReportType": "年报",
+        "Intro": "为进一步拓宽融资渠道,补充流动资金,xxxxxx有限公司(以下简称“公司”)拟非公开发行公司债券总额不超过(含)人民币10亿元。根据公司债券发行计划,公司拟先非公开发行不超过(含)5亿元债券,公司委托xxxxxx担保有限公司(以下简称“高新投融资”)为公司该5亿元债券的发行提供连带责任保证担保,公司以合法所有并有权处分的财产向高新投融资提供抵押、质押反担保,且公司全资子公司xxxxxxxx有限公司以其合法所有并有权处分的财产为公司向高新投融资提供抵押反担保。"
+      }
+    ]
+  }
+}

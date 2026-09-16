@@ -1,0 +1,125 @@
+{
+  "Result": [
+    {
+      "BasicInfoData": {
+        "RegNo": "xxxxxxxxx",
+        "CompanyName": "xxxxxxxxxxxx",
+        "CreditCode": "xxxxxxxx",
+        "OperatorName": null,
+        "ContactNo": "不公示",
+        "PostCode": "100193",
+        "Address": "北京市海淀区东xxxxxxxxxxxxxxxx",
+        "EmailAddress": "xxxxxxxxxx",
+        "IsStockRightTransfer": "否",
+        "Status": "开业",
+        "HasWebSite": "否",
+        "HasNewStockOrByStock": "否",
+        "EmployeeCount": "企业选择不公示",
+        "BelongTo": "",
+        "CapitalAmount": null,
+        "HasProvideAssurance": "否",
+        "OperationPlaces": null,
+        "MainType": null,
+        "OperationDuration": null,
+        "IfContentSame": null,
+        "DifferentContent": null,
+        "GeneralOperationItem": null,
+        "ApprovedOperationItem": null
+      },
+      "AssetsData": {
+        "TotalAssets": "企业选择不公示",
+        "TotalOwnersEquity": "企业选择不公示",
+        "GrossTradingIncome": "企业选择不公示",
+        "TotalProfit": "企业选择不公示",
+        "MainBusinessIncome": "企业选择不公示",
+        "NetProfit": "企业选择不公示",
+        "TotalTaxAmount": "企业选择不公示",
+        "TotalLiabilities": "企业选择不公示",
+        "BankingCredit": null,
+        "GovernmentSubsidy": null
+      },
+      "ChangeList": [
+        {
+          "No": 0,
+          "ChangeName": "2",
+          "Before": "-226019",
+          "After": "-235541.38",
+          "ChangeDate": "2020-04-25 11:54:45"
+        },
+        {
+          "No": 0,
+          "ChangeName": "2",
+          "Before": "17.88",
+          "After": "375.82",
+          "ChangeDate": "2020-04-25 11:54:45"
+        },
+        {
+          "No": 0,
+          "ChangeName": "2",
+          "Before": "4192444",
+          "After": "5017801.64",
+          "ChangeDate": "2020-04-25 11:54:45"
+        },
+        {
+          "No": 0,
+          "ChangeName": "2",
+          "Before": "4418463",
+          "After": "5253343.02",
+          "ChangeDate": "2020-04-25 11:54:45"
+        }
+      ],
+      "InvestInfoList": [],
+      "PartnerList": [
+        {
+          "No": 1,
+          "Name": "xxxxxxxxx有限公司",
+          "ShouldCapi": "34100",
+          "ShouldDate": "2017-01-15",
+          "ShouldType": "货币",
+          "RealCapi": "34100",
+          "RealDate": "2017-01-15",
+          "RealType": "货币",
+          "Form": "",
+          "InvestmentRatio": "",
+          "KeyNo": "xxxxxxxxxxxxfa1490eb3e094"
+        }
+      ],
+      "ProvideAssuranceList": [],
+      "StockChangeList": [],
+      "WebSiteList": [],
+      "AdministrationLicenseList": [],
+      "BranchList": [],
+      "EmployeeList": [],
+      "SocialInsurance": {
+        "UrbanBasicIns": "114人",
+        "EmployeeBasicIns": "114人",
+        "MaternityIns": "114人",
+        "UnemploymentIns": "114人",
+        "IndustrialInjuryIns": "114人",
+        "EntUrbanBasicInsNum": "企业选择不公示",
+        "EntUnemploymentInsNum": "企业选择不公示",
+        "EntEmployeeBasicInsNum": "企业选择不公示",
+        "EntIndustrialInjuryInsNum": "",
+        "EntMaternityInsNum": "企业选择不公示",
+        "ActUrbanBasicInsAmount": "企业选择不公示",
+        "ActUnemploymentInsAmount": "企业选择不公示",
+        "ActEmployeeBasicInsAmount": "企业选择不公示",
+        "ActIndustrialInjuryInsAmount": "企业选择不公示",
+        "ActMaternityInsAmount": "企业选择不公示",
+        "OweUrbanBasicInsAmount": "企业选择不公示",
+        "OweUnemploymentInsAmount": "企业选择不公示",
+        "OweEmployeeBasicInsAmount": "企业选择不公示",
+        "OweIndustrialInjuryInsAmount": "企业选择不公示",
+        "OweMaternityInsAmount": "企业选择不公示"
+      },
+      "No": 7,
+      "Year": "2019年度报告",
+      "Remarks": null,
+      "HasDetailInfo": "True",
+      "PublishDate": "2020-04-16 00:00:00"
+    }
+  ],
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "AR2021051918412994369766"
+}

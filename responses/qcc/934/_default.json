@@ -1,0 +1,63 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 2
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "44e83cec354d45e17819aa4ea0561751",
+        "RegisterNo": "杭建工商抵登字[2016]第28号",
+        "RegisterDate": "2016-07-27",
+        "DebtSecuredAmount": "200",
+        "Status": "有效",
+        "PledgeeList": [
+          {
+            "Name": "浙江电联担保有限公司",
+            "KeyNo": "e5655c8c70e4ec6306cb2b49f5cc262f"
+          }
+        ],
+        "Pledgor": {
+          "Name": "武义县二轻工业局汽车运输",
+          "KeyNo": "2492a2622ab476dd7b169d5027536045"
+        },
+        "FulfillObligation": "2016年07月27日至2017年07月27日",
+        "OwnershipList": [
+          {
+            "Name": "杭州同皓电器有限公司",
+            "KeyNo": "be3042fde51b30d38afd542f9542a7e9"
+          }
+        ]
+      },
+      {
+        "Id": "a98dc5310b9c1808cef1f487c9e83b56",
+        "RegisterNo": "杭建工商抵登字[2016]第11号",
+        "RegisterDate": "2016-05-25",
+        "DebtSecuredAmount": "400",
+        "Status": "有效",
+        "PledgeeList": [
+          {
+            "Name": "浙江电联担保有限公司",
+            "KeyNo": "e5655c8c70e4ec6306cb2b49f5cc262f"
+          }
+        ],
+        "Pledgor": {
+          "Name": "浙江省缙云县雕塑厂",
+          "KeyNo": "d902ac9b3019e78d9291eaef885d4eeb"
+        },
+        "FulfillObligation": "2016年05月25日至2017年12月25日",
+        "OwnershipList": [
+          {
+            "Name": "杭州申亿实业有限公司",
+            "KeyNo": "7e494992e4b5d15beee008515cfffea9"
+          }
+        ]
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "HISTORYCHATTELMORTGAGECHECK2021012016022833606212"
+}

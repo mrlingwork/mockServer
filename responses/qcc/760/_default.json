@@ -1,0 +1,63 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 90
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "1885c1deea653a6db23346ac76d877fe",
+        "CaseNo": "（2019）赣01执355号",
+        "BiaoDi": "万埠镇时代新城7幢104",
+        "CourtName": "江西省南昌市中级人民法院",
+        "PublicDate": "2019-09-02",
+        "EvaluationResult": "269167.00 至 590064.91",
+        "BiaoDiOwnerList": [
+          {
+            "Name": "江西清晨生态农业发展有限公司",
+            "KeyNo": "c69627f5fd976ddf7a66db7af4c50b29"
+          }
+        ],
+        "RelatedList": [
+          {
+            "Name": "聂春",
+            "KeyNo": "pr94fd9f83df33bfc35a29b4aac74d0e"
+          },
+          {
+            "Name": "聂国亮",
+            "KeyNo": "pr9c03ed165846f0c30d3de7124b9a50"
+          }
+        ]
+      },
+      {
+        "Id": "369d615c9b30452b1361603464fec9f9",
+        "CaseNo": "（2019）赣01执355号",
+        "BiaoDi": "万埠镇时代新城商贸城112铺",
+        "CourtName": "江西省南昌市中级人民法院",
+        "PublicDate": "2019-09-02",
+        "EvaluationResult": "1034715.00",
+        "BiaoDiOwnerList": [
+          {
+            "Name": "江西清晨生态农业发展有限公司",
+            "KeyNo": "c69627f5fd976ddf7a66db7af4c50b29"
+          }
+        ],
+        "RelatedList": [
+          {
+            "Name": "聂春",
+            "KeyNo": "pr94fd9f83df33bfc35a29b4aac74d0e"
+          },
+          {
+            "Name": "聂国亮",
+            "KeyNo": "pr9c03ed165846f0c30d3de7124b9a50"
+          }
+        ]
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "INQUIRYASSESSCHECK2020071618333830866470"
+}

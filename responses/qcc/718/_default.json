@@ -1,0 +1,25 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "RECRUITMENT2023042413591699203118",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 301
+  },
+  "Result": [
+    {
+      "Id": "d02c4exxxxxxxxxx7b85e598e0a",
+      "KeyNo": "9ccexxxxxxxxxxxx79d31",
+      "CompanyName": "xxxx有限责任公司",
+      "Title": "软件开发工程师-c/c++方向",
+      "PublishDate": "2023-04-24",
+      "Salary": "20k-25k",
+      "Province": "",
+      "ProvinceDesc": "北京",
+      "City": "北京",
+      "Experience": "在校/应届",
+      "Education": "本科"
+    }
+  ]
+}

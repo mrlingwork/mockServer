@@ -1,0 +1,24 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 17
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "51972ff75548ac268107a6feef62b2a9",
+        "Title": "2021大数据独角兽企业排行榜",
+        "Type": "品牌产品榜",
+        "Source": "互联网周刊",
+        "Ranking": "12",
+        "Name": "企查查",
+        "PublishDate": "2021-06-08"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "BANGDANCHECK2021070316560960564949"
+}

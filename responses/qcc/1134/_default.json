@@ -1,0 +1,21 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "LABORDELIVERYNOTICECHECK2025060916583830352631",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "CaseNo": "苏园劳仲案字（xxxx）第xxxx号",
+        "Applicant": "xxx",
+        "Respondent": "天津xxxxx有限公司",
+        "PublishDate": "2022-11-03"
+      }
+    ]
+  }
+}

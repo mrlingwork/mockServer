@@ -1,0 +1,37 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HOLDINGCOMPANYCHECK2022071817444082113288",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 24
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "NameCount": "24",
+      "CompanyList": [
+        {
+          "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "Name": "xxxxxxxxxxxxxx有限公司",
+          "PercentTotal": "100%",
+          "ImageUrl": "https://image.qcc.com/logo/xxxxxxxxxxxxx.jpg",
+          "CreditCode": "xxxxxxxxxxxxxxxxxxx",
+          "PathList": [
+            [
+              {
+                "KeyNo": "xxxxxxxxxxxxxxxxxx",
+                "Name": "xxxxxxxxxxxxxxxxxx有限公司",
+                "Percent": "100%",
+                "Level": "1"
+              }
+            ]
+          ],
+          "Status": "存续"
+        }
+      ]
+    }
+  }
+}

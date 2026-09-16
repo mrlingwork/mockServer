@@ -1,0 +1,298 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ECIINFOOVERVIEW2024112711271058581571",
+  "Result": {
+    "PermissionInfo": [
+      {
+        "Name": "",
+        "Province": "总局",
+        "Liandate": "2021-03-23",
+        "CaseNo": "﹝苏园税一﹞许变准字﹝2021﹞第﹝1378﹞号"
+      },
+      {
+        "Name": "",
+        "Province": "总局",
+        "Liandate": "2021-01-28",
+        "CaseNo": "建设工程施工许可证"
+      }
+    ],
+    "Penalty": [
+      {
+        "DocNo": "苏园市监案〔2018〕01524号",
+        "PenaltyType": "广告内容管理",
+        "OfficeName": "苏州工业园区市场监督管理局",
+        "Content": "罚款8万元,法律、法规规定的其他行政处罚方式",
+        "PenaltyDate": "2018-11-20",
+        "PublicDate": "2018-11-20",
+        "Remark": null
+      }
+    ],
+    "Exceptions": [],
+    "ShiXinItems": [],
+    "ZhiXingItems": [],
+    "MPledge": [],
+    "Liquidation": null,
+    "Pledge": [
+      {
+        "CompanyId": "",
+        "RegistNo": "xxxxxxxxxxxxx",
+        "Pledgor": "xxx",
+        "PledgorNo": "",
+        "Pledgee": "xxxxxxxxx有限公司",
+        "PledgeeNo": "",
+        "PledgedAmount": "13500万股",
+        "RegDate": "2019-06-26",
+        "PublicDate": "",
+        "Status": "有效"
+      }
+    ],
+    "SpotCheck": [
+      {
+        "No": null,
+        "ExecutiveOrg": "苏州工业园区市场监督管理局娄葑分局",
+        "Type": "抽查",
+        "Date": "2015-06-24",
+        "Consequence": "正常",
+        "Remark": null
+      }
+    ],
+    "CompanyTaxCreditItems": [
+      {
+        "No": "xxxxxxxxxx",
+        "Name": "xxxxxxxxx",
+        "Year": "2020",
+        "Level": "A"
+      }
+    ],
+    "CompanyProducts": [
+      {
+        "CompanyName": "xxxxxxxxxxxxxxx",
+        "Link": "http://www.qcc.com",
+        "ImageUrl": "https://image.qcc.com/product/19c2ee99-0fc9-4d1f-b374-c6cdb6841c3e.jpg",
+        "Name": "企查查",
+        "Domain": "企业服务",
+        "Tags": "企业服务,工具类,工商服务,企业征信,垂直搜索,金融机构,数据分析,移动互联网,信息平台,搜索引擎",
+        "Description": "企查查是一个一站式企业信息查询平台，通过查询企业信息，查看评价，帮助查询人获取相关信息，用户可以在该平台商查询企业的工商信息、股东法人信息、诉讼失信等信息，产品有APP、网页、微信三种形态。",
+        "Category": ""
+      }
+    ],
+    "PermissionEciInfo": [
+      {
+        "LicensDocNo": "苏园规建消审字【2021】第0074号",
+        "LicensDocName": "县以上主管部门批文",
+        "ValidityFrom": "2021-04-30",
+        "ValidityTo": "2099-12-31",
+        "LicensOffice": "苏州工业园区规建委",
+        "LicensContent": "同意 DK20190082地块1#研发总部大楼（复审）"
+      }
+    ],
+    "PenaltyCreditChina": [],
+    "Partners": [
+      {
+        "KeyNo": "xxxxxxxxxxxxxxxxxxxxxx",
+        "StockName": "xxx",
+        "StockType": "自然人股东",
+        "StockPercent": "28.8334%",
+        "ShouldCapi": "1441.67",
+        "SubscribedCapital": "1441.67",
+        "SubscribedCapitalUnit": "万",
+        "SubscribedCapitalCCY": "CNY",
+        "ShoudDate": "",
+        "InvestType": "",
+        "InvestName": null,
+        "RealCapi": "1441.67",
+        "PaidUpCapital": "1441.67",
+        "PaidUpCapitalUnit": "万",
+        "PaidUpCapitalCCY": "CNY",
+        "CapiDate": null,
+        "TagsList": [
+          "大股东",
+          "实际控制人",
+          "最终受益人"
+        ],
+        "FinalBenefitPercent": "39.9559%",
+        "RelatedProduct": null,
+        "RelatedOrg": null,
+        "Area": ""
+      },
+      {
+        "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxx",
+        "StockName": "xxxxxxxxxxxxxxxxxx",
+        "StockType": "企业法人",
+        "StockPercent": "18.0000%",
+        "ShouldCapi": "900",
+        "ShoudDate": "2020-06-30",
+        "InvestType": "",
+        "InvestName": null,
+        "RealCapi": null,
+        "CapiDate": null,
+        "TagsList": [],
+        "FinalBenefitPercent": "18.0989%",
+        "RelatedProduct": {
+          "Id": "xxxxxxxxxxxxxxxxxxxxxxx",
+          "Name": "Wind资讯",
+          "Round": "战略投资",
+          "FinancingCount": "4"
+        },
+        "RelatedOrg": {
+          "Id": "xxxxxxxxxxxxxxxxxxxxx",
+          "Name": "万得投资"
+        },
+        "Area": "法国"
+      }
+    ],
+    "Employees": [
+      {
+        "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxx",
+        "Name": "xxx",
+        "Job": "董事长"
+      },
+      {
+        "KeyNo": "xxxxxxxxxxxxxxxxxxxx",
+        "Name": "xx",
+        "Job": "董事"
+      }
+    ],
+    "Branches": [
+      {
+        "CompanyId": "e6445fxxxxxe501e23",
+        "RegNo": "MAExxxFW-7",
+        "Name": "xxxxxxxxxxxx",
+        "BelongOrg": "乌鲁木齐市经济技术开发区（头屯河区）市场监督管理局",
+        "CreditCode": "916501xxxxWYNFW7D",
+        "OperName": ""
+      }
+    ],
+    "ChangeRecords": [
+      {
+        "ProjectName": "注册资本变更（注册资金、资金数额等变更）",
+        "BeforeContent": "36000.000000万元",
+        "AfterContent": "36225.000000万元（+225万元）",
+        "ChangeDate": "2023-10-30"
+      },
+      {
+        "ProjectName": "名称变更（字号名称、集团名称等）",
+        "BeforeContent": "xxxxxxxxxxxxxxxxxxx",
+        "AfterContent": "xxxxxxxxx",
+        "ChangeDate": "2020-08-25"
+      }
+    ],
+    "ContactInfo": {
+      "WebSite": [
+        {
+          "Name": null,
+          "Url": "www.qcc.com"
+        }
+      ],
+      "PhoneNumber": "0512-62519280",
+      "Email": "kefu@qichacha.com"
+    },
+    "Industry": {
+      "IndustryCode": "M",
+      "Industry": "科学研究和技术服务业",
+      "SubIndustryCode": "73",
+      "SubIndustry": "研究和试验发展",
+      "MiddleCategoryCode": null,
+      "MiddleCategory": null,
+      "SmallCategoryCode": null,
+      "SmallCategory": null
+    },
+    "Area": {
+      "Province": "江苏省",
+      "City": "苏州市",
+      "County": "苏州工业园区"
+    },
+    "AreaCode": "320571",
+    "EmergingIndustyList": [],
+    "RevokeInfo": null,
+    "InsuredCount": "331",
+    "EnglishName": "Qichacha Tec Co., Ltd.",
+    "PersonScope": "300-399人",
+    "IXCode": null,
+    "TagList": [
+      {
+        "Type": "903",
+        "Name": "存续"
+      },
+      {
+        "Type": "99",
+        "Name": "曾用名"
+      },
+      {
+        "Type": "3",
+        "Name": "C轮"
+      },
+      {
+        "Type": "108",
+        "Name": "高新技术企业"
+      },
+      {
+        "Type": "102",
+        "Name": "独角兽企业"
+      },
+      {
+        "Type": "91",
+        "Name": "科技型中小企业"
+      },
+      {
+        "Type": "95",
+        "Name": "江苏省民营科技企业"
+      }
+    ],
+    "ARContactList": [
+      {
+        "ContactNo": "4009282212",
+        "EmailAddress": "不公示",
+        "Address": "苏州市工业园区东长路88号C1幢5层503室"
+      }
+    ],
+    "EconKindCodeList": [
+      "10"
+    ],
+    "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "Name": "xxxxxxxxxxxxxx",
+    "No": "xxxxxxxxxxxxxx",
+    "BelongOrg": "苏州工业园区市场监督管理局",
+    "OperId": "xxxxxxxxxxxxx",
+    "OperName": "xxx",
+    "DesignatedRepresentativeList": [
+      {
+        "PartnerName": "xxx股权投资有限公司",
+        "DelegatedName": "xxx"
+      }
+    ],
+    "StartDate": "2014-03-12 00:00:00",
+    "EndDate": "",
+    "Status": "存续（在营、开业、在册）",
+    "Province": "JS",
+    "UpdatedDate": "2021-07-03 07:40:40",
+    "CreditCode": "xxxxxxxxxxxxxxxxxxx",
+    "RegistCapi": "5000万元",
+    "RegisteredCapital": "5000",
+    "RegisteredCapitalUnit": "万",
+    "RegisteredCapitalCCY": "CNY",
+    "EconKind": "有限责任公司",
+    "Address": "苏州工业园区东长路88号C1幢5层503室",
+    "Scope": "计算机软件开发、计算机信息技术服务；通信系统自动化软硬件的开发，并提供技术咨询、技术服务；计算机软硬件的销售及维护；软件设计及技术转让，并提供相关技术服务；企业管理咨询；市场调查；企业征信业务；企业信用评估；信用管理咨询。（依法须经批准的项目，经相关部门批准后方可开展经营活动）许可项目：第二类增值电信业务；互联网信息服务（依法须经批准的项目，经相关部门批准后方可开展经营活动，具体经营项目以审批结果为准）一般项目：互联网数据服务；大数据服务；人工智能应用软件开发（除依法须经批准的项目外，凭营业执照依法自主开展经营活动）",
+    "TermStart": "2014-03-12 00:00:00",
+    "TermEnd": "2029-06-28 00:00:00",
+    "CheckDate": "2020-08-25 00:00:00",
+    "OrgNo": "08814094-7",
+    "IsOnStock": "0",
+    "StockNumber": null,
+    "StockType": null,
+    "OriginalName": [
+      {
+        "Name": "xxxxxxxxxxxxxxxxxxxxx",
+        "ChangeDate": "2020-08-26"
+      }
+    ],
+    "ImageUrl": "https://image.qcc.com/logo/f625a5xxxx82ca508f99ffe1b.jpg",
+    "EntType": "0",
+    "RecCap": "5000万元",
+    "PaidUpCapital": "5000",
+    "PaidUpCapitalUnit": "万",
+    "PaidUpCapitalCCY": "CNY"
+  }
+}

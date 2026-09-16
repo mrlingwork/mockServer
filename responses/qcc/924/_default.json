@@ -1,0 +1,35 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HISTORYINVESTMENTCHECK2022090517134234175662",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 19
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "KeyNo": "XXXXXX",
+        "CompanyName": "XXXXX公司",
+        "OperInfo": {
+          "KeyNo": "XXXXXX",
+          "Name": "XXX"
+        },
+        "RegistCapi": "380000万元",
+        "RegisteredCapital": "380000",
+        "RegisteredCapitalUnit": "万",
+        "RegisteredCapitalCCY": "CNY",
+        "FundedRatio": "100%",
+        "Status": "存续",
+        "StartDate": "2015-08-31",
+        "ShouldCapi": "380000万元",
+        "SubscribedCapital": "380000",
+        "SubscribedCapitalUnit": "万",
+        "SubscribedCapitalCCY": "CNY",
+        "ExitDate": "2018-12-31"
+      }
+    ]
+  }
+}

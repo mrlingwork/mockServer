@@ -1,0 +1,1932 @@
+{
+  "_comment": "企查查开放平台数据源。apis 字段原样来自旧 config/apis.json。",
+  "code": "qcc",
+  "name": "企查查开放平台",
+  "basePath": "",
+  "responsesDir": "responses/qcc",
+  "auth": {
+    "type": "none",
+    "keyParam": "key",
+    "timespanHeader": "Timespan",
+    "tokenHeader": "Token",
+    "tokenLocation": "header",
+  "verifyTimespan": true,
+  "timespanToleranceSeconds": 18000,
+    "credentials": [
+      {
+        "appKey": "3f1a9c7e5b2d4a8f9e0c1b6d7a3e5f20",
+        "secretKey": "8D5C4B3A2E1F09876543210FEDCBA987",
+        "remark": "默认联调账号，投产前请替换"
+      },
+      {
+        "appKey": "a1b2c3d4e5f60718293a4b5c6d7e8f90",
+        "secretKey": "0F1E2D3C4B5A69788796A5B4C3D2E1F0",
+        "remark": "备用账号，可用于多方联调隔离"
+      }
+    ]
+  },
+  "envelope": "qcc",
+  "apis": {
+    "213": {
+      "name": "企业年报信息",
+      "path": "/AR/GetAnnualReport",
+      "match": "keyNo",
+      "orderPrefix": "AR",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/213"
+    },
+    "231": {
+      "name": "全国商标查询",
+      "path": "/tm/SearchByApplicant",
+      "match": "keyword",
+      "orderPrefix": "TM",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/231",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 50
+      }
+    },
+    "233": {
+      "name": "著作权软著查询",
+      "path": "/CopyRight/SearchCopyRight",
+      "match": "searchKey",
+      "orderPrefix": "COPYRIGHT",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/233",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 50
+      }
+    },
+    "255": {
+      "name": "资质证书",
+      "path": "/ECICertification/SearchCertification",
+      "match": "searchKey",
+      "orderPrefix": "ECICERTIFICATION",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/255",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20
+      }
+    },
+    "260": {
+      "name": "企业信用决策报告",
+      "path": "/Report/CreateReport",
+      "match": "keyNo",
+      "orderPrefix": "REPORT",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/260",
+      "methods": [
+        "POST",
+        "GET"
+      ]
+    },
+    "271": {
+      "name": "税号开票信息",
+      "path": "/ECICreditCode/GetCreditCodeNew",
+      "match": "keyWord",
+      "orderPrefix": "ECICREDITCODE",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/271"
+    },
+    "410": {
+      "name": "企业工商信息",
+      "path": "/ECIV4/GetBasicDetailsByName",
+      "match": "keyword",
+      "orderPrefix": "ECI",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/410"
+    },
+    "514": {
+      "name": "专利查询",
+      "path": "/PatentV4/Search",
+      "match": "searchKey",
+      "orderPrefix": "PATENTV4",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/514",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 50
+      }
+    },
+    "515": {
+      "name": "备案网站查询",
+      "path": "/WebSiteV4/GetCompanyWebSite",
+      "match": "searchKey",
+      "orderPrefix": "WEBSITE",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/515",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 50
+      }
+    },
+    "521": {
+      "name": "企业业务查询",
+      "path": "/CompanyProductV4/SearchCompanyCompanyProducts",
+      "match": "searchKey",
+      "orderPrefix": "COMPANYPRODUCTV4",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/521",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 50
+      }
+    },
+    "628": {
+      "name": "企业受益股东穿透识别",
+      "path": "/Beneficiary/GetBeneficiary",
+      "match": "companyName",
+      "orderPrefix": "BENEFICIARY",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/628",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "BreakThroughList"
+      }
+    },
+    "642": {
+      "name": "股权穿透(四层)",
+      "path": "/EquityThrough/GetEquityThrough",
+      "match": "keyWord",
+      "orderPrefix": "EQUITYTHROUGH",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/642"
+    },
+    "643": {
+      "name": "实际控制人",
+      "path": "/ActualControl/SuspectedActualControl",
+      "match": "keyWord",
+      "orderPrefix": "ACTUALCONTROL",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/643"
+    },
+    "663": {
+      "name": "企业对外投资穿透(十层)",
+      "path": "/ECIInvestmentThrough/GetInfo",
+      "match": "searchKey",
+      "orderPrefix": "ECIINVESTMENTTHROUGH",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/663",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "BreakThroughList"
+      }
+    },
+    "669": {
+      "name": "企业人员董监高信息",
+      "path": "/ECISeniorPerson/GetList",
+      "match": "searchKey",
+      "orderPrefix": "ECISENIORPERSON",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/669",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20
+      }
+    },
+    "691": {
+      "name": "税务信用",
+      "path": "/TaxCredit/GetList",
+      "match": "searchKey",
+      "orderPrefix": "TAXCREDIT",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/691"
+    },
+    "699": {
+      "name": "上市企业",
+      "path": "/IPO/GetIPODetail",
+      "match": "stockCode",
+      "orderPrefix": "IPO",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/699"
+    },
+    "701": {
+      "name": "新闻舆情",
+      "path": "/CompanyNews/SearchNews",
+      "match": "searchKey",
+      "orderPrefix": "COMPANYNEWS",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/701",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 50
+      }
+    },
+    "718": {
+      "name": "企业招聘信息",
+      "path": "/Recruitment/GetList",
+      "match": "searchKey",
+      "orderPrefix": "RECRUITMENT",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/718",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 50
+      }
+    },
+    "723": {
+      "name": "客户查询",
+      "path": "/Customer/GetList",
+      "match": "searchKey",
+      "orderPrefix": "CUSTOMER",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/723",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 50,
+        "listKey": "ClientList"
+      }
+    },
+    "724": {
+      "name": "供应商查询",
+      "path": "/Supplier/GetList",
+      "match": "searchKey",
+      "orderPrefix": "SUPPLIER",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/724",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 50,
+        "listKey": "DistributorList"
+      }
+    },
+    "726": {
+      "name": "电信许可",
+      "path": "/TelecomLicense/GetList",
+      "match": "searchKey",
+      "orderPrefix": "TELECOMLICENSE",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/726",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 50
+      }
+    },
+    "727": {
+      "name": "债券评级",
+      "path": "/CreditRating/GetList",
+      "match": "searchKey",
+      "orderPrefix": "CREDITRATING",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/727",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20
+      }
+    },
+    "731": {
+      "name": "股东信息(工商登记)",
+      "path": "/ECIPartner/GetList",
+      "match": "searchKey",
+      "orderPrefix": "ECIPARTNER",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/731",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20
+      }
+    },
+    "732": {
+      "name": "主要人员",
+      "path": "/ECIEmployee/GetList",
+      "match": "searchKey",
+      "orderPrefix": "ECIEMPLOYEE",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/732",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20
+      }
+    },
+    "733": {
+      "name": "分支机构",
+      "path": "/ECIBranch/GetList",
+      "match": "searchKey",
+      "orderPrefix": "ECIBRANCH",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/733",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20
+      }
+    },
+    "734": {
+      "name": "变更记录",
+      "path": "/ECIChange/GetList",
+      "match": "searchKey",
+      "orderPrefix": "ECICHANGE",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/734",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 10
+      }
+    },
+    "735": {
+      "name": "企业工商详情",
+      "path": "/ECIInfoVerify/GetInfo",
+      "match": "searchKey",
+      "orderPrefix": "ECI",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/735"
+    },
+    "736": {
+      "name": "企业风险扫描",
+      "path": "/ECIInfoOverview/GetInfo",
+      "match": "searchKey",
+      "orderPrefix": "ECIINFOOVERVIEW",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/736"
+    },
+    "739": {
+      "name": "经营异常核查",
+      "path": "/ExceptionCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "EXCEPTIONCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/739"
+    },
+    "740": {
+      "name": "失信核查",
+      "path": "/ShixinCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "SHIXINCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/740",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "741": {
+      "name": "被执行人核查",
+      "path": "/ZhixingCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "ZHIXINGCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/741",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "742": {
+      "name": "限制高消费核查",
+      "path": "/SumptuaryCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "SUMPTUARYCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/742",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "744": {
+      "name": "司法拍卖核查",
+      "path": "/JudicialSaleCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "JUDICIALSALECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/744",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "745": {
+      "name": "土地抵押核查",
+      "path": "/LandMortgageCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "LANDMORTGAGECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/745",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "746": {
+      "name": "环保处罚核查",
+      "path": "/EnvPunishmentCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "ENVPUNISHMENTCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/746",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "747": {
+      "name": "动产抵押核查",
+      "path": "/ChattelMortgageCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "CHATTELMORTGAGECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/747",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "748": {
+      "name": "严重违法核查",
+      "path": "/SeriousIllegalCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "SERIOUSILLEGALCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/748"
+    },
+    "749": {
+      "name": "简易注销核查",
+      "path": "/SimpleCancelCheck/GetInfo",
+      "match": "searchKey",
+      "orderPrefix": "SIMPLECANCELCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/749"
+    },
+    "750": {
+      "name": "公示催告核查",
+      "path": "/PublishNoticeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PUBLISHNOTICECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/750",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "751": {
+      "name": "股权出质核查",
+      "path": "/EquityPledgedCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "EQUITYPLEDGEDCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/751",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "752": {
+      "name": "股权冻结核查",
+      "path": "/EquityFreezeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "EQUITYFREEZECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/752",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "753": {
+      "name": "股权质押核查",
+      "path": "/StockRightPledgeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "STOCKRIGHTPLEDGECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/753",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "756": {
+      "name": "税收违法核查",
+      "path": "/TaxIllegalCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "TAXILLEGALCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/756",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "757": {
+      "name": "欠税公告核查",
+      "path": "/TaxOweNoticeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "TAXOWENOTICECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/757",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "758": {
+      "name": "终本案件核查",
+      "path": "/EndExecuteCaseCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "ENDEXECUTECASECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/758",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "759": {
+      "name": "送达公告核查",
+      "path": "/DeliveryNoticeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "DELIVERYNOTICECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/759",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "760": {
+      "name": "询价评估核查",
+      "path": "/InquiryAssessCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "INQUIRYASSESSCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/760",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "761": {
+      "name": "破产重整核查",
+      "path": "/BankruptcyCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "BANKRUPTCYCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/761",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "762": {
+      "name": "注销备案核查",
+      "path": "/OffFilingCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "OFFFILINGCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/762"
+    },
+    "763": {
+      "name": "董监高风险扫描",
+      "path": "/PersonRiskCountCheck/GetInfo",
+      "match": "searchKey",
+      "orderPrefix": "PERSONRISKCOUNTCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/763"
+    },
+    "764": {
+      "name": "失信被执行核查【董监高】",
+      "path": "/PersonSXCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONSXCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/764",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "765": {
+      "name": "被执行人核查【董监高】",
+      "path": "/PersonZXCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONZXCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/765",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "766": {
+      "name": "限制高消费核查【董监高】",
+      "path": "/PersonSumptuaryCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONSUMPTUARYCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/766",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "767": {
+      "name": "股权冻结核查【董监高】",
+      "path": "/PersonSEFreezeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONSEFREEZECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/767",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "768": {
+      "name": "股权出质核查【董监高】",
+      "path": "/PersonSEPledgedCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONSEPLEDGEDCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/768",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "769": {
+      "name": "裁判文书核查【董监高】",
+      "path": "/PersonJudgeDocCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONJUDGEDOCCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/769",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "770": {
+      "name": "股权质押核查【董监高】",
+      "path": "/PersonSRPledgeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONSRPLEDGECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/770",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "771": {
+      "name": "终本案件核查【董监高】",
+      "path": "/PersonEndExCaseCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONENDEXCASECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/771",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "772": {
+      "name": "违规处理核查【董监高】",
+      "path": "/PersonIllegalCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONILLEGALCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/772",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "773": {
+      "name": "立案信息核查【董监高】",
+      "path": "/PersonCaseFilingCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONCASEFILINGCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/773",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "774": {
+      "name": "法院公告核查【董监高】",
+      "path": "/PersonCourtNoticeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONCOURTNOTICECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/774",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "775": {
+      "name": "开庭公告核查【董监高】",
+      "path": "/PersonCSACheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONCSACHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/775",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "776": {
+      "name": "送达公告核查【董监高】",
+      "path": "/PersonDeliverNoticeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONDELIVERNOTICECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/776",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "777": {
+      "name": "询价评估核查【董监高】",
+      "path": "/PersonInquiryAssessCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONINQUIRYASSESSCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/777",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "806": {
+      "name": "历史失信信息【董监高】",
+      "path": "/PersonHisSXCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONHISSXCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/806",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "807": {
+      "name": "历史被执行人【董监高】",
+      "path": "/PersonHisZXCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONHISZXCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/807",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "808": {
+      "name": "历史限制高消费【董监高】",
+      "path": "/PersonHisSTCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONHISSTCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/808",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "855": {
+      "name": "企业二要素核验",
+      "path": "/ECITwoElVerify/GetInfo",
+      "match": "creditCode",
+      "orderPrefix": "ECITWOELVERIFY",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/855"
+    },
+    "856": {
+      "name": "企业三要素核验",
+      "path": "/ECIThreeElVerify/GetInfo",
+      "match": "companyName",
+      "orderPrefix": "ECITHREEELVERIFY",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/856"
+    },
+    "865": {
+      "name": "行政处罚核查",
+      "path": "/AdminPenaltyCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "ADMINPENALTYCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/865",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "880": {
+      "name": "所属集团【集团】",
+      "path": "/BelongGroup/GetInfo",
+      "match": "searchKey",
+      "orderPrefix": "BELONGGROUP",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/880"
+    },
+    "882": {
+      "name": "法院公告核查",
+      "path": "/CourtNoticeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "COURTNOTICECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/882",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "883": {
+      "name": "集团成员【集团】",
+      "path": "/GroupMember/GetList",
+      "match": "groupId",
+      "orderPrefix": "GROUPMEMBER",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/883",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "884": {
+      "name": "企业对外投资核查",
+      "path": "/InvestmentCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "INVESTMENTCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/884",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "886": {
+      "name": "企业模糊搜索",
+      "path": "/FuzzySearch/GetList",
+      "match": "searchKey",
+      "orderPrefix": "FUZZYSEARCH",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/886",
+      "paging": {
+        "fixedSize": 5
+      }
+    },
+    "887": {
+      "name": "裁判文书核查",
+      "path": "/JudgmentDocCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "JUDGMENTDOCCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/887",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "888": {
+      "name": "开庭公告核查",
+      "path": "/CourtAnnoCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "COURTANNOCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/888",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "889": {
+      "name": "立案信息核查",
+      "path": "/CaseFilingCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "CASEFILINGCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/889",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "891": {
+      "name": "进出口信用核查",
+      "path": "/OperationCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "OPERATIONCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/891",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "892": {
+      "name": "行政许可核查",
+      "path": "/AdminLicenseCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "ADMINLICENSECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/892",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "896": {
+      "name": "债券明细核查",
+      "path": "/CreditorRightsCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "CREDITORRIGHTSCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/896",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "914": {
+      "name": "上市企业搜索",
+      "path": "/IPOCompany/GetList",
+      "match": "searchKey",
+      "orderPrefix": "IPOCOMPANY",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/914",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "915": {
+      "name": "上市公告搜索",
+      "path": "/IPOAnnouncement/GetList",
+      "match": "searchKey",
+      "orderPrefix": "IPOANNOUNCEMENT",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/915",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "921": {
+      "name": "历史工商信息核查",
+      "path": "/HistoryEciCheck/GetInfo",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYECICHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/921"
+    },
+    "922": {
+      "name": "历史法定代表人核查",
+      "path": "/HistoryOperCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYOPERCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/922"
+    },
+    "923": {
+      "name": "历史高管核查",
+      "path": "/HistoryEmployeeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYEMPLOYEECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/923",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "924": {
+      "name": "历史对外投资核查",
+      "path": "/HistoryInvestmentCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYINVESTMENTCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/924",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "925": {
+      "name": "历史股东核查",
+      "path": "/HistoryPartnerCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYPARTNERCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/925",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "926": {
+      "name": "历史失信核查",
+      "path": "/HistoryShiXinCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYSHIXINCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/926",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "927": {
+      "name": "历史被执行核查",
+      "path": "/HistoryZhiXingCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYZHIXINGCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/927",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "928": {
+      "name": "历史终本案件核查",
+      "path": "/HistoryEndExCaseCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYENDEXCASECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/928",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "929": {
+      "name": "历史限制高消费核查",
+      "path": "/HistorySumptuaryCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYSUMPTUARYCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/929",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "930": {
+      "name": "历史法院公告核查",
+      "path": "/HistoryCNoticeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYCNOTICECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/930",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "931": {
+      "name": "历史送达公告核查",
+      "path": "/HistoryDNoticeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYDNOTICECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/931",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "932": {
+      "name": "历史裁判文书核查",
+      "path": "/HistoryJudgeDocCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYJUDGEDOCCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/932",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "933": {
+      "name": "历史行政处罚核查",
+      "path": "/HistoryAdminPenaltyCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYADMINPENALTYCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/933",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "934": {
+      "name": "历史动产抵押核查",
+      "path": "/HistoryChattelMortgageCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYCHATTELMORTGAGECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/934",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "935": {
+      "name": "历史开庭公告核查",
+      "path": "/HistoryCourtAnnoCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYCOURTANNOCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/935",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "936": {
+      "name": "历史股权出质核查",
+      "path": "/HistoryEquityPledgedCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYEQUITYPLEDGEDCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/936",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "937": {
+      "name": "历史行政许可核查",
+      "path": "/HistoryAdminLicenseCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYADMINLICENSECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/937",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "939": {
+      "name": "历史股权冻结核查",
+      "path": "/HistoryEquityFreezeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYEQUITYFREEZECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/939",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "940": {
+      "name": "历史破产重整核查",
+      "path": "/HistoryBankruptcyCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYBANKRUPTCYCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/940",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "941": {
+      "name": "历史土地抵押核查",
+      "path": "/HistoryLandMortgageCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYLANDMORTGAGECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/941",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "942": {
+      "name": "控制企业核查",
+      "path": "/HoldingCompanyCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HOLDINGCOMPANYCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/942",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data.CompanyList"
+      }
+    },
+    "943": {
+      "name": "董监高控制企业核查",
+      "path": "/PersonHoldingCompanyCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONHOLDINGCOMPANYCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/943",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data.CompanyList"
+      }
+    },
+    "944": {
+      "name": "历史担任法定代表人【董监高】",
+      "path": "/PersonHisOperCompanyCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONHISOPERCOMPANYCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/944",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "945": {
+      "name": "历史对外投资【董监高】",
+      "path": "/PersonHisInvestCompanyCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONHISINVESTCOMPANYCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/945",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "946": {
+      "name": "历史在外任职【董监高】",
+      "path": "/PersonHisJobCompanyCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONHISJOBCOMPANYCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/946",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "948": {
+      "name": "空壳扫描",
+      "path": "/ShellScan/GetList",
+      "match": "searchKey",
+      "orderPrefix": "SHELLSCAN",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/948"
+    },
+    "949": {
+      "name": "准入尽职调查",
+      "path": "/AcctScan/GetInfo",
+      "match": "searchKey",
+      "orderPrefix": "ACCTSCAN",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/949"
+    },
+    "950": {
+      "name": "融资信息核查",
+      "path": "/CompanyFinancingSearch/GetList",
+      "match": "searchKey",
+      "orderPrefix": "COMPANYFINANCINGSEARCH",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/950",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "951": {
+      "name": "历史经营异常核查",
+      "path": "/HistoryExceptionCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYEXCEPTIONCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/951",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "953": {
+      "name": "双随机检查",
+      "path": "/DoubleRandomCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "DOUBLERANDOMCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/953",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "958": {
+      "name": "招投标信息",
+      "path": "/TenderCheck/GetList",
+      "match": "keyword",
+      "orderPrefix": "TENDERCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/958",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "959": {
+      "name": "上榜榜单",
+      "path": "/BangDanCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "BANGDANCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/959",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "961": {
+      "name": "企业经营真实痕迹核查",
+      "path": "/BusinessRealTraceCheck/GetInfo",
+      "match": "searchKey",
+      "orderPrefix": "BUSINESSREALTRACECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/961"
+    },
+    "962": {
+      "name": "企业图谱",
+      "path": "/CompanyGraphCheck/GetInfo",
+      "match": "searchKey",
+      "orderPrefix": "COMPANYGRAPHCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/962"
+    },
+    "979": {
+      "name": "抽查检查核查",
+      "path": "/SpotCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "SPOTCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/979",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "980": {
+      "name": "清算核查",
+      "path": "/LiquidationCheck/GetDetail",
+      "match": "searchKey",
+      "orderPrefix": "LIQUIDATIONCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/980"
+    },
+    "987": {
+      "name": "限制出境核查【董监高】",
+      "path": "/PersonSelfLimitExitCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PERSONSELFLIMITEXITCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/987",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "988": {
+      "name": "限制出境核查",
+      "path": "/LimitExitCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "LIMITEXITCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/988",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "989": {
+      "name": "国有土地受让",
+      "path": "/LandMergeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "LANDMERGECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/989",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "990": {
+      "name": "历史环保处罚核查",
+      "path": "/HistoryEnvPunishmentCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYENVPUNISHMENTCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/990",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "991": {
+      "name": "中国香港企业实时信息",
+      "path": "/HKData/CreateOrder",
+      "match": "hkEntityName",
+      "orderPrefix": "HKDATA",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/991"
+    },
+    "997": {
+      "name": "国际专利",
+      "path": "/InternationalPatentCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "INTERNATIONALPATENTCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/997",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 50,
+        "listKey": "Data"
+      }
+    },
+    "998": {
+      "name": "中国香港企业信息",
+      "path": "/HKNRTData/CreateOrder",
+      "match": "hkEntityName",
+      "orderPrefix": "HKNRTDATA",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/998"
+    },
+    "1001": {
+      "name": "企业荣誉",
+      "path": "/HonorQualification/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HONORQUALIFICATION",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1001",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "1002": {
+      "name": "企业关联关系",
+      "path": "/ECIRelationships/GetInfo",
+      "match": "searchKey1",
+      "orderPrefix": "ECIRELATIONSHIPS",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1002"
+    },
+    "1003": {
+      "name": "受益所有人",
+      "path": "/BeneficialOwner/GetInfo",
+      "match": "companyName",
+      "orderPrefix": "BENEFICIALOWNER",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1003"
+    },
+    "1022": {
+      "name": "历史欠税公告核查",
+      "path": "/HistoryTaxOweNoticeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYTAXOWENOTICECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1022",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "1023": {
+      "name": "历史严重违法核查",
+      "path": "/HistorySeriousIllegalCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYSERIOUSILLEGALCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1023"
+    },
+    "1024": {
+      "name": "担保明细核查",
+      "path": "/GuarantorCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "GUARANTORCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1024",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "1025": {
+      "name": "违约事项核查",
+      "path": "/CreditorBreachCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "CREDITORBREACHCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1025",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "1029": {
+      "name": "知识产权出质核查",
+      "path": "/IPRPledgeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "IPRPLEDGECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1029",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "1034": {
+      "name": "标准信息",
+      "path": "/StandardCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "STANDARDCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1034",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "1051": {
+      "name": "被执行人详情",
+      "path": "/ZhixingDetail/GetDetail",
+      "match": "id",
+      "orderPrefix": "ZHIXINGDETAIL",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1051"
+    },
+    "1052": {
+      "name": "失信详情",
+      "path": "/ShixinDetail/GetDetail",
+      "match": "id",
+      "orderPrefix": "SHIXINDETAIL",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1052"
+    },
+    "1053": {
+      "name": "限制高消费详情",
+      "path": "/SumptuaryDetail/GetDetail",
+      "match": "id",
+      "orderPrefix": "SUMPTUARYCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1053"
+    },
+    "1055": {
+      "name": "裁判文书详情",
+      "path": "/JudgmentDocDetail/GetDetail",
+      "match": "id",
+      "orderPrefix": "JUDGMENTDOCDETAIL",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1055"
+    },
+    "1056": {
+      "name": "法院公告详情",
+      "path": "/CourtNoticeDetail/GetDetail",
+      "match": "id",
+      "orderPrefix": "COURTNOTICEDETAIL",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1056"
+    },
+    "1057": {
+      "name": "开庭公告详情",
+      "path": "/CourtAnnoDetail/GetDetail",
+      "match": "id",
+      "orderPrefix": "COURTANNODETAIL",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1057"
+    },
+    "1061": {
+      "name": "立案信息详情",
+      "path": "/CaseFilingDetail/GetDetail",
+      "match": "id",
+      "orderPrefix": "CASEFILINGDETAIL",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1061"
+    },
+    "1102": {
+      "name": "企业店铺信息",
+      "path": "/CompanyShopInfo/GetInfo",
+      "match": "searchKey",
+      "orderPrefix": "COMPANYSHOPINFO",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1102"
+    },
+    "1103": {
+      "name": "企业当月销售",
+      "path": "/CompanyMonthSale/GetInfo",
+      "match": "searchKey",
+      "orderPrefix": "COMPANYMONTHSALE",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1103"
+    },
+    "1104": {
+      "name": "企业累计销售",
+      "path": "/CompanySumSale/GetInfo",
+      "match": "searchKey",
+      "orderPrefix": "COMPANYSUMSALE",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1104"
+    },
+    "1105": {
+      "name": "企业历史销售",
+      "path": "/CompanyHistorySale/GetInfo",
+      "match": "searchKey",
+      "orderPrefix": "COMPANYHISTORYSALE",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1105"
+    },
+    "1106": {
+      "name": "店铺基本信息",
+      "path": "/ShopInfo/GetInfo",
+      "match": "platformId",
+      "orderPrefix": "SHOPINFO",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1106"
+    },
+    "1107": {
+      "name": "店铺当月销售",
+      "path": "/ShopMonthSale/GetInfo",
+      "match": "platformId",
+      "orderPrefix": "SHOPMONTHSALE",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1107"
+    },
+    "1108": {
+      "name": "店铺累计销售",
+      "path": "/ShopSumSale/GetInfo",
+      "match": "platformId",
+      "orderPrefix": "SHOPSUMSALE",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1108"
+    },
+    "1109": {
+      "name": "店铺历史销售",
+      "path": "/ShopHistorySale/GetInfo",
+      "match": "platformId",
+      "orderPrefix": "SHOPHISTORYSALE",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1109"
+    },
+    "1115": {
+      "name": "科创分",
+      "path": "/TechScore/GetInfo",
+      "match": "searchKey",
+      "orderPrefix": "TECHSCORE",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1115"
+    },
+    "1116": {
+      "name": "企查分",
+      "path": "/CreditScore/GetInfo",
+      "match": "searchKey",
+      "orderPrefix": "CREDITSCORE",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1116"
+    },
+    "1120": {
+      "name": "诉前调解核查",
+      "path": "/PrelitigationMediationCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "PRELITIGATIONMEDIATIONCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1120",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "1121": {
+      "name": "历史诉前调解核查",
+      "path": "/HistoryPrelitigationMediationCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HISTORYPRELITIGATIONMEDIATIONCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1121",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "1124": {
+      "name": "企业财税数据",
+      "path": "/TaxData/CreateOrder",
+      "match": "searchKey",
+      "orderPrefix": "TAXDATA",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1124",
+      "methods": [
+        "POST",
+        "GET"
+      ]
+    },
+    "1127": {
+      "name": "惩戒名单核查",
+      "path": "/DisciplinaryCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "DISCIPLINARYCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1127",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "1128": {
+      "name": "环保信用评价",
+      "path": "/EnvCreditEvaluation/GetList",
+      "match": "searchKey",
+      "orderPrefix": "ENVCREDITEVALUATION",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1128",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20
+      }
+    },
+    "1130": {
+      "name": "中国香港企业公告列表",
+      "path": "/HKAnnouncementList/GetList",
+      "match": "searchKey",
+      "orderPrefix": "HKANNOUNCEMENTLIST",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1130",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 10
+      }
+    },
+    "1131": {
+      "name": "中国香港企业公告文件",
+      "path": "/HKDoc/CreateOrder",
+      "match": "searchKey",
+      "orderPrefix": "HKDOC",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1131"
+    },
+    "1132": {
+      "name": "税务非正常户核查",
+      "path": "/TaxAbnormalCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "TAXABNORMALCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1132",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "1133": {
+      "name": "开庭公告核查(劳动仲裁)",
+      "path": "/LaborCourtAnnoCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "LABORCOURTANNOCHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1133",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "1134": {
+      "name": "送达公告核查(劳动仲裁)",
+      "path": "/LaborDeliveryNoticeCheck/GetList",
+      "match": "searchKey",
+      "orderPrefix": "LABORDELIVERYNOTICECHECK",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1134",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "1137": {
+      "name": "企业公告核查",
+      "path": "/CompanyAnnouncement/GetList",
+      "match": "searchKey",
+      "orderPrefix": "COMPANYANNOUNCEMENT",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/1137",
+      "paging": {
+        "defaultPageSize": 10,
+        "maxPageSize": 20,
+        "listKey": "Data"
+      }
+    },
+    "2001": {
+      "name": "企业信息核验",
+      "path": "/EnterpriseInfo/Verify",
+      "match": "searchKey",
+      "orderPrefix": "ENTERPRISEINFO",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/2001"
+    },
+    "2003": {
+      "name": "客户身份识别",
+      "path": "/CustomerDueDiligence/KYC",
+      "match": "searchKey",
+      "orderPrefix": "ENTERPRISEINFO",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/2003"
+    },
+    "2006": {
+      "name": "合作风险排查",
+      "path": "/RiskControl/Scan",
+      "match": "searchKey",
+      "orderPrefix": "ENTERPRISEINFO",
+      "minMatchLength": 2,
+      "doc": "https://openapi.qcc.com/dataApi/2006"
+    },
+    "_comment": "接口注册表（全量，取自 https://openapi.qcc.com/dataApi ，共 167 个接口）。每个接口只描述：path(路径)、match(用哪个请求参数比对文件名)、paging(分页规则/最大条数/listKey 数组字段路径，支持 a.b 点路径)、orderPrefix(订单号前缀)、minMatchLength(匹配参数最小长度)。响应报文放在 responses/<apiCode>/<场景名>.json，文件名即匹配关键词，_default.json 为兜底。"
+  }
+}

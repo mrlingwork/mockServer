@@ -1,0 +1,18 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ENVCREDITEVALUATION2024103017521618267889",
+  "Paging": {
+    "PageSize": 20,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": [
+    {
+      "Date": "2024-10-04",
+      "PreLevel": "",
+      "AfterLevel": "警示",
+      "OrgName": "xxx市生态环境局xx分局"
+    }
+  ]
+}

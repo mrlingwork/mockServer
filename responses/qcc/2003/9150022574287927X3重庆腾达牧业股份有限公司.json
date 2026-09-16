@@ -1,0 +1,1310 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "CUSTOMERDUEDILIGENCE2026072917444598754774",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "KeyNo": "2rjlvyji5bvph9hjsahpik33evl9rb9jka",
+      "Name": "重庆腾达牧业股份有限公司",
+      "CreditCode": "9150022574287927X3",
+      "OperName": "蒋洁府",
+      "DesignatedRepresentativeList": [],
+      "Status": "存续（在营、开业、在册）",
+      "StartDate": "2002-10-18",
+      "RegistCapi": "4623万元",
+      "RegisteredCapital": "4623",
+      "RegisteredCapitalUnit": "万",
+      "RegisteredCapitalCCY": "CNY",
+      "RealCapi": "4623万元",
+      "PaidUpCapital": "4623",
+      "PaidUpCapitalUnit": "万",
+      "PaidUpCapitalCCY": "CNY",
+      "OrgNo": "74287927-X",
+      "No": "500225000008004",
+      "TaxNo": "9150022574287927X3",
+      "EconKind": "股份有限公司",
+      "TermStart": "2002-10-18",
+      "TermEnd": "",
+      "TaxpayerType": "一般纳税人",
+      "PersonScope": "少于50人",
+      "InsuredCount": "8",
+      "CheckDate": "2023-02-13",
+      "AreaCode": "500111",
+      "Area": {
+        "Province": "重庆市",
+        "City": "重庆市",
+        "County": "大足区"
+      },
+      "BelongOrg": "重庆市大足区市场监督管理局",
+      "ImExCode": "",
+      "Industry": {
+        "IndustryCode": "A",
+        "Industry": "农、林、牧、渔业",
+        "SubIndustryCode": "03",
+        "SubIndustry": "畜牧业",
+        "MiddleCategoryCode": "031",
+        "MiddleCategory": "牲畜饲养",
+        "SmallCategoryCode": "0314",
+        "SmallCategory": "羊的饲养"
+      },
+      "EnglishName": "Chongqing Tengda Animal Husbandry Co., Ltd.",
+      "Address": "重庆市大足区石马镇太平社区九组",
+      "AddressPostalCode": "402360",
+      "AnnualAddress": "",
+      "AnnualAddressPostalCode": "",
+      "Scope": "许可项目：餐饮服务；家禽屠宰；食品生产；食品互联网销售；食品销售。（依法须经批准的项目，经相关部门批准后方可开展经营活动，具体经营项目以相关部门批准文件或许可证件为准）一般项目：外卖递送服务；餐饮管理；食品销售（仅销售预包装食品）；食品互联网销售（仅销售预包装食品）；货物进出口；繁育、推广种畜禽；经营商品畜禽；农副产品收购、销售，畜禽养殖、销售；畜禽定点屠宰；肉食品加工、销售；农村农田、水利、公路、电力、沼气和农村生态环境建设；农业综合基础设施建设；水利水电工程运行管理、养护建设、维修；蔬菜、水果、农作物、苗木种植销售（不含林木种子生产、经营）。（除依法须经批准的项目外，凭营业执照依法自主开展经营活动）",
+      "EntType": "0",
+      "OrgCodeList": [
+        {
+          "PrimaryCode": "100100",
+          "SecondaryCode": "100105"
+        }
+      ],
+      "ImageUrl": "https://image.qcc.com/logo/2f1160e0aec25bded34566c91a77339f.jpg",
+      "RevokeInfo": null,
+      "OriginalName": [
+        {
+          "Name": "重庆腾达牧业有限公司",
+          "ChangeDate": "2022-03-25"
+        }
+      ],
+      "StockInfo": {
+        "StockNumber": "301145",
+        "StockType": "新四板"
+      },
+      "ContactInfo": {
+        "WebSiteList": null,
+        "Email": "27369872@qq.com",
+        "MoreEmailList": [
+          {
+            "Email": "254297666@qq.com",
+            "Source": "2020年报"
+          }
+        ],
+        "Tel": "023-43410116",
+        "MoreTelList": [
+          {
+            "Tel": "023-43410116",
+            "Source": "企业官网"
+          },
+          {
+            "Tel": "18883799905",
+            "Source": "2025年报"
+          },
+          {
+            "Tel": "18223311870",
+            "Source": "2023年报"
+          },
+          {
+            "Tel": "023-43789901",
+            "Source": "2022年报"
+          },
+          {
+            "Tel": "023-64386879",
+            "Source": "2018年报"
+          },
+          {
+            "Tel": "023-43400133",
+            "Source": "2017年报"
+          }
+        ],
+        "MoreAddressList": null
+      },
+      "LongLat": {
+        "Longitude": "105.855244",
+        "Latitude": "29.642639"
+      },
+      "BankInfo": {
+        "Bank": "农行重庆大足支行",
+        "BankAccount": "31210101040008049",
+        "Name": "重庆腾达牧业股份有限公司",
+        "CreditCode": "9150022574287927X3",
+        "Address": "重庆市大足区石马镇太平社区九组",
+        "Tel": "023-43410116"
+      },
+      "IsSmall": "0",
+      "Scale": "M",
+      "QccIndustry": {
+        "AName": "农林牧渔",
+        "BName": "畜牧业",
+        "CName": "牲畜饲养",
+        "DName": "羊的饲养"
+      },
+      "IsOfficialEnglish": "0",
+      "CompanyType": "2",
+      "FinancialInstitutionType": "",
+      "MainProductList": [
+        "大足黑山羊",
+        "黑山羊",
+        "种植业",
+        "餐饮服务",
+        "外卖送餐服务",
+        "禽类屠宰",
+        "食品",
+        "食品销售",
+        "商品进出口贸易",
+        "畜禽养殖"
+      ],
+      "PartnerList": [
+        {
+          "KeyNo": "8h3aiyvmsklrabvjapp5vplah5mevielje",
+          "StockName": "重庆市大足区鑫发建设集团有限公司",
+          "StockType": "企业法人",
+          "StockPercent": "99.00%",
+          "ShouldCapi": "4576.77",
+          "SubscribedCapital": "4576.77",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "ShoudDate": "2021-12-31",
+          "StakeDate": "",
+          "CreditCode": "915002256664293560",
+          "Area": "",
+          "SubscribedList": []
+        },
+        {
+          "KeyNo": "eih3eyb9hmasa5ejm9lkrklm5isl3prbpl",
+          "StockName": "重庆市大足区兴顺林业开发有限公司",
+          "StockType": "企业法人",
+          "StockPercent": "1.00%",
+          "ShouldCapi": "46.23",
+          "SubscribedCapital": "46.23",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "ShoudDate": "2021-12-31",
+          "StakeDate": "2022-03-09",
+          "CreditCode": "91500225MA5UCM6A9B",
+          "Area": "",
+          "SubscribedList": []
+        }
+      ],
+      "PubPartnerList": null,
+      "EmployeeList": [
+        {
+          "KeyNo": "pr5riy9bimsmps3jrhj3srp5rr5bpbimls",
+          "Name": "蒋洁府",
+          "Job": "董事长,经理"
+        },
+        {
+          "KeyNo": "pkvhhye0lv3hkvpj9j5vhapvpij9elmbk3",
+          "Name": "刘贤峰",
+          "Job": "董事"
+        },
+        {
+          "KeyNo": "p5lmbya033rbpkkjmarkj9ask35r5b59rr",
+          "Name": "施国华",
+          "Job": "董事"
+        },
+        {
+          "KeyNo": "pvjrpy50jkhrv9ajvkjkb3bphjaphv3pp3",
+          "Name": "龚一凡",
+          "Job": "董事"
+        },
+        {
+          "KeyNo": "p5l5jyb0hjm5v5rjpvm3ps9veia9p5ehbv",
+          "Name": "罗觉彬",
+          "Job": "董事"
+        }
+      ],
+      "PubEmployeeList": null,
+      "BranchList": null,
+      "ChangeList": [
+        {
+          "ProjectName": "章程备案",
+          "ChangeDate": "2025-06-13",
+          "BeforeList": [
+            "章程备案"
+          ],
+          "AfterList": [
+            "章程备案"
+          ],
+          "ChangeSubject": "章程备案"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2025-06-13",
+          "BeforeList": [
+            "施国华,职务:董事",
+            "刘贤峰,职务:董事",
+            "龚一凡,职务:董事",
+            "蒋洁府*,职务:董事长",
+            "蒋洁府*,职务:经理",
+            "罗觉彬,职务:监事",
+            "谢光华,职务:董事【退出】"
+          ],
+          "AfterList": [
+            "施国华,职务:董事",
+            "刘贤峰,职务:董事",
+            "龚一凡,职务:董事",
+            "蒋洁府*,职务:董事长",
+            "蒋洁府*,职务:经理",
+            "罗觉彬,职务:董事"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "章程备案",
+          "ChangeDate": "2025-02-13",
+          "BeforeList": [
+            "章程备案"
+          ],
+          "AfterList": [
+            "章程备案"
+          ],
+          "ChangeSubject": "章程备案"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2025-02-13",
+          "BeforeList": [
+            "谢光华,职务:董事",
+            "施国华,职务:董事",
+            "刘贤峰,职务:董事",
+            "龚一凡,职务:董事",
+            "罗觉彬,职务:监事会主席",
+            "蒋洁府*,职务:董事长兼总经理",
+            "罗萍,职务:监事【退出】",
+            "王尔华,职务:监事【退出】"
+          ],
+          "AfterList": [
+            "谢光华,职务:董事",
+            "施国华,职务:董事",
+            "刘贤峰,职务:董事",
+            "龚一凡,职务:董事",
+            "蒋洁府*,职务:董事长",
+            "罗觉彬,职务:监事",
+            "蒋洁府*,职务:经理"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "章程备案",
+          "ChangeDate": "2023-04-24",
+          "BeforeList": [
+            "章程备案"
+          ],
+          "AfterList": [
+            "章程备案"
+          ],
+          "ChangeSubject": "章程备案"
+        },
+        {
+          "ProjectName": "章程备案",
+          "ChangeDate": "2023-02-13",
+          "BeforeList": [
+            "章程备案"
+          ],
+          "AfterList": [
+            "章程备案"
+          ],
+          "ChangeSubject": "章程备案"
+        },
+        {
+          "ProjectName": "经营范围变更（含业务范围变更）",
+          "ChangeDate": "2023-02-13",
+          "BeforeList": [
+            "许可项目:餐饮服务,家禽屠宰,食品生产,食品互联网销售,食品销售（依法须经批准的项目,经相关部门批准后方可开展经营活动,具体经营项目以相关部门批准文件或许可证件为准）一般项目:繁育、推广种畜禽",
+            "经营商品畜禽",
+            "农副产品收购、销售,畜禽养殖、销售",
+            "畜禽定点屠宰",
+            "肉食品加工、销售",
+            "农村农田、水利、公路、电力、沼气和农村生态环境建设",
+            "农业综合基础设施建设",
+            "水利水电工程运行管理、养护建设、维修",
+            "蔬菜、水果、农作物、苗木种植销售（不含林木种子生产、经营）,外卖递送服务,餐饮管理,食品销售（仅销售预包装食品）,食品互联网销售（仅销售预包装食品）（除依法须经批准的项目外,凭营业执照依法自主开展经营活动）"
+          ],
+          "AfterList": [
+            "许可项目:餐饮服务",
+            "家禽屠宰",
+            "食品生产",
+            "食品互联网销售",
+            "食品销售。（依法须经批准的项目,经相关部门批准后方可开展经营活动,具体经营项目以相关部门批准文件或许可证件为准）一般项目:外卖递送服务",
+            "餐饮管理",
+            "食品销售（仅销售预包装食品）",
+            "食品互联网销售（仅销售预包装食品）",
+            "货物进出口",
+            "繁育、推广种畜禽",
+            "经营商品畜禽",
+            "农副产品收购、销售,畜禽养殖、销售",
+            "畜禽定点屠宰",
+            "肉食品加工、销售",
+            "农村农田、水利、公路、电力、沼气和农村生态环境建设",
+            "农业综合基础设施建设",
+            "水利水电工程运行管理、养护建设、维修",
+            "蔬菜、水果、农作物、苗木种植销售（不含林木种子生产、经营）。（除依法须经批准的项目外,凭营业执照依法自主开展经营活动）"
+          ],
+          "ChangeSubject": "经营范围变更"
+        },
+        {
+          "ProjectName": "章程备案",
+          "ChangeDate": "2022-04-11",
+          "BeforeList": [
+            "章程备案"
+          ],
+          "AfterList": [
+            "章程备案"
+          ],
+          "ChangeSubject": "章程备案"
+        },
+        {
+          "ProjectName": "投资人变更（包括出资额、出资方式、出资日期、投资人名称等）",
+          "ChangeDate": "2022-04-11",
+          "BeforeList": [
+            "投资人备案"
+          ],
+          "AfterList": [
+            "投资人备案"
+          ],
+          "ChangeSubject": "股东、发起人变更"
+        },
+        {
+          "ProjectName": "投资人变更（包括出资额、出资方式、出资日期、投资人名称等）",
+          "ChangeDate": "2022-03-25",
+          "BeforeList": [
+            "重庆市大足区雨林林业开发有限公司",
+            "重庆市大足区鑫发建设集团有限公司"
+          ],
+          "AfterList": [
+            "重庆市大足区雨林林业开发股份有限公司【名称变更】",
+            "重庆市大足区鑫发建设集团有限公司"
+          ],
+          "ChangeSubject": "股东、发起人变更"
+        },
+        {
+          "ProjectName": "市场主体类型变更",
+          "ChangeDate": "2022-03-25",
+          "BeforeList": [
+            "有限责任公司（自然人投资或控股）（私营）"
+          ],
+          "AfterList": [
+            "股份有限公司（非上市、自然人投资或控股）（私营）"
+          ],
+          "ChangeSubject": "企业类型变更"
+        },
+        {
+          "ProjectName": "名称变更（字号名称、集团名称等）",
+          "ChangeDate": "2022-03-25",
+          "BeforeList": [
+            "重庆腾达牧业有限公司（2002-10-18 至 2022-03-25）"
+          ],
+          "AfterList": [
+            "重庆腾达牧业股份有限公司"
+          ],
+          "ChangeSubject": "企业名称变更"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2022-03-25",
+          "BeforeList": [
+            "主要人员信息变更"
+          ],
+          "AfterList": [
+            "主要人员信息变更"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "投资人变更（包括出资额、出资方式、出资日期、投资人名称等）",
+          "ChangeDate": "2022-03-09",
+          "BeforeList": [
+            "重庆市大足区鑫发建设集团有限公司"
+          ],
+          "AfterList": [
+            "重庆市大足区鑫发建设集团有限公司（持股-1%）",
+            "重庆市大足区雨林林业开发有限公司【新进】（持股+1%）"
+          ],
+          "ChangeSubject": "股东、发起人变更"
+        },
+        {
+          "ProjectName": "市场主体类型变更",
+          "ChangeDate": "2022-03-09",
+          "BeforeList": [
+            "有限责任公司（非自然人投资或控股的法人独资）（内资）"
+          ],
+          "AfterList": [
+            "有限责任公司（自然人投资或控股）（私营）"
+          ],
+          "ChangeSubject": "企业类型变更"
+        },
+        {
+          "ProjectName": "经营范围变更（含业务范围变更）",
+          "ChangeDate": "2022-03-09",
+          "BeforeList": [
+            "许可项目:餐饮服务",
+            "家禽屠宰",
+            "食品生产",
+            "食品互联网销售",
+            "食品销售。（依法须经批准的项目,经相关部门批准后方可开展经营活动,具体经营项目以相关部门批准文件或许可证件为准）一般项目:外卖递送服务",
+            "餐饮管理",
+            "食品销售（仅销售预包装食品）",
+            "食品互联网销售（仅销售预包装食品）",
+            "繁育、推广种畜禽",
+            "经营商品畜禽",
+            "农副产品收购、销售,畜禽养殖、销售",
+            "畜禽定点屠宰",
+            "肉食品加工、销售",
+            "农村农田、水利、公路、电力、沼气和农村生态环境建设",
+            "农业综合基础设施建设",
+            "水利水电工程运行管理、养护建设、维修",
+            "蔬菜、水果、农作物、苗木种植销售（不含林木种子生产、经营）。（除依法须经批准的项目外,凭营业执照依法自主开展经营活动）"
+          ],
+          "AfterList": [
+            "许可项目:餐饮服务,家禽屠宰,食品生产,食品互联网销售,食品销售（依法须经批准的项目,经相关部门批准后方可开展经营活动,具体经营项目以相关部门批准文件或许可证件为准）一般项目:繁育、推广种畜禽",
+            "经营商品畜禽",
+            "农副产品收购、销售,畜禽养殖、销售",
+            "畜禽定点屠宰",
+            "肉食品加工、销售",
+            "农村农田、水利、公路、电力、沼气和农村生态环境建设",
+            "农业综合基础设施建设",
+            "水利水电工程运行管理、养护建设、维修",
+            "蔬菜、水果、农作物、苗木种植销售（不含林木种子生产、经营）,外卖递送服务,餐饮管理,食品销售（仅销售预包装食品）,食品互联网销售（仅销售预包装食品）（除依法须经批准的项目外,凭营业执照依法自主开展经营活动）"
+          ],
+          "ChangeSubject": "经营范围变更"
+        },
+        {
+          "ProjectName": "章程备案",
+          "ChangeDate": "2022-03-03",
+          "BeforeList": [
+            "章程备案"
+          ],
+          "AfterList": [
+            "章程备案"
+          ],
+          "ChangeSubject": "章程备案"
+        },
+        {
+          "ProjectName": "经营范围变更（含业务范围变更）",
+          "ChangeDate": "2022-03-03",
+          "BeforeList": [
+            "许可项目:餐饮服务,食品经营（销售预包装食品）（依法须经批准的项目,经相关部门批准后方可开展经营活动,具体经营项目以相关部门批准文件或许可证件为准）一般项目:繁育、推广种畜禽",
+            "经营商品畜禽",
+            "农副产品收购、销售,畜禽养殖、销售",
+            "畜禽定点屠宰",
+            "肉食品加工、销售",
+            "农村农田、水利、公路、电力、沼气和农村生态环境建设",
+            "农业综合基础设施建设",
+            "水利水电工程运行管理、养护建设、维修",
+            "蔬菜、水果、农作物、苗木种植销售（不含林木种子生产、经营）,外卖递送服务,餐饮管理（除依法须经批准的项目外,凭营业执照依法自主开展经营活动）"
+          ],
+          "AfterList": [
+            "许可项目:餐饮服务",
+            "家禽屠宰",
+            "食品生产",
+            "食品互联网销售",
+            "食品销售。（依法须经批准的项目,经相关部门批准后方可开展经营活动,具体经营项目以相关部门批准文件或许可证件为准）一般项目:外卖递送服务",
+            "餐饮管理",
+            "食品销售（仅销售预包装食品）",
+            "食品互联网销售（仅销售预包装食品）",
+            "繁育、推广种畜禽",
+            "经营商品畜禽",
+            "农副产品收购、销售,畜禽养殖、销售",
+            "畜禽定点屠宰",
+            "肉食品加工、销售",
+            "农村农田、水利、公路、电力、沼气和农村生态环境建设",
+            "农业综合基础设施建设",
+            "水利水电工程运行管理、养护建设、维修",
+            "蔬菜、水果、农作物、苗木种植销售（不含林木种子生产、经营）。（除依法须经批准的项目外,凭营业执照依法自主开展经营活动）"
+          ],
+          "ChangeSubject": "经营范围变更"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2022-03-03",
+          "BeforeList": [
+            "主要人员信息变更"
+          ],
+          "AfterList": [
+            "主要人员信息变更"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "负责人变更（法定代表人、负责人、首席代表、合伙事务执行人等变更）",
+          "ChangeDate": "2022-03-03",
+          "BeforeList": [
+            "王尔华"
+          ],
+          "AfterList": [
+            "蒋洁府*"
+          ],
+          "ChangeSubject": "法定代表人、负责人变更"
+        },
+        {
+          "ProjectName": "章程备案",
+          "ChangeDate": "2021-04-25",
+          "BeforeList": [
+            "章程备案"
+          ],
+          "AfterList": [
+            "章程备案"
+          ],
+          "ChangeSubject": "章程备案"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2021-04-25",
+          "BeforeList": [
+            "主要人员信息变更"
+          ],
+          "AfterList": [
+            "主要人员信息变更"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "地址变更（住所地址、经营场所、驻在地址等变更）",
+          "ChangeDate": "2021-04-25",
+          "BeforeList": [
+            "重庆市大足区棠香街道办事处五星大道203号"
+          ],
+          "AfterList": [
+            "太平社区九组"
+          ],
+          "ChangeSubject": "住所、经营场所变更"
+        },
+        {
+          "ProjectName": "章程备案",
+          "ChangeDate": "2020-12-23",
+          "BeforeList": [
+            "章程备案"
+          ],
+          "AfterList": [
+            "章程备案"
+          ],
+          "ChangeSubject": "章程备案"
+        },
+        {
+          "ProjectName": "投资人变更（包括出资额、出资方式、出资日期、投资人名称等）",
+          "ChangeDate": "2020-12-23",
+          "BeforeList": [
+            "投资人备案"
+          ],
+          "AfterList": [
+            "投资人备案"
+          ],
+          "ChangeSubject": "股东、发起人变更"
+        },
+        {
+          "ProjectName": "经营范围变更（含业务范围变更）",
+          "ChangeDate": "2020-12-16",
+          "BeforeList": [
+            "许可项目:餐饮服务,食品经营（销售预包装食品）（依法须经批准的项目,经相关部门批准后方可开展经营活动,具体经营项目以相关部门批准文件或许可证件为准）一般项目:繁育、推广种畜禽",
+            "经营商品畜禽",
+            "农副产品收购、销售,畜禽养殖、销售",
+            "畜禽定点屠宰",
+            "肉食品加工、销售",
+            "农村农田、水利、公路、电力、沼气和农村生态环境建设",
+            "农业综合基础设施建设",
+            "水利水电工程运行管理、养护建设、维修",
+            "蔬菜、水果、农作物、苗木种植销售（不含林木种子生产、经营）。（须经审批的经营项目,取得审批后方可从事经营）***,外卖递送服务,餐饮管理（除依法须经批准的项目外,凭营业执照依法自主开展经营活动）"
+          ],
+          "AfterList": [
+            "许可项目:餐饮服务,食品经营（销售预包装食品）（依法须经批准的项目,经相关部门批准后方可开展经营活动,具体经营项目以相关部门批准文件或许可证件为准）一般项目:繁育、推广种畜禽",
+            "经营商品畜禽",
+            "农副产品收购、销售,畜禽养殖、销售",
+            "畜禽定点屠宰",
+            "肉食品加工、销售",
+            "农村农田、水利、公路、电力、沼气和农村生态环境建设",
+            "农业综合基础设施建设",
+            "水利水电工程运行管理、养护建设、维修",
+            "蔬菜、水果、农作物、苗木种植销售（不含林木种子生产、经营）,外卖递送服务,餐饮管理（除依法须经批准的项目外,凭营业执照依法自主开展经营活动）"
+          ],
+          "ChangeSubject": "经营范围变更"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2020-12-16",
+          "BeforeList": [
+            "主要人员信息变更"
+          ],
+          "AfterList": [
+            "主要人员信息变更"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "负责人变更（法定代表人、负责人、首席代表、合伙事务执行人等变更）",
+          "ChangeDate": "2020-12-16",
+          "BeforeList": [
+            "黄德利"
+          ],
+          "AfterList": [
+            "王尔华"
+          ],
+          "ChangeSubject": "法定代表人、负责人变更"
+        },
+        {
+          "ProjectName": "经营范围变更（含业务范围变更）",
+          "ChangeDate": "2020-11-11",
+          "BeforeList": [
+            "繁育、推广种畜禽",
+            "经营商品畜禽",
+            "农副产品收购、销售,畜禽养殖、销售",
+            "畜禽定点屠宰",
+            "肉食品加工、销售",
+            "农村农田、水利、公路、电力、沼气和农村生态环境建设",
+            "农业综合基础设施建设",
+            "水利水电工程运行管理、养护建设、维修",
+            "蔬菜、水果、农作物、苗木种植销售（不含林木种子生产、经营）。（须经审批的经营项目,取得审批后方可从事经营）***"
+          ],
+          "AfterList": [
+            "许可项目:餐饮服务,食品经营（销售预包装食品）（依法须经批准的项目,经相关部门批准后方可开展经营活动,具体经营项目以相关部门批准文件或许可证件为准）一般项目:繁育、推广种畜禽",
+            "经营商品畜禽",
+            "农副产品收购、销售,畜禽养殖、销售",
+            "畜禽定点屠宰",
+            "肉食品加工、销售",
+            "农村农田、水利、公路、电力、沼气和农村生态环境建设",
+            "农业综合基础设施建设",
+            "水利水电工程运行管理、养护建设、维修",
+            "蔬菜、水果、农作物、苗木种植销售（不含林木种子生产、经营）。（须经审批的经营项目,取得审批后方可从事经营）***,外卖递送服务,餐饮管理（除依法须经批准的项目外,凭营业执照依法自主开展经营活动）"
+          ],
+          "ChangeSubject": "经营范围变更"
+        },
+        {
+          "ProjectName": "章程备案",
+          "ChangeDate": "2020-03-30",
+          "BeforeList": [
+            "章程备案"
+          ],
+          "AfterList": [
+            "章程备案"
+          ],
+          "ChangeSubject": "章程备案"
+        },
+        {
+          "ProjectName": "投资人变更（包括出资额、出资方式、出资日期、投资人名称等）",
+          "ChangeDate": "2020-03-30",
+          "BeforeList": [
+            "投资人备案"
+          ],
+          "AfterList": [
+            "投资人备案"
+          ],
+          "ChangeSubject": "股东、发起人变更"
+        },
+        {
+          "ProjectName": "其他事项备案",
+          "ChangeDate": "2019-12-03",
+          "BeforeList": [
+            "企业正/副本换照"
+          ],
+          "AfterList": [
+            "企业正/副本换照"
+          ],
+          "ChangeSubject": "其他变更"
+        },
+        {
+          "ProjectName": "经营范围变更（含业务范围变更）",
+          "ChangeDate": "2018-06-25",
+          "BeforeList": [
+            "繁育、推广种畜禽",
+            "经营商品畜禽,农副产品收购、销售,畜禽养殖、销售。（以上经营范围,法律、法规禁止经营的不得经营",
+            "法律、法规规定应经审批而未获审批前不得经营 ）***"
+          ],
+          "AfterList": [
+            "繁育、推广种畜禽",
+            "经营商品畜禽",
+            "农副产品收购、销售,畜禽养殖、销售",
+            "畜禽定点屠宰",
+            "肉食品加工、销售",
+            "农村农田、水利、公路、电力、沼气和农村生态环境建设",
+            "农业综合基础设施建设",
+            "水利水电工程运行管理、养护建设、维修",
+            "蔬菜、水果、农作物、苗木种植销售（不含林木种子生产、经营）。（须经审批的经营项目,取得审批后方可从事经营）***"
+          ],
+          "ChangeSubject": "经营范围变更"
+        },
+        {
+          "ProjectName": "投资人变更（包括出资额、出资方式、出资日期、投资人名称等）",
+          "ChangeDate": "2017-12-20",
+          "BeforeList": [
+            "重庆市大足区鑫发建设集团有限公司",
+            "重庆市大足区森茂林业发展有限公司【退出】"
+          ],
+          "AfterList": [
+            "重庆市大足区鑫发建设集团有限公司"
+          ],
+          "ChangeSubject": "股东、发起人变更"
+        },
+        {
+          "ProjectName": "市场主体类型变更",
+          "ChangeDate": "2017-12-20",
+          "BeforeList": [
+            "有限责任公司（国有控股）（内资）"
+          ],
+          "AfterList": [
+            "有限责任公司（非自然人投资或控股的法人独资）（内资）"
+          ],
+          "ChangeSubject": "企业类型变更"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2017-12-20",
+          "BeforeList": [
+            "主要人员信息变更"
+          ],
+          "AfterList": [
+            "主要人员信息变更"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "地址变更（住所地址、经营场所、驻在地址等变更）",
+          "ChangeDate": "2017-12-20",
+          "BeforeList": [
+            "重庆市大足县棠香街道办事处五星大道203号"
+          ],
+          "AfterList": [
+            "重庆市大足区棠香街道办事处五星大道203号"
+          ],
+          "ChangeSubject": "住所、经营场所变更"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2017-02-22",
+          "BeforeList": [
+            "黄德利(董事长、经理、董事)",
+            "欧阳靖(董事)【退出】",
+            "肖相勇(董事、副经理)【退出】",
+            "唐胜(监事会主席、监事)【退出】",
+            "涂德华(监事)【退出】",
+            "邓施超(监事)【退出】"
+          ],
+          "AfterList": [
+            "黄德利(执行董事兼总经理)",
+            "陈敏(监事)【新进】"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "投资人变更（包括出资额、出资方式、出资日期、投资人名称等）",
+          "ChangeDate": "2016-12-28",
+          "BeforeList": [
+            "重庆市大足区鑫发建设有限公司",
+            "重庆市大足区森茂林业发展有限公司",
+            "重庆市大足区丰谷农资有限责任公司【退出】"
+          ],
+          "AfterList": [
+            "重庆市大足区鑫发建设集团有限公司【名称变更】",
+            "重庆市大足区森茂林业发展有限公司"
+          ],
+          "ChangeSubject": "股东、发起人变更"
+        },
+        {
+          "ProjectName": "其他事项备案",
+          "ChangeDate": "2016-12-28",
+          "BeforeList": [
+            "前置许可信息变更"
+          ],
+          "AfterList": [
+            "前置许可信息变更"
+          ],
+          "ChangeSubject": "其他变更"
+        },
+        {
+          "ProjectName": "经营范围变更（含业务范围变更）",
+          "ChangeDate": "2016-12-28",
+          "BeforeList": [
+            "繁育、推广种畜禽（有效期至2014年5月23日止）。**经营商品畜禽,农副产品收购、销售,畜禽养殖、销售。（以上经营范围,法律、法规禁止经营的不得经营",
+            "法律、法规规定应经审批而未获审批前不得经营 ）*"
+          ],
+          "AfterList": [
+            "繁育、推广种畜禽",
+            "经营商品畜禽,农副产品收购、销售,畜禽养殖、销售。（以上经营范围,法律、法规禁止经营的不得经营",
+            "法律、法规规定应经审批而未获审批前不得经营 ）***"
+          ],
+          "ChangeSubject": "经营范围变更"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2016-12-28",
+          "BeforeList": [
+            "主要人员信息变更"
+          ],
+          "AfterList": [
+            "主要人员信息变更"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "负责人变更（法定代表人、负责人、首席代表、合伙事务执行人等变更）",
+          "ChangeDate": "2016-12-28",
+          "BeforeList": [
+            "程宗明"
+          ],
+          "AfterList": [
+            "黄德利"
+          ],
+          "ChangeSubject": "法定代表人、负责人变更"
+        },
+        {
+          "ProjectName": "其他事项备案",
+          "ChangeDate": "2015-10-13",
+          "BeforeList": [
+            "企业正/副本换照"
+          ],
+          "AfterList": [
+            "企业正/副本换照"
+          ],
+          "ChangeSubject": "其他变更"
+        },
+        {
+          "ProjectName": "投资人变更（包括出资额、出资方式、出资日期、投资人名称等）",
+          "ChangeDate": "2014-03-31",
+          "BeforeList": [
+            "大足县丰谷农资有限责任公司",
+            "大足县鑫发水利水电建设工程有限公司",
+            "大足县森茂林业发展有限公司"
+          ],
+          "AfterList": [
+            "重庆市大足区丰谷农资有限责任公司【名称变更】",
+            "重庆市大足区鑫发建设有限公司【名称变更】",
+            "重庆市大足区森茂林业发展有限公司【名称变更】"
+          ],
+          "ChangeSubject": "股东、发起人变更"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2014-03-31",
+          "BeforeList": [
+            "主要人员信息变更"
+          ],
+          "AfterList": [
+            "主要人员信息变更"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "负责人变更（法定代表人、负责人、首席代表、合伙事务执行人等变更）",
+          "ChangeDate": "2014-03-31",
+          "BeforeList": [
+            "蒋远方"
+          ],
+          "AfterList": [
+            "程宗明"
+          ],
+          "ChangeSubject": "法定代表人、负责人变更"
+        },
+        {
+          "ProjectName": "一般经营项目变更",
+          "ChangeDate": "2011-05-25",
+          "BeforeList": [
+            "经营商品猪,农副产品收购、销售,畜禽养殖、销售。（以上经营范围,法律、法规禁止经营的不得经营",
+            "法律、法规规定应经审批而未获审批前不得经营 ）*"
+          ],
+          "AfterList": [
+            "经营商品畜禽,农副产品收购、销售,畜禽养殖、销售。（以上经营范围,法律、法规禁止经营的不得经营",
+            "法律、法规规定应经审批而未获审批前不得经营 ）*"
+          ],
+          "ChangeSubject": "经营范围变更"
+        },
+        {
+          "ProjectName": "许可经营项目变更",
+          "ChangeDate": "2011-05-25",
+          "BeforeList": [
+            "繁殖、推广种猪。"
+          ],
+          "AfterList": [
+            "繁育、推广种畜禽（有效期至2014年5月23日止）。**"
+          ],
+          "ChangeSubject": "经营范围变更"
+        },
+        {
+          "ProjectName": "其他事项备案",
+          "ChangeDate": "2011-05-25",
+          "BeforeList": [],
+          "AfterList": [
+            "前置许可"
+          ],
+          "ChangeSubject": "其他变更"
+        },
+        {
+          "ProjectName": "投资人变更（包括出资额、出资方式、出资日期、投资人名称等）",
+          "ChangeDate": "2011-04-29",
+          "BeforeList": [
+            "大足县丰谷农资有限责任公司"
+          ],
+          "AfterList": [
+            "法人股东变更"
+          ],
+          "ChangeSubject": "股东、发起人变更"
+        },
+        {
+          "ProjectName": "实收资本变更",
+          "ChangeDate": "2011-04-29",
+          "BeforeList": [
+            "1516.000000万元"
+          ],
+          "AfterList": [
+            "4623.000000万元（+3107万元）"
+          ],
+          "ChangeSubject": "实收资本变更"
+        },
+        {
+          "ProjectName": "投资人变更（包括出资额、出资方式、出资日期、投资人名称等）",
+          "ChangeDate": "2011-04-28",
+          "BeforeList": [
+            "大足县丰谷农资有限责任公司"
+          ],
+          "AfterList": [
+            "法人股东变更"
+          ],
+          "ChangeSubject": "股东、发起人变更"
+        },
+        {
+          "ProjectName": "注册资本变更（注册资金、资金数额等变更）",
+          "ChangeDate": "2011-04-25",
+          "BeforeList": [
+            "236.000000万元"
+          ],
+          "AfterList": [
+            "1516.000000万元（+1280万元）"
+          ],
+          "ChangeSubject": "注册资本、出资额变更"
+        },
+        {
+          "ProjectName": "其他事项备案",
+          "ChangeDate": "2011-04-25",
+          "BeforeList": [],
+          "AfterList": [
+            "验资报告"
+          ],
+          "ChangeSubject": "其他变更"
+        },
+        {
+          "ProjectName": "注册资本变更（注册资金、资金数额等变更）",
+          "ChangeDate": "2010-01-06",
+          "BeforeList": [
+            "196.000000万元"
+          ],
+          "AfterList": [
+            "236.000000万元（+40万元）"
+          ],
+          "ChangeSubject": "注册资本、出资额变更"
+        },
+        {
+          "ProjectName": "其他事项备案",
+          "ChangeDate": "2009-11-13",
+          "BeforeList": [
+            "5002251801024"
+          ],
+          "AfterList": [
+            "500225000008004"
+          ],
+          "ChangeSubject": "其他变更"
+        },
+        {
+          "ProjectName": "其他事项备案",
+          "ChangeDate": "2004-05-12",
+          "BeforeList": [],
+          "AfterList": [
+            "1-1-1"
+          ],
+          "ChangeSubject": "其他变更"
+        },
+        {
+          "ProjectName": "负责人变更（法定代表人、负责人、首席代表、合伙事务执行人等变更）",
+          "ChangeDate": "2004-05-12",
+          "BeforeList": [
+            "张治芳"
+          ],
+          "AfterList": [
+            "郭礼刚"
+          ],
+          "ChangeSubject": "法定代表人、负责人变更"
+        },
+        {
+          "ProjectName": "期限变更（经营期限、营业期限、驻在期限等变更）",
+          "ChangeDate": "2002-10-18",
+          "BeforeList": [],
+          "AfterList": [
+            "2050-04-14"
+          ],
+          "ChangeSubject": "经营期限"
+        }
+      ],
+      "TagList": [
+        {
+          "Type": "99",
+          "Name": "曾用名"
+        },
+        {
+          "Type": "622",
+          "Name": "国有企业"
+        },
+        {
+          "Type": "108",
+          "Name": "高新技术企业"
+        },
+        {
+          "Type": "916",
+          "Name": "创新型中小企业"
+        }
+      ],
+      "Parent": null,
+      "BeneficiaryList": [
+        {
+          "KeyNo": "pr5riy9bimsmps3jrhj3srp5rr5bpbimls",
+          "Name": "蒋洁府",
+          "FinalBenefitPercent": "",
+          "Reason": "受政府控制的企事业单位，将其法定代表人视同为受益所有人"
+        }
+      ],
+      "ActualControllerList": [
+        {
+          "KeyNo": "ghipvy53p3a5pbpjaaehamkpe9jjsv9ikm",
+          "Name": "重庆市大足区国有资产管理中心",
+          "FinalBenefitPercent": "99.849%",
+          "ControlPercent": "100%",
+          "IsActual": "1"
+        }
+      ],
+      "EmergingIndustyList": [],
+      "GroupInfo": {
+        "GroupId": "mh3aiyvmsklrabvjapp5vplah5mevielje",
+        "Name": "大足区鑫发建设集团",
+        "Logo": "https://image.qcc.com/group_logo/m8e09592ff11b40b9a0cdee85756220e.jpg"
+      },
+      "InvestmentList": [
+        {
+          "KeyNo": "89j3jypl9kerv95jmshpk3vsbvikjs3ibp",
+          "Name": "重庆市足福食品有限责任公司",
+          "StartDate": "2013-02-25",
+          "Status": "存续",
+          "FundedRatio": "17.2975%",
+          "ShouldCapi": "176.953425万元",
+          "SubscribedCapital": "176.953425",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "C",
+            "Industry": "制造业",
+            "SubIndustryCode": "13",
+            "SubIndustry": "农副食品加工业",
+            "MiddleCategoryCode": "135",
+            "MiddleCategory": "屠宰及肉类加工",
+            "SmallCategoryCode": "1351",
+            "SmallCategory": "牲畜屠宰"
+          },
+          "Area": {
+            "Province": "重庆市",
+            "City": "重庆市",
+            "County": "大足区"
+          }
+        },
+        {
+          "KeyNo": "95jmmysv3mip5rpj5rsk3p53kkebj3hk3a",
+          "Name": "大足正州牧业有限公司",
+          "StartDate": "2002-11-11",
+          "Status": "注销",
+          "FundedRatio": "100%",
+          "ShouldCapi": "200万元",
+          "SubscribedCapital": "200",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "A",
+            "Industry": "农、林、牧、渔业",
+            "SubIndustryCode": "03",
+            "SubIndustry": "畜牧业",
+            "MiddleCategoryCode": "031",
+            "MiddleCategory": "牲畜饲养",
+            "SmallCategoryCode": "0313",
+            "SmallCategory": "猪的饲养"
+          },
+          "Area": {
+            "Province": "重庆市",
+            "City": "重庆市",
+            "County": "大足区"
+          }
+        },
+        {
+          "KeyNo": "cpp9myhvkb3j9rejesp9ap93h3r95abmrs",
+          "Name": "重庆晨益商贸有限责任公司",
+          "StartDate": "2002-01-25",
+          "Status": "注销",
+          "FundedRatio": "93%",
+          "ShouldCapi": "93万元",
+          "SubscribedCapital": "93",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "C",
+            "Industry": "制造业",
+            "SubIndustryCode": "24",
+            "SubIndustry": "文教、工美、体育和娱乐用品制造业",
+            "MiddleCategoryCode": "243",
+            "MiddleCategory": "工艺美术及礼仪用品制造",
+            "SmallCategoryCode": "2431",
+            "SmallCategory": "雕塑工艺品制造"
+          },
+          "Area": {
+            "Province": "重庆市",
+            "City": "重庆市",
+            "County": "大足区"
+          }
+        }
+      ],
+      "ProductList": [
+        {
+          "Name": "腾达牧业",
+          "StartDate": "2002-10-18",
+          "RoundDesc": "未融资",
+          "Location": "重庆市",
+          "Description": "重庆腾达牧业有限公司成立于2002年，是重庆市大足区鑫发建设集团公司的全资子公司。属市级农业综合开发重点龙头企业，市级农业产业化龙头企业，重庆市畜牧业协会常务理事单位。公司养殖坚持走专业化、科技化道路，以“公司+基地+合作社+农户”合作发展模式，示范带动当地养殖户，以实现产、加、销等全产业链经营。"
+        }
+      ],
+      "AdminLicenseList": [
+        {
+          "LicensDocNo": "渝ICP备20009531号",
+          "LicensDocName": "关于重庆腾达牧业有限公司非经营性互联网信息服务备案核准",
+          "ValidityFrom": "2024-04-23",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "市通信管理局",
+          "LicensContent": "备案",
+          "Source": "市通信管理局"
+        },
+        {
+          "LicensDocNo": "(2023)渝O02203001",
+          "LicensDocName": "种畜禽生产经营许可（市级核发）",
+          "ValidityFrom": "2023-09-04",
+          "ValidityTo": "2026-09-03",
+          "LicensOffice": "市农业农村委",
+          "LicensContent": "同意。许可证号（2023）渝O02203001。有效期：2023年9月4日—2026年9月3日",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "500111103230006",
+          "LicensDocName": "动物防疫条件合格证",
+          "ValidityFrom": "2023-05-31",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "大足区农业农村委",
+          "LicensContent": "动物防疫条件合格证核发",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "500111003230007",
+          "LicensDocName": "动物防疫条件合格证",
+          "ValidityFrom": "2023-05-31",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "大足区农业农村委",
+          "LicensContent": "动物防疫条件合格证核发",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "LX5001112023041201",
+          "LicensDocName": "土地复垦方案审查",
+          "ValidityFrom": "2023-04-12",
+          "ValidityTo": "2032-04-12",
+          "LicensOffice": "重庆市大足区规划和自然资源局",
+          "LicensContent": "重庆腾达牧业股份有限公司的大足区黑山羊二级扩繁场改建项目设施农用地土地复垦方案项目已通过土地复垦方案审查，复垦责任范围面积:1（公顷）",
+          "Source": "重庆市规划和自然资源局"
+        },
+        {
+          "LicensDocNo": "渝路政许〔2023〕证字09号",
+          "LicensDocName": "重庆市公路路政管理许可证",
+          "ValidityFrom": "2023-02-02",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "大足区交通局",
+          "LicensContent": "在公路增设或改造平面交叉道口审批",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "500111103220004",
+          "LicensDocName": "动物防疫条件合格证",
+          "ValidityFrom": "2022-11-21",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "大足区农业农村委",
+          "LicensContent": "动物防疫条件合格证核发",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "5001111103220004",
+          "LicensDocName": "动物防疫条件合格证",
+          "ValidityFrom": "2022-06-14",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "大足区农业农村委",
+          "LicensContent": "动物防疫条件合格证核发",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "(渝足)动防合字第200005号",
+          "LicensDocName": "渝足动防合字",
+          "ValidityFrom": "2020-03-24",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "重庆市大足区农业农村委员会",
+          "LicensContent": "动物防疫条件合格证核发",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "500111103200005",
+          "LicensDocName": "关于重庆腾达牧业有限公司动物防疫条件合格证核发",
+          "ValidityFrom": "2020-03-24",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "重庆市大足区农业农村委员会",
+          "LicensContent": "动物防疫条件合格证核发",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "(渝足)动防合字第200004号",
+          "LicensDocName": "渝足动防合字",
+          "ValidityFrom": "2020-03-24",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "重庆市大足区农业农村委员会",
+          "LicensContent": "动物防疫条件合格证核发",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "500111103200004",
+          "LicensDocName": "关于重庆腾达牧业有限公司动物防疫条件合格证核发",
+          "ValidityFrom": "2020-03-24",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "重庆市大足区农业农村委员会",
+          "LicensContent": "动物防疫条件合格证核发",
+          "Source": ""
+        }
+      ],
+      "ApproveSiteList": null,
+      "SpotCheckList": null,
+      "TaxCreditList": [
+        {
+          "TaxNo": "9150022574287927X3",
+          "Year": "2025",
+          "Level": "A",
+          "Org": "国家税务总局重庆市税务局"
+        },
+        {
+          "TaxNo": "9150022574287927X3",
+          "Year": "2024",
+          "Level": "A",
+          "Org": "国家税务总局重庆市税务局"
+        }
+      ],
+      "FinancialInformation": null,
+      "IndustryChainList": [
+        {
+          "IndustryChainName": "食品饮料",
+          "NodeList": [
+            {
+              "NodeName": "食品",
+              "RelevanceLevel": "较强"
+            },
+            {
+              "NodeName": "畜禽食品",
+              "RelevanceLevel": "较强"
+            },
+            {
+              "NodeName": "畜禽养殖",
+              "RelevanceLevel": "较强"
+            },
+            {
+              "NodeName": "餐饮服务",
+              "RelevanceLevel": "弱"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
+

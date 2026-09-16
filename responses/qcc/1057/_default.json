@@ -1,0 +1,51 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "COURTANNODETAIL2023032017533319415940",
+  "Result": {
+    "CaseReason": "不正当竞争纠纷",
+    "CaseNo": "（2021）浙01民终xxx号",
+    "CourtTime": "2021-10-14",
+    "Province": "浙江",
+    "ScheduleTime": "2021-09-07",
+    "UndertakeDep": "知识产权庭",
+    "JusticeChief": "xxx",
+    "PartyList": [
+      {
+        "Name": "xxxxxxxxx科技有限公司",
+        "RoleType": "2",
+        "Keyno": "xxxxxxxxxxxx441f386a"
+      },
+      {
+        "Name": "xxxxxxxxxx有限公司",
+        "RoleType": "1",
+        "Keyno": "xxxxxxxxxxxxxxxxc1ebb6c9846"
+      }
+    ],
+    "Court": "浙江省杭州市中级人民法院",
+    "CourtRoom": "第三十法庭",
+    "Content": "",
+    "RoleList": [
+      {
+        "RoleType": "0",
+        "RoleName": "上诉人",
+        "RoleItemList": [
+          {
+            "KeyNo": "xxxxxxxxxxxxxxxxx441f386a",
+            "Name": "xxxxxxxxxxxxxxx科技有限公司"
+          }
+        ]
+      },
+      {
+        "RoleType": "1",
+        "RoleName": "被上诉人",
+        "RoleItemList": [
+          {
+            "KeyNo": "xxxxxxxxxxxxxxxxxx5c1ebb6c9846",
+            "Name": "xxxxxxxxxxxxxxxxxxxxxxxx有限公司"
+          }
+        ]
+      }
+    ]
+  }
+}

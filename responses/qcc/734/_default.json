@@ -1,0 +1,37 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ECICHANGE2023081713541532741992",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 39
+  },
+  "Result": [
+    {
+      "ProjectName": "注册资本变更（注册资金、资金数额等变更）",
+      "BeforeList": [
+        "5319.149000万元"
+      ],
+      "AfterList": [
+        "36000.000000万元（+30680.851万元）"
+      ],
+      "BeforeInfoList": [
+        {
+          "Content": "5319.149000万元",
+          "Name": "",
+          "KeyNo": ""
+        }
+      ],
+      "AfterInfoList": [
+        {
+          "Content": "36000.000000万元（+30680.851万元）",
+          "Name": "",
+          "KeyNo": ""
+        }
+      ],
+      "ChangeDate": "2023-07-06",
+      "ChangeSubject": "注册资本、出资额变更"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ENVPUNISHMENTCHECK2022103115061215659562",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 188
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "34xxxxxxxxxxx159cfe29",
+        "CaseNo": "延环保监察罚字xxxxxx号",
+        "PunishDate": "2021-06-09",
+        "IllegalType": "",
+        "PunishGov": "北京市延庆区生态环境局",
+        "PunishAmt": "10000"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 13
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "KeyNo": "xxxxxxxxxxxxxxx",
+        "Name": "xxx网络科技（上海）有限公司",
+        "Job": "董事",
+        "RegistCapi": "4475500万元",
+        "RegisteredCapital": "4475500",
+        "RegisteredCapitalUnit": "万",
+        "RegisteredCapitalCCY": "CNY",
+        "Province": "上海市",
+        "Status": "存续",
+        "SubIndustry": "软件和信息技术服务业",
+        "PostStartDate": "2016.03",
+        "PostEndDate": "2018.08",
+        "OperInfo": {
+          "KeyNo": "xxxxxxxxxxxxxxx",
+          "Name": "xx"
+        }
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "PERSONHISJOBCOMPANYCHECK2021011818400323137843"
+}

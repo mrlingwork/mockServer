@@ -1,0 +1,49 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 104
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "65b0ee8871b9f27610dd21bc501848ab",
+        "CaseNo": "（2020）浙0381破申88号",
+        "PublicDate": "2020-07-09",
+        "ApplicantList": [
+          {
+            "Name": "浙江瑞安农村商业银行股份有限公司",
+            "KeyNo": "e17e75add5b0e56b7f56bb76fba92001"
+          }
+        ],
+        "RespondentList": [
+          {
+            "Name": "瑞安市山口贸易有限公司",
+            "KeyNo": "ddedf1a584ce6de6f0fe252f1833fb05"
+          }
+        ]
+      },
+      {
+        "Id": "776a56274d2704e2dc9dc879bd741103",
+        "CaseNo": "（2020）浙0381破申94号",
+        "PublicDate": "2020-07-09",
+        "ApplicantList": [
+          {
+            "Name": "浙江瑞安农村商业银行股份有限公司",
+            "KeyNo": "e17e75add5b0e56b7f56bb76fba92001"
+          }
+        ],
+        "RespondentList": [
+          {
+            "Name": "温州湘科贸易有限公司",
+            "KeyNo": "72185f556fd538ff5d3821b9933d2025"
+          }
+        ]
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "BANKRUPTCYCHECK2020071618345718699984"
+}

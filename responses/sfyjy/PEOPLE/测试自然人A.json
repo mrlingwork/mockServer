@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "code": "0",
+  "message": "查询成功",
+  "data": {
+    "name": "测试自然人A",
+    "id": "123456200101011234",
+    "model": "ENTOUT",
+    "version": "1.3",
+    "entout": {
+      "caseCount": 1,
+      "executedCount": 0,
+      "executedAmount": 0.00,
+      "latestCaseDate": "2022-11-05",
+      "cases": [
+        {
+          "caseNo": "(2022)粤0305民初9999号",
+          "court": "深圳市南山区人民法院",
+          "caseType": "民事案件",
+          "role": "原告",
+          "status": "已结案",
+          "filingDate": "2022-11-05",
+          "amount": 0.00
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "PATENTV42022071220034199498714",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 24
+  },
+  "GroupItems": [
+    {
+      "Key": "applicationyear",
+      "Items": [
+        {
+          "Value": "2022",
+          "Desc": "2022",
+          "Count": "2"
+        },
+        {
+          "Value": "2021",
+          "Desc": "2021",
+          "Count": "3"
+        },
+        {
+          "Value": "2019",
+          "Desc": "2019",
+          "Count": "3"
+        },
+        {
+          "Value": "2018",
+          "Desc": "2018",
+          "Count": "2"
+        },
+        {
+          "Value": "2017",
+          "Desc": "2017",
+          "Count": "1"
+        },
+        {
+          "Value": "2016",
+          "Desc": "2016",
+          "Count": "6"
+        },
+        {
+          "Value": "2015",
+          "Desc": "2015",
+          "Count": "5"
+        },
+        {
+          "Value": "2013",
+          "Desc": "2013",
+          "Count": "2"
+        }
+      ]
+    },
+    {
+      "Key": "publicationyear",
+      "Items": [
+        {
+          "Value": "2016",
+          "Desc": "2016",
+          "Count": "5"
+        },
+        {
+          "Value": "2015",
+          "Desc": "2015",
+          "Count": "3"
+        },
+        {
+          "Value": "2017",
+          "Desc": "2017",
+          "Count": "3"
+        },
+        {
+          "Value": "2018",
+          "Desc": "2018",
+          "Count": "3"
+        },
+        {
+          "Value": "2019",
+          "Desc": "2019",
+          "Count": "3"
+        },
+        {
+          "Value": "2021",
+          "Desc": "2021",
+          "Count": "3"
+        },
+        {
+          "Value": "2022",
+          "Desc": "2022",
+          "Count": "2"
+        },
+        {
+          "Value": "2013",
+          "Desc": "2013",
+          "Count": "1"
+        },
+        {
+          "Value": "2020",
+          "Desc": "2020",
+          "Count": "1"
+        }
+      ]
+    },
+    {
+      "Key": "pubdatekind",
+      "Items": [
+        {
+          "Value": "2016-1",
+          "Desc": "发明公布",
+          "Count": "5"
+        },
+        {
+          "Value": "2015-1",
+          "Desc": "发明公布",
+          "Count": "3"
+        },
+        {
+          "Value": "2017-1",
+          "Desc": "发明公布",
+          "Count": "3"
+        },
+        {
+          "Value": "2018-1",
+          "Desc": "发明公布",
+          "Count": "3"
+        },
+        {
+          "Value": "2019-1",
+          "Desc": "发明公布",
+          "Count": "3"
+        },
+        {
+          "Value": "2021-1",
+          "Desc": "发明公布",
+          "Count": "3"
+        },
+        {
+          "Value": "2022-1",
+          "Desc": "发明公布",
+          "Count": "2"
+        },
+        {
+          "Value": "2013-1",
+          "Desc": "发明公布",
+          "Count": "1"
+        },
+        {
+          "Value": "2020-1",
+          "Desc": "发明公布",
+          "Count": "1"
+        }
+      ]
+    },
+    {
+      "Key": "ipclist",
+      "Items": [
+        {
+          "Value": "F25",
+          "Desc": "制冷或冷却；加热和制冷的联合系统；热泵系统；冰的制造或储存；气体的液化或固化",
+          "Count": "7"
+        },
+        {
+          "Value": "G06",
+          "Desc": "计算；推算；计数",
+          "Count": "5"
+        },
+        {
+          "Value": "A47",
+          "Desc": "家具；家庭用的物品或设备；咖啡磨；香料磨；一般吸尘器",
+          "Count": "3"
+        },
+        {
+          "Value": "B44",
+          "Desc": "装饰艺术",
+          "Count": "2"
+        },
+        {
+          "Value": "B65",
+          "Desc": "输送；包装；贮存；搬运薄的或细丝状材料",
+          "Count": "2"
+        },
+        {
+          "Value": "G01",
+          "Desc": "测量；测试",
+          "Count": "2"
+        },
+        {
+          "Value": "G09",
+          "Desc": "教育；密码术；显示；广告；印鉴",
+          "Count": "2"
+        },
+        {
+          "Value": "B23",
+          "Desc": "机床；其他类目中不包括的金属加工",
+          "Count": "1"
+        },
+        {
+          "Value": "B26",
+          "Desc": "手动切割工具；切割；切断",
+          "Count": "1"
+        },
+        {
+          "Value": "B42",
+          "Desc": "装订；图册；文件夹；特种印刷品",
+          "Count": "1"
+        },
+        {
+          "Value": "B43",
+          "Desc": "书写或绘图器具；办公用品",
+          "Count": "1"
+        },
+        {
+          "Value": "F16",
+          "Desc": "工程元件或部件；为产生和保持机器或设备的有效运行的一般措施；一般绝热",
+          "Count": "1"
+        },
+        {
+          "Value": "F21",
+          "Desc": "照明",
+          "Count": "1"
+        },
+        {
+          "Value": "G05",
+          "Desc": "控制；调节",
+          "Count": "1"
+        },
+        {
+          "Value": "G08",
+          "Desc": "信号装置",
+          "Count": "1"
+        },
+        {
+          "Value": "H02",
+          "Desc": "发电、变电或配电",
+          "Count": "1"
+        },
+        {
+          "Value": "H04",
+          "Desc": "电通信技术",
+          "Count": "1"
+        },
+        {
+          "Value": " B2",
+          "Desc": " B2",
+          "Count": "1"
+        }
+      ]
+    },
+    {
+      "Key": "kindcode",
+      "Items": [
+        {
+          "Value": "1",
+          "Desc": "发明公布",
+          "Count": "24"
+        }
+      ]
+    },
+    {
+      "Key": "yearkind",
+      "Items": [
+        {
+          "Value": "2016-1",
+          "Desc": "发明公布",
+          "Count": "6"
+        },
+        {
+          "Value": "2015-1",
+          "Desc": "发明公布",
+          "Count": "5"
+        },
+        {
+          "Value": "2019-1",
+          "Desc": "发明公布",
+          "Count": "3"
+        },
+        {
+          "Value": "2021-1",
+          "Desc": "发明公布",
+          "Count": "3"
+        },
+        {
+          "Value": "2013-1",
+          "Desc": "发明公布",
+          "Count": "2"
+        },
+        {
+          "Value": "2018-1",
+          "Desc": "发明公布",
+          "Count": "2"
+        },
+        {
+          "Value": "2022-1",
+          "Desc": "发明公布",
+          "Count": "2"
+        },
+        {
+          "Value": "2017-1",
+          "Desc": "发明公布",
+          "Count": "1"
+        }
+      ]
+    },
+    {
+      "Key": "status",
+      "Items": [
+        {
+          "Value": "ZT003001",
+          "Desc": "公布驳回",
+          "Count": "8"
+        },
+        {
+          "Value": "ZT003003",
+          "Desc": "公布视为撤回",
+          "Count": "7"
+        },
+        {
+          "Value": "ZT001003",
+          "Desc": "实质审查",
+          "Count": "6"
+        },
+        {
+          "Value": "ZT001001",
+          "Desc": "公布",
+          "Count": "3"
+        }
+      ]
+    }
+  ],
+  "Result": [
+    {
+      "Id": "a3683d018f8b85bac9e973c5f0107020",
+      "IPCList": [
+        "G06"
+      ],
+      "ApplicationNumber": "CN202210097138.2",
+      "ApplicationDate": "2022-01-27 00:00:00",
+      "PublicationNumber": "CN114492692A",
+      "PublicationDate": "2022-05-13 00:00:00",
+      "LegalStatusDesc": "实质审查",
+      "Title": "一种基于二维码冰箱贴的信息管理系统及其方法",
+      "Agency": [
+        "xxxxxxxxxxxxxxxxxxxxxxx"
+      ],
+      "KindCodeDesc": "发明公布",
+      "IPCDesc": [
+        "计算；推算；计数"
+      ],
+      "InventorStringList": [
+        "xxx"
+      ],
+      "AssigneestringList": [
+        "xxxxxxxxxxxxxxxxxxxx"
+      ]
+    }
+  ]
+}

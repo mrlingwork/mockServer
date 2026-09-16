@@ -1,0 +1,22 @@
+{
+  "Paging": {
+    "PageSize": 5,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": [
+    {
+      "KeyNo": "xxxxxxxxxxx",
+      "Name": "xxxxxxx",
+      "CreditCode": "xxxxxxxxxxx",
+      "StartDate": "2012-07-10",
+      "OperName": "xx",
+      "Status": "存续",
+      "No": "xxxxxxxxxxxxx",
+      "Address": "xxxxxxxxxxxxxx室"
+    }
+  ],
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "FUZZYSEARCH2021012016353715836099"
+}

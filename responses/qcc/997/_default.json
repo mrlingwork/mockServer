@@ -1,0 +1,25 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "INTERNATIONALPATENTCHECK2024022613491364258417",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 6
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "4r9i5yaa99vvsrkjriel5rkjvblkj9vj93",
+        "Title": "IP代理池的管理方法、设备和存储介质",
+        "ApplicationNumber": "PCT/CN2019/116526",
+        "ApplicationDate": "2019-11-08",
+        "PublicationNumber": "WO/2021/047004",
+        "PublicationDate": "2021-03-18",
+        "Inventors": "王杰 WANG, Jie;童刚 TONG, Gang;叶秀清 YE, Xiuqing",
+        "LegalStatus": "PCT未进入指定国（指定期满）"
+      }
+    ]
+  }
+}

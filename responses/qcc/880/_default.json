@@ -1,0 +1,18 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "BELONGGROUP2024060410013064346102",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "GroupId": "mabhhypj5l5rpmejepimxxxxxxvajibij",
+      "Name": "企查查",
+      "GroupType": "2",
+      "Logo": "https://image.qcc.com/group_logo/m625a5b661058ba5082ca508f99ffe1b.jpg",
+      "Count": "xxx",
+      "MainName": "企查查科技股份有限公司",
+      "ActualControlName": "陈德强",
+      "CompanyLevel": "直接控股"
+    }
+  }
+}

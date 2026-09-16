@@ -1,0 +1,70 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "CASEFILINGDETAIL2023032019350660530346",
+  "Result": {
+    "Id": "xxxxxxxxxxc5cf703",
+    "CaseReason": "证券虚假陈述责任纠纷",
+    "CaseNo": "（2022）京74民初xxxx号",
+    "LianDate": "2022-09-07",
+    "HoldDate": "",
+    "FinishDate": "",
+    "UndertakeDep": "",
+    "Court": "北京金融法院",
+    "Judger": "",
+    "Assistant": "",
+    "CaseType": "民事",
+    "CaseStatus": "",
+    "ProsecutorList": [
+      {
+        "KeyNo": "",
+        "Name": "许xx"
+      }
+    ],
+    "DefendantList": [
+      {
+        "KeyNo": "xxxxxxxxxxxxa50a521",
+        "Name": "xxx会计师事务所（特殊普通合伙）"
+      },
+      {
+        "KeyNo": "xxxxxxxxxxx0d875c1ebb6c9846",
+        "Name": "xxxxxxxxxxx股份有限公司"
+      },
+      {
+        "KeyNo": "xxxxxxxxxb1d6dfee8d3",
+        "Name": "xxxxxxx股份有限公司"
+      }
+    ],
+    "OutSiderList": [],
+    "RoleList": [
+      {
+        "RoleType": "0",
+        "RoleName": "原告",
+        "RoleItemList": [
+          {
+            "KeyNo": "",
+            "Name": "许xx"
+          }
+        ]
+      },
+      {
+        "RoleType": "1",
+        "RoleName": "被告",
+        "RoleItemList": [
+          {
+            "KeyNo": "xxxxxxxxxxxx823413a50a521",
+            "Name": "xxx会计师事务所（特殊普通合伙）"
+          },
+          {
+            "KeyNo": "xxxxxxxx6c9846",
+            "Name": "xxxxxxxxxxx股份有限公司"
+          },
+          {
+            "KeyNo": "xxxxxxxxxxx830b1d6dfee8d3",
+            "Name": "xxxx股份有限公司"
+          }
+        ]
+      }
+    ]
+  }
+}

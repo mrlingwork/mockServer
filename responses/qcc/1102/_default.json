@@ -1,0 +1,22 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "COMPANYSHOPINFO20231017113xxxxxx1360",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "CompanyShopNum": "1",
+      "ShopList": [
+        {
+          "DataMonth": "2023-07",
+          "PlatformId": "4",
+          "Platform": "淘宝网",
+          "ShopId": "2249461xxx",
+          "ShopName": "SH腾裕xxx",
+          "CreditCode": "91310115059306xxxx",
+          "CompanyName": "上海xxxx科技有限公司"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "KeyNo": "d5f1f5f1f5f1f5f1f5f1f5f1f5f1f5f1",
+    "Name": "北京字节跳动科技有限公司",
+    "CreditCode": "91110108051341136B",
+    "StartDate": "2012-03-12",
+    "OperName": "张利东",
+    "Status": "存续",
+    "No": "110108015939901",
+    "Address": "北京市海淀区知春路甲48号2号楼10A"
+  },
+  {
+    "KeyNo": "e6a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6",
+    "Name": "北京字节跳动网络技术有限公司",
+    "CreditCode": "91110108MA001XXXX9",
+    "StartDate": "2015-06-18",
+    "OperName": "张利东",
+    "Status": "存续",
+    "No": "110108019876543",
+    "Address": "北京市海淀区北三环西路甲18号院"
+  },
+  {
+    "KeyNo": "f7b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7",
+    "Name": "上海字节跳动科技有限公司",
+    "CreditCode": "91310115MA1K3XXXX5",
+    "StartDate": "2017-09-25",
+    "OperName": "李某某",
+    "Status": "存续",
+    "No": "310115003456789",
+    "Address": "中国（上海）自由贸易试验区加枫路33号"
+  },
+  {
+    "KeyNo": "a8c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8",
+    "Name": "深圳字节跳动科技有限公司",
+    "CreditCode": "91440300MA5FXXXX2R",
+    "StartDate": "2019-02-14",
+    "OperName": "赵某某",
+    "Status": "存续",
+    "No": "440300004567890",
+    "Address": "深圳市南山区粤海街道科技园"
+  },
+  {
+    "KeyNo": "b9d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9",
+    "Name": "杭州字节跳动信息技术有限公司",
+    "CreditCode": "91330108MA2AXXXX8T",
+    "StartDate": "2020-07-30",
+    "OperName": "钱某某",
+    "Status": "存续",
+    "No": "330108005678901",
+    "Address": "浙江省杭州市滨江区江陵路88号"
+  },
+  {
+    "KeyNo": "c0e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0",
+    "Name": "成都字节跳动科技有限公司",
+    "CreditCode": "91510100MA6DXXXX3M",
+    "StartDate": "2021-03-08",
+    "OperName": "孙某某",
+    "Status": "存续",
+    "No": "510100006789012",
+    "Address": "四川省成都市高新区天府大道中段"
+  },
+  {
+    "KeyNo": "d1f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1",
+    "Name": "武汉字节跳动网络科技有限公司",
+    "CreditCode": "91420100MA4KXXXX6P",
+    "StartDate": "2021-11-19",
+    "OperName": "周某某",
+    "Status": "存续",
+    "No": "420100007890123",
+    "Address": "湖北省武汉市东湖新技术开发区光谷大道"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 23
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "96ed101aeab9245c7755873a0b2f3f55",
+        "CaseNo": "（2018）京03执672号",
+        "Court": "北京市第三中级人民法院",
+        "EndDate": "2019-12-14",
+        "LianDate": "2018-07-20",
+        "ExecuteSubject": "682066262",
+        "UnperformedAmt": "682066262"
+      },
+      {
+        "Id": "748fb3a456ed06f4de1f9a3e559f0534",
+        "CaseNo": "（2019）京03执631号",
+        "Court": "北京市第三中级人民法院",
+        "EndDate": "2019-12-13",
+        "LianDate": "2019-05-13",
+        "ExecuteSubject": "874621624",
+        "UnperformedAmt": "874621624"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "PERSONENDEXCASECHECK2020071619071273691811"
+}

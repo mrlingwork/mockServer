@@ -1,0 +1,74 @@
+{
+  "KeyNo": "f625a5b661058ba5082ca508f99ffe1b",
+  "Name": "企查查科技股份有限公司",
+  "Count": "2",
+  "Children": [
+    {
+      "KeyNo": "p9d0f8a6c1e2b3d4a5f60718293a4b5c",
+      "Name": "陈德强",
+      "Category": "自然人",
+      "FundedRatio": "35.6200%",
+      "InParentActualRadio": "35.6200%",
+      "Count": "0",
+      "Grade": "1",
+      "ShouldCapi": "3939.7",
+      "StockRightNum": "39397000",
+      "ShortStatus": "",
+      "Children": []
+    },
+    {
+      "KeyNo": "c1d2e3f4a5b6c7d8e9f0a1b2c3d4e5f6",
+      "Name": "苏州工业园区某某创业投资合伙企业(有限合伙)",
+      "Category": "企业",
+      "FundedRatio": "18.4500%",
+      "InParentActualRadio": "18.4500%",
+      "Count": "2",
+      "Grade": "1",
+      "ShouldCapi": "2040.68",
+      "StockRightNum": "20406800",
+      "ShortStatus": "存续",
+      "Children": [
+        {
+          "KeyNo": "e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7",
+          "Name": "某某资本管理有限公司",
+          "Category": "企业",
+          "FundedRatio": "60.0000%",
+          "InParentActualRadio": "11.0700%",
+          "Count": "1",
+          "Grade": "2",
+          "ShouldCapi": "1224.41",
+          "StockRightNum": "12244100",
+          "ShortStatus": "存续",
+          "Children": [
+            {
+              "KeyNo": "pf1a2b3c4d5e6f708192a3b4c5d6e7f8",
+              "Name": "钱某某",
+              "Category": "自然人",
+              "FundedRatio": "100.0000%",
+              "InParentActualRadio": "11.0700%",
+              "Count": "0",
+              "Grade": "3",
+              "ShouldCapi": "1224.41",
+              "StockRightNum": "12244100",
+              "ShortStatus": "",
+              "Children": []
+            }
+          ]
+        },
+        {
+          "KeyNo": "pa3b4c5d6e7f8091a2b3c4d5e6f708192",
+          "Name": "孙某某",
+          "Category": "自然人",
+          "FundedRatio": "40.0000%",
+          "InParentActualRadio": "7.3800%",
+          "Count": "0",
+          "Grade": "2",
+          "ShouldCapi": "816.27",
+          "StockRightNum": "8162700",
+          "ShortStatus": "",
+          "Children": []
+        }
+      ]
+    }
+  ]
+}

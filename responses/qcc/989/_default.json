@@ -1,0 +1,26 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 71
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "LandPurId": "6d4350df5be89192516ccc1fb4d1a2350",
+        "Address": "大庆市明湖地区",
+        "Area": "35.301400",
+        "TradePrice": "",
+        "LandUse": "公园与绿地",
+        "PublishGov": "大庆市人民政府",
+        "Stage": "合同签订",
+        "PublishDate": "2019-12-12",
+        "LandPubId": "1833f2827508b4548aceccb0956e5132"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "LANDMERGECHECK2021082419082173175821"
+}

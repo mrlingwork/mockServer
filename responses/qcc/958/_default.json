@@ -1,0 +1,45 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 2648
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "65ac264972a0264278ef2138b790a1f5",
+        "Title": "辅助施工采购公告",
+        "ProjectNo": "WHYX-GC-GKXJ-21-0246",
+        "ChannelName": "采购公告公示",
+        "Province": "湖北省",
+        "City": "武汉市",
+        "IndustryDesc": "工程建筑",
+        "BudgetAmt": "",
+        "PublishDate": "2021-05-13",
+        "OpenDate": "",
+        "ObtainEndDate": "",
+        "BidInviUnitList": [
+          {
+            "KeyNo": "69c7bbaf8023fcbb22eae20b6da6ace8",
+            "Name": "中核武汉核电运行技术股份有限公司",
+            "Contact": "王南",
+            "TelNo": "027-81735565"
+          }
+        ],
+        "WinBidUnitList": [],
+        "AgentUnitList": [],
+        "BidProgressList": [
+          "招标公告",
+          "询价"
+        ],
+        "BidEndDate": "2023-04-25 13:30",
+        "ContentUrl": "https://szecp.crc.com.cn/zbxx/006001/006001001/20210429/f7ac61b9-5b26-4463-9d11-574a132dxxxx.html",
+        "ContractEndTime": "2022-08-07"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "TENDERCHECK2021051318053979904369"
+}

@@ -1,0 +1,79 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "DELIVERYNOTICECHECK2022121315480339113283",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 8
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "3dxxxxxxxxxxxxxxxxc4dd7",
+        "Title": "上海xxxxxxxxxxx有限公司合同纠纷",
+        "CaseNo": "（2021）xxxxxxxxxxxxx号",
+        "CaseReason": "合同纠纷",
+        "CourtName": "广东省xxxxxx人民法院",
+        "PublishDate": "2021-11-29",
+        "ProsecutorList": [
+          {
+            "Name": "上海xxxxxxxxxxxx有限公司",
+            "KeyNo": "9ecxxxxxxxxxxxxxxxxx2bd6d86"
+          }
+        ],
+        "DefendantList": [
+          {
+            "Name": "北京xxxxxxxxxxxxxx有限公司",
+            "KeyNo": "17d22xxxxxxxxxxxxxxxxxxfa7ba251"
+          }
+        ],
+        "RoleList": [
+          {
+            "RoleType": "0",
+            "RoleName": "原告",
+            "RoleItemList": [
+              {
+                "KeyNo": "9ec7xxxxxxxxxxxxxx92bd6d86",
+                "Name": "上海xxxxxxxxxxxx有限公司"
+              }
+            ]
+          },
+          {
+            "RoleType": "1",
+            "RoleName": "被告",
+            "RoleItemList": [
+              {
+                "KeyNo": "17d2xxxxxxxxxxxxxxxx1fa7ba251",
+                "Name": "北京xxxxxxxxxxxxxxx有限公司"
+              }
+            ]
+          },
+          {
+            "RoleType": "2",
+            "RoleName": "第三人",
+            "RoleItemList": [
+              {
+                "KeyNo": "a17xxxxxxxxxxxxxxx84236",
+                "Name": "xxxxxxxxxxxxxxxxx有限公司"
+              },
+              {
+                "KeyNo": "cf1fbxxxxxxxxxxxxxxxxf7679",
+                "Name": "北京xxxxxxxxxxxxxxxx有限公司"
+              },
+              {
+                "KeyNo": "a4468xxxxxxxxxxxxxxxxxf9a75",
+                "Name": "北京xxxxxxxxxxxxxxxxx有限公司"
+              },
+              {
+                "KeyNo": "84c1xxxxxxxxxxxxxxxxx9846",
+                "Name": "xxxxxxxxxxxxxxxxxxx有限公司"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

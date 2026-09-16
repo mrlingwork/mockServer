@@ -1,0 +1,37 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HISTORYPRELITIGATIONMEDIATIONCHECK2024040910353040199694",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 2
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "CaseNo": "（2020）苏xxxx诉前调xxxx号",
+        "Court": "徐州经济技术开发区人民法院",
+        "PunishDate": "2020-11-17",
+        "CaseReason": "融资租赁合同纠纷",
+        "RoleList": [
+          {
+            "RoleType": "0",
+            "RoleItemList": [
+              "xxxxxx租赁有限公司"
+            ]
+          },
+          {
+            "RoleType": "1",
+            "RoleItemList": [
+              "xxxx环卫有限公司",
+              "xxxxx集团有限公司",
+              "王xx"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

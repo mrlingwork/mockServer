@@ -1,0 +1,27 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "SHIXINDETAIL2023032016084691314008",
+  "Result": {
+    "Id": "xxxxxxxxxxxxxxx692",
+    "Name": "xxxxxxxxxxxx有限公司",
+    "Liandate": "2022-03-05",
+    "Anno": "（2022）京xxxxxxxxxx号",
+    "Orgno": "xxxxxxxx89051",
+    "Executegov": "北京市海淀区人民法院",
+    "Province": "北京",
+    "Executeunite": "北京知识产权法院",
+    "Yiwu": "未履行生效法律文书确定的义务。",
+    "Executestatus": "全部未履行",
+    "Actionremark": "有履行能力而拒不履行生效法律文书确定义务",
+    "Publicdate": "2022-07-27",
+    "Executeno": "（2020）京73民终xxxxxxxx号",
+    "NameKeyNoInfo": [
+      {
+        "KeyNo": "xxxxxxxxxxxxxxxxxxxxxx9846",
+        "Name": "xxxxxxxxxxxxxxxxxxxx有限公司"
+      }
+    ],
+    "Amount": "2141166"
+  }
+}

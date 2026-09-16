@@ -1,0 +1,28 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 10
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "KeyNo": "xxxxxxxxxxxxx",
+        "PartnerName": "xx高速投资控股有限公司",
+        "StockPercent": "1.8919%",
+        "Type": "企业法人",
+        "ShouldCapi": "7453.5194",
+        "SubscribedCapital": "7453.5194",
+        "SubscribedCapitalUnit": "万",
+        "SubscribedCapitalCCY": "CNY",
+        "ShouldDate": "",
+        "InDate": "2017-04-01",
+        "OutDate": "2020-12-08"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "HISTORYPARTNERCHECK2021011818164783666062"
+}

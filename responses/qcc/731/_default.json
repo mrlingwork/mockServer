@@ -1,0 +1,38 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ECIPARTNER2022052515083595354078",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 16
+  },
+  "Result": [
+    {
+      "KeyNo": "xxxxxxxxxxxxxxxxx",
+      "StockName": "xxx",
+      "StockType": "企业法人",
+      "StockPercent": "32.8338%",
+      "ShouldCapi": "1641.6913",
+      "SubscribedCapital": "1641.6913",
+      "SubscribedCapitalUnit": "万",
+      "SubscribedCapitalCCY": "CNY",
+      "ShoudDate": "2007-10-22",
+      "StakeDate": "2007-08-22",
+      "CreditCode": "xxxxxxxxxxxxxx",
+      "Area": "中国香港",
+      "SubscribedList": [
+        {
+          "ContributionType": "货币",
+          "Capital": "641.6913",
+          "Date": "2025-06-30"
+        },
+        {
+          "ContributionType": "货币",
+          "Capital": "1000",
+          "Date": "2016-10-31"
+        }
+      ]
+    }
+  ]
+}

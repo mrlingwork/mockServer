@@ -1,0 +1,26 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "CREDITORRIGHTSCHECK2022052419482628058367",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 4407
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "xxxxxxxxxxx",
+        "ShortName": "xxxxxxx二级03",
+        "BondCode": "xxxxxx043.IB",
+        "BondType": "商业银行次级债券",
+        "ReleaseDate": "2021-11-25",
+        "LaunchDate": "2036-11-25",
+        "MaturityYears": "10+5",
+        "RemainYears": "14.40",
+        "IssueScale": "50.00"
+      }
+    ]
+  }
+}

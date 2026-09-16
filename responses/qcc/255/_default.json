@@ -1,0 +1,25 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ECICERTIFICATION2023062717140955929603",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": [
+    {
+      "Id": "10xxxxxxxxxxxxxxxxx13f0",
+      "Name": "TV-Set",
+      "Type": "000004",
+      "StartDate": "2019-04-19",
+      "EndDate": "2020-04-17",
+      "No": "Qxxxxxxxxxxxxxx001",
+      "TypeDesc": "自愿性产品认证",
+      "InstitutionList": [
+        "兴源认证中心有限公司"
+      ],
+      "Status": "有效"
+    }
+  ]
+}

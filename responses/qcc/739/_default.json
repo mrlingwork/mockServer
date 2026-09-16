@@ -1,0 +1,42 @@
+{
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "AddReason": "未依照《企业信息公示暂行条例》第八条规定的期限公示年度报告的",
+        "AddDate": "2017-07-03",
+        "RomoveReason": "",
+        "RemoveDate": "",
+        "DecisionOffice": "苏州市姑苏区市场监督管理局苏州国家历史文化名城保护区市场监督管理局",
+        "RemoveDecisionOffice": ""
+      },
+      {
+        "AddReason": "未依照《企业信息公示暂行条例》第八条规定的期限公示年度报告的",
+        "AddDate": "2018-07-02",
+        "RomoveReason": "",
+        "RemoveDate": "",
+        "DecisionOffice": "苏州市姑苏区市场监督管理局苏州国家历史文化名城保护区市场监督管理局",
+        "RemoveDecisionOffice": ""
+      },
+      {
+        "AddReason": "未依照《企业信息公示暂行条例》第八条规定的期限公示年度报告的",
+        "AddDate": "2019-07-01",
+        "RomoveReason": "",
+        "RemoveDate": "",
+        "DecisionOffice": "苏州市姑苏区市场监督管理局苏州国家历史文化名城保护区市场监督管理局",
+        "RemoveDecisionOffice": ""
+      },
+      {
+        "AddReason": "通过登记的住所或者经营场所无法联系的",
+        "AddDate": "2020-04-20",
+        "RomoveReason": "",
+        "RemoveDate": "",
+        "DecisionOffice": "苏州市姑苏区市场监督管理局苏州国家历史文化名城保护区市场监督管理局",
+        "RemoveDecisionOffice": ""
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "EXCEPTIONCHECK2020071617333138549220"
+}

@@ -1,0 +1,12 @@
+{
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "Leader": "",
+      "Member": "李勇;杨建淑"
+    }
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "LIQUIDATIONCHECK2021061610083729272289"
+}

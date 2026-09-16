@@ -1,0 +1,91 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ECIINVESTMENTTHROUGH2022082319560764541456",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 8
+  },
+  "Result": {
+    "KeyNo": "f625a5b661058ba5082ca508f99ffe1b",
+    "CompanyName": "企查查科技有限公司",
+    "FindMatched": "Y",
+    "Remark": null,
+    "OrderNo": "171d695ff92140b4870f535627c8e491",
+    "BreakThroughList": [
+      {
+        "KeyNo": "fcbfdc8de99157cef22bb08777f60ef7",
+        "Name": "苏州客找找网络科技有限公司",
+        "CreditCode": "91320594MA21M50H4M",
+        "CorpStatus": "存续",
+        "TotalStockPercent": "100%",
+        "DetailInfoList": [
+          {
+            "Level": "1",
+            "ShouldCapi": "1000",
+            "CapitalType": "货币",
+            "BreakThroughStockPercent": "100%",
+            "StockType": "直接",
+            "Path": "企查查科技有限公司(100%)->苏州客找找网络科技有限公司",
+            "StockPercent": "100%"
+          }
+        ]
+      },
+      {
+        "KeyNo": "84c72a52324aea1bae950c4fcffc5897",
+        "Name": "上海知彼网络科技有限公司",
+        "CreditCode": "91310105MA1FW0XD3D",
+        "CorpStatus": "存续",
+        "TotalStockPercent": "100%",
+        "DetailInfoList": [
+          {
+            "Level": "1",
+            "ShouldCapi": "1600",
+            "CapitalType": "货币",
+            "BreakThroughStockPercent": "100%",
+            "StockType": "直接",
+            "Path": "企查查科技有限公司(100%)->上海知彼网络科技有限公司",
+            "StockPercent": "100%"
+          }
+        ]
+      },
+      {
+        "KeyNo": "4e1213c71f14cd183bdecccab19b43ba",
+        "Name": "海南企查查网络科技有限公司",
+        "CreditCode": "91460000MA5THYKN3L",
+        "CorpStatus": "存续",
+        "TotalStockPercent": "100%",
+        "DetailInfoList": [
+          {
+            "Level": "1",
+            "ShouldCapi": "200",
+            "CapitalType": "货币",
+            "BreakThroughStockPercent": "100%",
+            "StockType": "直接",
+            "Path": "企查查科技有限公司(100%)->海南企查查网络科技有限公司",
+            "StockPercent": "100%"
+          }
+        ]
+      },
+      {
+        "KeyNo": "0a826401935caacd3494d06ecf0084d3",
+        "Name": "北京知彼科技有限公司",
+        "CreditCode": "91110105696328177B",
+        "CorpStatus": "存续",
+        "TotalStockPercent": "100%",
+        "DetailInfoList": [
+          {
+            "Level": "1",
+            "ShouldCapi": "2100",
+            "CapitalType": "货币",
+            "BreakThroughStockPercent": "100%",
+            "StockType": "直接",
+            "Path": "企查查科技有限公司(100%)->北京知彼科技有限公司",
+            "StockPercent": "100%"
+          }
+        ]
+      }
+    ]
+  }
+}

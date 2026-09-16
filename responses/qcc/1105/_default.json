@@ -1,0 +1,25 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "COMPANYHISTORYSALE202310171529295xxxx905",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "CompanyMonthSaleInfo": [
+        {
+          "DataMonth": "2023-08",
+          "CreditCode": "91310115059306xxxx",
+          "CompanyName": "上海xxxx科技有限公司",
+          "CompanySalesVolume": "0.2043",
+          "CompanySalesAmount": "75.686",
+          "CompanySalesVolumeYoy": "-22.32",
+          "CompanySalesAmountYoy": "-70.12",
+          "CompanySalesVolumeSum": "1.372",
+          "CompanySalesAmountSum": "1517.1385",
+          "CompanySalesVolumeSumYoy": "4.72",
+          "CompanySalesAmountSumYoy": "6.32"
+        }
+      ]
+    }
+  }
+}

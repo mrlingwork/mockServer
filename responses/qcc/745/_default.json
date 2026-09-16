@@ -1,0 +1,31 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 10
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "d834056d67abc93b7bf3abfc56f179cc",
+        "Address": "北坝镇恒昌路与梓州干道1号地",
+        "MortgageAcreage": "1.3000",
+        "StartDate": "2013-08-23",
+        "EndDate": "2016-08-22",
+        "MortgagePrice": "1500.0000"
+      },
+      {
+        "Id": "0c7a52276e19c4519e4047ffe7824fa6",
+        "Address": "北坝镇恒昌路与梓州干道4号地块",
+        "MortgageAcreage": "1.3000",
+        "StartDate": "2013-08-09",
+        "EndDate": "2015-08-08",
+        "MortgagePrice": "1500.0000"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "LANDMORTGAGECHECK2020071618035240151436"
+}

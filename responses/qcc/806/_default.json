@@ -1,0 +1,26 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 21
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "96ed101aeab9245c7755873a0b2f3f552",
+        "Liandate": "2018-07-20",
+        "Anno": "（2018）京03执672号",
+        "Executegov": "北京市第三中级人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2019-12-14",
+        "Executeno": "【2018】中国贸仲京裁字第0436号",
+        "ActionRemark": "违反财产报告制度",
+        "Amount": "682066262"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "PERSONHISSXCHECK2022022815244166772173"
+}

@@ -1,0 +1,23 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "DISCIPLINARYCHECK2024103015393455624457",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "PunishType": "拖欠农民工工资失信联合惩戒对象名单",
+        "PunishFiled": "劳动用工",
+        "CaseReason": "拖欠xxx名农民工工资xxxx万元",
+        "DecisionOffice": "景德镇市人力资源和社会保障局",
+        "DecisionDate": "xxxx-xx-xx",
+        "RemovedDate": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "PERSONSEPLEDGEDCHECK2022041917180227427374",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "xxxxxxxxx",
+        "RegistNo": "xxx",
+        "PledgorName": "xxx",
+        "PledgeeName": "xxxxxxxx有限公司",
+        "PledgedAmount": "13500万股",
+        "RegDate": "2019-06-26",
+        "Status": "有效",
+        "RelatedCompanyName": "xxxxxxxxxx有限公司"
+      }
+    ]
+  }
+}

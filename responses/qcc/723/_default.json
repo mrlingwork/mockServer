@@ -1,0 +1,41 @@
+{
+  "OrderNumber": "CUSTOMER2019103015270721852048",
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 9
+  },
+  "Result": {
+    "YearList": [
+      "2018",
+      "2017",
+      "2016",
+      "2015",
+      "2014"
+    ],
+    "ClientList": [
+      {
+        "Year": "2018",
+        "KeyNo": "c4xxxxxxxxxxe5b7b",
+        "Name": "xxxxxxxxxxx有限公司",
+        "ImageUrl": "https://qccdata.qichacha.com/AutoImage/xxxxxxxxxxxxxxxxxxxx.jpg",
+        "SalesAmount": "125.47",
+        "SalesPercent": "48.51",
+        "Relationship": "",
+        "Source": "年报"
+      },
+      {
+        "Year": "2018-06",
+        "KeyNo": "c4xxxxxxxxxxxxxxxe5b7b",
+        "Name": "xxxxxxxxxxxx有限公司",
+        "ImageUrl": "https://qccdata.qichacha.com/AutoImage/cxxxxxxxxxxxxxxe5b7b.jpg",
+        "SalesAmount": "125.47",
+        "SalesPercent": "0",
+        "Relationship": "",
+        "Source": "半年报"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功"
+}

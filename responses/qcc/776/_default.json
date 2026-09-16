@@ -1,0 +1,65 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "PERSONDELIVERNOTICECHECK2022121315534246028213",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "d96xxxxxxxxxx780bc1",
+        "Title": "xxxxxxxxxxx有限公司深圳分行诉xxxxxxxxxxx有限公司,xxx民事案件执行",
+        "CaseNo": "（2021）xxxxxxxx号",
+        "CaseReason": "民事案件执行",
+        "CourtName": "广东省xxxxxx人民法院",
+        "PublishDate": "2021-10-29",
+        "ProsecutorList": [
+          {
+            "Name": "xxxxxxxxxxx有限公司深圳分行",
+            "KeyNo": "a37xxxxxxxxxxxxxxxxxd98a0"
+          }
+        ],
+        "DefendantList": [
+          {
+            "Name": "xxxxxxxxxxxxxxx有限公司",
+            "KeyNo": "3163xxxxxxxxxxxxxxxxxx2f5cd4"
+          },
+          {
+            "Name": "xxx",
+            "KeyNo": "p34xxxxxxxxxxxxxxxxxbf90"
+          }
+        ],
+        "RoleList": [
+          {
+            "RoleType": "0",
+            "RoleName": "申请执行人",
+            "RoleItemList": [
+              {
+                "KeyNo": "a37xxxxxxxxxxxxxxxxxxxxxd98a0",
+                "Name": "xxxxxxxxx有限公司深圳分行"
+              }
+            ]
+          },
+          {
+            "RoleType": "1",
+            "RoleName": "被执行人",
+            "RoleItemList": [
+              {
+                "KeyNo": "316xxxxxxxxxxxxxxxxxx2f5cd4",
+                "Name": "xxxxxxxxxxxxxxx有限公司"
+              },
+              {
+                "KeyNo": "p3483xxxxxxxxxxxxxxxbf90",
+                "Name": "xxx"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

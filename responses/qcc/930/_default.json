@@ -1,0 +1,57 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HISTORYCNOTICECHECK2022112913473694590553",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "4a6xxxxxxxxxxx3880ee3",
+        "CaseNo": "（2014）xxxxxxxxxx第3240号",
+        "CaseReason": "金融借款合同纠纷",
+        "Category": "裁判文书",
+        "Court": "四川省成都市青羊区人民法院",
+        "PublishDate": "2015-03-14",
+        "ProsecutorList": [
+          {
+            "KeyNo": "xxxxxxxxxxxxxxc1968b3408f",
+            "Name": "xxxx股份有限公司"
+          }
+        ],
+        "DefendantList": [
+          {
+            "KeyNo": "xxxxxxxxxxxxxxxxxx",
+            "Name": "xxx"
+          }
+        ],
+        "RoleList": [
+          {
+            "RoleType": "0",
+            "RoleName": "原告",
+            "RoleItemList": [
+              {
+                "KeyNo": "xxxxxxxxxxxxxxxx968b3408f",
+                "Name": "xxxx股份有限公司"
+              }
+            ]
+          },
+          {
+            "RoleType": "1",
+            "RoleName": "被告",
+            "RoleItemList": [
+              {
+                "KeyNo": "xxxxxxxxxxxxxxxxxxxx",
+                "Name": "xxx"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

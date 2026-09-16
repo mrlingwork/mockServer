@@ -1,0 +1,26 @@
+{
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "Id": "xxxxxxxxxxxc4104cc",
+      "SXCount": "21",
+      "ZXCount": "0",
+      "STCount": "20",
+      "ENCCount": "26",
+      "JUDCount": "30",
+      "CTACount": "1",
+      "UNLCount": "0",
+      "STFCount": "0",
+      "STPCount": "0",
+      "PLECount": "0",
+      "LACount": "19",
+      "CSACount": "13",
+      "DLNCount": "1",
+      "INECount": "0",
+      "LOCount": "8"
+    }
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "PERSONRISKCOUNTCHECK2021082311475759069174"
+}

@@ -1,0 +1,65 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "PERSONCOURTNOTICECHECK2022112911453741296125",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 11
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "fbc5xxxxxxxxxxxx030aa",
+        "Category": "起诉状副本及开庭传票",
+        "CaseNo": "（2021）xxxxxxxxx号",
+        "CaseReason": "借款合同纠纷",
+        "Court": "山西省临汾市中级人民法院",
+        "PublishDate": "2021-12-30",
+        "ProsecutorList": [
+          {
+            "Name": "山西xxxxxxxxxx有限公司",
+            "KeyNo": "xxxxxxxxxxxxxxxxx"
+          }
+        ],
+        "DefendantList": [
+          {
+            "Name": "xxx",
+            "KeyNo": "pxxxxxxxxxxxxxxxxx8bf90"
+          },
+          {
+            "Name": "xxxxxxxxxxxx有限公司",
+            "KeyNo": "xxxxxxxxxxxxxx64765582b"
+          }
+        ],
+        "RoleList": [
+          {
+            "RoleType": "0",
+            "RoleName": "原告",
+            "RoleItemList": [
+              {
+                "KeyNo": "xxxxxxxxxxxxxxxxxx",
+                "Name": "山西xxxxxxxxxxx有限公司"
+              }
+            ]
+          },
+          {
+            "RoleType": "1",
+            "RoleName": "被告",
+            "RoleItemList": [
+              {
+                "KeyNo": "pxxxxxxxxxxxx08bf90",
+                "Name": "xxx"
+              },
+              {
+                "KeyNo": "xxxxxxxxxxxxx64765582b",
+                "Name": "xxxxxxxxxxxxx有限公司"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

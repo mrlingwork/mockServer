@@ -1,0 +1,26 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 15
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "937b2bb61ac0e29c46961991fda0fa3d2",
+        "CaseNo": "（2020）京0491执1500号",
+        "ExecuteGov": "北京互联网法院",
+        "ExecuteNo": "（2020）京0491民初2058号",
+        "ExecuteStatus": "全部未履行",
+        "ActionRemark": "违反财产报告制度",
+        "Amount": "23000",
+        "LiAnDate": "2020-12-09",
+        "PublicDate": "2021-03-19"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HISTORYSHIXINCHECK2022022815172697716943"
+}

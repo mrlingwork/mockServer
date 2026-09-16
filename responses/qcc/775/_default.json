@@ -1,0 +1,55 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "PERSONCSACHECK2022112917394133306792",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 19
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Defendantlist": [
+          {
+            "Name": "北京xxxxxxxxxx有限公司",
+            "KeyNo": "xxxxxxxxxxxxx23777f80338"
+          }
+        ],
+        "Prosecutorlist": [
+          {
+            "Name": "山西xxxxxxxxxx有限公司",
+            "KeyNo": "xxxxxxxxxxxxxxxxxx6331f4dec"
+          }
+        ],
+        "LianDate": "2022-04-01",
+        "CaseReason": "借款合同纠纷",
+        "Id": "xxxxxxxxxxxxxxxxx73120675f4",
+        "CaseNo": "（2021）xxxxxxxxxx193号",
+        "RoleList": [
+          {
+            "RoleType": "0",
+            "RoleName": "原告",
+            "RoleItemList": [
+              {
+                "KeyNo": "xxxxxxxxxxxxxxxx5a6331f4dec",
+                "Name": "山西xxxxxxxxxxxx有限公司"
+              }
+            ]
+          },
+          {
+            "RoleType": "1",
+            "RoleName": "被告",
+            "RoleItemList": [
+              {
+                "KeyNo": "xxxxxxxxxxxxxxx23777f80338",
+                "Name": "北京xxxxxxxxxxx有限公司"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

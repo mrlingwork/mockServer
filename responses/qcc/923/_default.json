@@ -1,0 +1,29 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 3
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "EmployeeName": "甄立涛",
+        "KeyNo": "p08585eb4f2e2e51ec819bd8389c96c2",
+        "Job": "总经理",
+        "InDate": "2018-05-15",
+        "ChangeDate": "2020-10-16"
+      },
+      {
+        "EmployeeName": "时守明",
+        "KeyNo": "pa3f4fa9c0d19b857a480c34290da7d4",
+        "Job": "总经理",
+        "InDate": "2017-08-24",
+        "ChangeDate": "2018-05-15"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "HISTORYEMPLOYEECHECK2021011818153056082475"
+}

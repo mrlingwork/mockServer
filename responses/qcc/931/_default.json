@@ -1,0 +1,57 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HISTORYDNOTICECHECK2022121315421916096478",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 12
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "5ab78f62xxxxxxxxxxxxxx59",
+        "Title": "中国xxxxxxxxx有限公司信用卡中心诉xxx信用卡纠纷",
+        "CaseNo": "2020xxxxxxxxxxx号",
+        "CaseReason": "信用卡纠纷",
+        "CourtName": "广东省xxxxxx人民法院",
+        "PublishDate": "2020-08-11",
+        "ProsecutorList": [
+          {
+            "KeyNo": "9fxxxxxxxxxxxxxxxdf56",
+            "Name": "中国xxxxxxxxxxx有限公司信用卡中心"
+          }
+        ],
+        "DefendantList": [
+          {
+            "KeyNo": "",
+            "Name": "xxx"
+          }
+        ],
+        "RoleList": [
+          {
+            "RoleType": "0",
+            "RoleName": "原告",
+            "RoleItemList": [
+              {
+                "KeyNo": "9fbxxxxxxxxxxxxxxxxxf56",
+                "Name": "中国xxxxxxxxxx有限公司信用卡中心"
+              }
+            ]
+          },
+          {
+            "RoleType": "1",
+            "RoleName": "被告",
+            "RoleItemList": [
+              {
+                "KeyNo": "",
+                "Name": "xxx"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

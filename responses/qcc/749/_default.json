@@ -1,0 +1,38 @@
+{
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "CompanyName": "安图盛世共享网络科技开发有限公司",
+        "RegNoOrCreditCode": "91222426MA0Y4TT387",
+        "Registration": "吉林省延边朝鲜族自治州安图县工商行政管理局",
+        "PublicDate": "2018年10月24日-2018年11月14日",
+        "DocUrl": "https://qccdata.qichacha.com/SimpleCancel/cc5c5bad1d4b3c46d6b0f51aa3367799.jpg",
+        "DissentList": [],
+        "CancellationList": [
+          {
+            "ResultContent": "已撤销简易注销公告",
+            "PublicDate": "2019年08月14日"
+          }
+        ]
+      },
+      {
+        "CompanyName": "安图盛世共享网络科技开发有限公司",
+        "RegNoOrCreditCode": "91222426MA0Y4TT387",
+        "Registration": "吉林省延边朝鲜族自治州安图县工商行政管理局",
+        "PublicDate": "2019年08月15日-2019年09月04日",
+        "DocUrl": "https://qccdata.qichacha.com/SimpleCancel/cc5c5bad1d4b3c46d6b0f51aa3367799.jpg",
+        "DissentList": [],
+        "CancellationList": [
+          {
+            "ResultContent": "正在进行简易注销公告",
+            "PublicDate": "2019年08月14日"
+          }
+        ]
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "SIMPLECANCELCHECK2020072214514925176206"
+}

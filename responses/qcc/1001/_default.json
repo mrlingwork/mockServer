@@ -1,0 +1,25 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Name": "高新技术企业",
+        "Level": "国家级",
+        "Source": "关于辽宁省2020年第三批高新技术企业备案的复函",
+        "PublishOffice": "全国高新技术企业认定管理工作领导小组办公室",
+        "PublishDate": "2021-01-18",
+        "BegingDate": "2020-12-01",
+        "DeadLine": "2023-12-01",
+        "CertificateCode": "GR2022xxxx4247"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HONORQUALIFICATION2022011114475365773431"
+}

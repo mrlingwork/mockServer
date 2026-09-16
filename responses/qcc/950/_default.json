@@ -1,0 +1,24 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "COMPANYFINANCINGSEARCH2023061309290358902856",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 7
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Date": "2017-01-13",
+        "ProductName": "xx网",
+        "Round": "战略融资",
+        "Amount": "60.41亿元",
+        "Investment": "融创中国",
+        "Valuation": "未披露",
+        "NewsUrl": "https://news.qcc.com/postnews_xxxxxxxxxxxxxxxxx1dd6.html?from=qcc"
+      }
+    ]
+  }
+}

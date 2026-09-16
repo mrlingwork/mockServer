@@ -1,0 +1,26 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 226
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "xxxxxxxxxxxxxxxxx",
+        "DocNo": "xxxxxxxxx号",
+        "PunishReason": "xxxxxxxxxxxxxxxxx",
+        "PunishResult": "处1万元罚款",
+        "PunishOffice": "北京市海淀区住房和城乡建设委员会",
+        "PunishDate": "2021-09-27",
+        "Source": "工商局",
+        "SourceCode": "",
+        "PunishAmt": ""
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HISTORYADMINPENALTYCHECK2022011815534226119780"
+}

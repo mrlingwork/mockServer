@@ -1,0 +1,19 @@
+{
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Type": "",
+        "AddReason": "被列入经营异常名录届满3年仍未履行相关义务的",
+        "AddDate": "2017-12-25",
+        "AddOffice": "山东省工商行政管理局",
+        "RemoveReason": "",
+        "RemoveDate": "",
+        "RemoveOffice": ""
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "SERIOUSILLEGALCHECK2020071618100199123384"
+}

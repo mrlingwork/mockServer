@@ -1,0 +1,31 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 59
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "05372c63c506d7508e266c553ea750fc",
+        "Title": "增值税",
+        "Amount": "126253.14",
+        "NewAmount": "0",
+        "PublishDate": "2017-05-12",
+        "IssuedBy": "北京市国家税务局"
+      },
+      {
+        "Id": "1547256aad948ac0143d276b72a41a68",
+        "Title": "增值税",
+        "Amount": "68928.47",
+        "NewAmount": "0",
+        "PublishDate": "2017-05-12",
+        "IssuedBy": "北京市国家税务局"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "TAXOWENOTICECHECK2020071618280712188367"
+}

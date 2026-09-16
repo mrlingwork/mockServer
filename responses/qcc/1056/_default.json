@@ -1,0 +1,55 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "COURTNOTICEDETAIL2023032017324211718874",
+  "Result": {
+    "Court": "北京市朝阳区人民法院",
+    "CaseNo": "（2020）京0105执xxxx号,（2021）京0105执异xxxx号",
+    "Category": "裁判文书",
+    "PublishDate": "2023-02-09",
+    "PublishPage": "G61",
+    "Content": "<a href=\"https://www.qcc.com/xxxxxxxxxxx.html\" target=\"_blank\">xxxxxxxxxx有限公司</a>、<a href=\"https://www.qcc.com/xxxxxxxxxxxx.html\" target=\"_blank\">xxxxxxxxxx有限公司</a>：本院受理的<a href=\"https://www.qcc.com/xxxxxxxxxx.html\" target=\"_blank\">xxxxx股份有限公司</a>追加被执行人一案中，本院经审查作出（2021）京0105执异xxxx号执行裁定书：本院（2020）京0105执xxxx号案件中，追加<a href=\"https://www.qcc.com/xxxxxxxxxxx.html\" target=\"_blank\">xxxxxxxxxx有限公司</a>为被执行人，与<a href=\"https://www.qcc.com/xxxxxxxxxx.html\" target=\"_blank\">xxxxxxx有限公司</a>在未清偿债务范围内共同向申请执行人<a href=\"https://www.qcc.com/xxxxxxxxxx.html\" target=\"_blank\">xxxxxxxxxx有限公司</a>履行清偿义务。因其他方式无法送达，现依法向你们公告送达本院（2021）京0105执异xxxx号执行裁定书。自发出本公告之日起，经过三十日，即视为送达。如不服本裁定，可以自本裁定书送达之日起十五日内向人民法院提起执行异议之诉。特此公告。",
+    "ProsecutorList": [
+      {
+        "KeyNo": "xxxxxxxxxxxxxx7e779e",
+        "Name": "xxxxxxxxxxxxxxx有限公司"
+      }
+    ],
+    "DefendantList": [
+      {
+        "KeyNo": "xxxxxxxxxxxxxxxff4e270b",
+        "Name": "xxxxxxxxxxxxxxxxxxx有限公司"
+      },
+      {
+        "KeyNo": "xxxxxxxxxxxxxxxxxxxb6c9846",
+        "Name": "xxxxxxxxxxxxxxxxxxxxxxxx有限公司"
+      }
+    ],
+    "RoleList": [
+      {
+        "RoleType": "0",
+        "RoleName": "原告/上诉人",
+        "RoleItemList": [
+          {
+            "KeyNo": "xxxxxxxxxxxxxx6b77e779e",
+            "Name": "xxxxxxxxxxxxxxxxxxx有限公司"
+          }
+        ]
+      },
+      {
+        "RoleType": "1",
+        "RoleName": "被告/被上诉人",
+        "RoleItemList": [
+          {
+            "KeyNo": "xxxxxxxxxxxxxxxxx57ff4e270b",
+            "Name": "xxxxxxxxxxxxxxxxxxxxxxx有限公司"
+          },
+          {
+            "KeyNo": "xxxxxxxxxxxxxxxxxxc1ebb6c9846",
+            "Name": "xxxxxxxxxxxxxxxxxxxxxxxxx有限公司"
+          }
+        ]
+      }
+    ]
+  }
+}

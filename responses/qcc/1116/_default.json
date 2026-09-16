@@ -1,0 +1,33 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "CREDITSCORE2024022015585470445463",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "Score": "1107",
+      "Level": "L-12",
+      "LevelDesc": "L-12 信用表现卓越，当前处于良性循环状态，违约风险很低",
+      "Background": {
+        "Score": "88",
+        "Summary": "进入市场时期早、业务受政策支持、股东实力雄厚且股权结构较稳定的企业，往往信用评估结果较好。"
+      },
+      "Management": {
+        "Score": "76",
+        "Summary": "合规经营、较少涉及诉讼、处罚、经营异常等负面事件且投融资规模合理的企业，往往信用评估结果较好。"
+      },
+      "BusinessStatus": {
+        "Score": "96",
+        "Summary": "纳税、招投标、财务、科技创新等维度的表现能够反映企业的稳健运营能力和持续发展潜力，对信用评估有积极影响。"
+      },
+      "QualificationEvaluation": {
+        "Score": "75",
+        "Summary": "监管评价、资质认证、荣誉称号等因素能够彰显企业的行业地位和声誉，对信用评估有积极影响。"
+      },
+      "HistoryCompliance": {
+        "Score": "80",
+        "Summary": "不同场景的履约记录能够体现企业的履约意愿，对信用评估有积极影响。"
+      }
+    }
+  }
+}

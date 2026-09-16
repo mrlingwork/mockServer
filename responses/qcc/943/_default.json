@@ -1,0 +1,37 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "PERSONHOLDINGCOMPANYCHECK2023020918500992782074",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 9
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "KeyNo": "pb9ac28faba8285ca3d516ab6a91235f",
+      "NameCount": "9",
+      "CompanyList": [
+        {
+          "KeyNo": "fc9ac2c207a8f102d0c1e6d372a501df",
+          "Name": "苏州知彼信息科技中心（有限合伙）",
+          "PercentTotal": "90%",
+          "ImageUrl": "https://image.qcc.com/logo/fc9ac2c207a8f102d0c1e6d372a501df.jpg",
+          "CreditCode": "91320594339213304Y",
+          "PathList": [
+            [
+              {
+                "KeyNo": "fc9ac2c207a8f102d0c1e6d372a501df",
+                "Name": "苏州知彼信息科技中心（有限合伙）",
+                "Percent": "90.00%",
+                "Level": "1"
+              }
+            ]
+          ],
+          "Status": "存续"
+        }
+      ]
+    }
+  }
+}

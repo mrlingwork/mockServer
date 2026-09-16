@@ -1,0 +1,16 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "TECHSCORE2024022011280628435566",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "Score": "90",
+      "Industry": {
+        "Industry": "科学研究和技术服务业",
+        "SubIndustry": "研究和试验发展"
+      },
+      "IndustryRanking": "39%"
+    }
+  }
+}

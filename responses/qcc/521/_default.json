@@ -1,0 +1,34 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 8
+  },
+  "Result": [
+    {
+      "CompanyName": "xxxxxxxxxxxx有限公司",
+      "Link": "https://xxxxxx.com/index.shtml",
+      "ImageUrl": "https://image.qcc.com/product/bdxxxxxxxxxxxxx2732.jpg",
+      "Name": "xxx通",
+      "Domain": "金融",
+      "Tags": "理财,金融,腾讯版图,理财平台,投资理财,中国第三方支付机构名单",
+      "Description": "理财通是腾讯财付通与多家金融机构合作，为用户提供多样化理财服务的平台。理财通作为服务平台，通过与多家金融机构的系统进行对接，为用户提供金融产品信息查询、交易下单等辅助服务的入口，协助用户在金融机构完成账户开立、买入与取出、信息查询等服务。",
+      "Category": "",
+      "ProductId": "bxxxxxxxxxxxxxx143712732"
+    },
+    {
+      "CompanyName": "xxxxxxxxxxxx有限公司",
+      "Link": "https://xxxxxxxxx.com/official/",
+      "ImageUrl": "https://image.qcc.com/product/da72657f-40xxxxxxxxxxxxxxxx23.jpg",
+      "Name": "腾讯觅影",
+      "Domain": "人工智能",
+      "Tags": "人工智能,医疗,医疗信息化,医疗影像,智能医疗,医学影像",
+      "Description": "腾讯觅影是腾讯公司首个应用在医学领域的AI产品。腾讯觅影聚合了腾讯公司内部包括AI Lab、优图实验室、架构平台部等多个顶尖人工智能团队，把图像识别、深度学习等领先的技术与医学跨界融合，目前主要用于食管癌早期筛查，未来也将支持早期肺癌、糖尿病性视网膜病变、乳腺癌等病种。",
+      "Category": "",
+      "ProductId": "da726xxxxxxxxxxxxxxxxxxx6f823"
+    }
+  ],
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "COMPANYPRODUCTV42021051911314637378791"
+}

@@ -1,0 +1,98 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 99
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "RegisterNo": "350981180010-1",
+        "RegisterDate": "2018-07-19",
+        "RegisterOffice": "福建省福安市市场监督管理局",
+        "DebtSecuredAmount": "60404.077688万元人民币",
+        "Status": "有效",
+        "Detail": {
+          "Pledge": {
+            "RegistNo": "350981180010-1",
+            "RegistDate": "2018-07-19",
+            "RegistOffice": "福建省福安市市场监督管理局"
+          },
+          "PledgeeList": [
+            {
+              "Name": "中信银行股份有限公司温州分行",
+              "IdentityType": "营业执照",
+              "IdentityNo": "913303007236389565"
+            }
+          ],
+          "SecuredClaim": {
+            "Kind": "其他债权",
+            "Amount": "60404.077688万元人民币",
+            "AssuranceScope": "包括主合同项下主债权、利息、罚息、复利、违约金、损害赔偿金、及实现债权、抵押权的费用（包括但不限于诉讼费、仲裁费、律师费、差旅费、评估费、过户费、保全费、公告费、执行费等）和其他所有应付的费用。",
+            "FulfillObligation": "2018-07-19至2023-07-19",
+            "Remark": ""
+          },
+          "GuaranteeList": [],
+          "CancelInfo": null,
+          "ChangeList": null
+        },
+        "DebtorInfo": {
+          "KeyNo": "e74e02450e3f16245ffef900c60a536c",
+          "Name": "福建鼎信科技有限公司"
+        }
+      },
+      {
+        "RegisterNo": "温瓯工商抵登字[2018]第9号",
+        "RegisterDate": "2018-05-02",
+        "RegisterOffice": "温州市工商行政管理局瓯海分局",
+        "DebtSecuredAmount": "8000万元人民币",
+        "Status": "有效",
+        "Detail": {
+          "Pledge": {
+            "RegistNo": "温瓯工商抵登字[2018]第9号",
+            "RegistDate": "2018-05-02",
+            "RegistOffice": "温州市工商行政管理局瓯海分局"
+          },
+          "PledgeeList": [
+            {
+              "Name": "中信银行股份有限公司温州分行",
+              "IdentityType": "工商营业执照",
+              "IdentityNo": "913303007236389565"
+            }
+          ],
+          "SecuredClaim": {
+            "Kind": "借贷合同",
+            "Amount": "8000万元人民币",
+            "AssuranceScope": "担保范围包括主合同项下主债权、利息、罚息、复利、违约金、损害赔偿金及实现债权、抵押权的费用和其他所有应付的费用（详见编号为2018信银温鹿最抵字第20180409275045号的《最高额抵押合同》）",
+            "FulfillObligation": "2018-04-27至2021-04-27",
+            "Remark": ""
+          },
+          "GuaranteeList": [
+            {
+              "Name": "北京现代牌汽车",
+              "Ownership": "温州市奥奔汽车有限公司",
+              "Other": "抵押人现有的以及将有的价值人民币捌仟万元的北京现代牌汽车，数量：壹仟台，质量：合格，所在地：存放于抵押人位于温州大道378号展厅及其所有停车场、二级网点。",
+              "Remark": "",
+              "KeyNoList": [
+                {
+                  "KeyNo": "f82cbebaa0b2e50fc148072a24ed33dd",
+                  "Name": "温州市奥奔汽车有限公司"
+                }
+              ]
+            }
+          ],
+          "CancelInfo": null,
+          "ChangeList": null
+        },
+        "DebtorInfo": {
+          "KeyNo": "f82cbebaa0b2e50fc148072a24ed33dd",
+          "Name": "温州市奥奔汽车有限公司"
+        }
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "CHATTELMORTGAGECHECK2020071618090169993390"
+}

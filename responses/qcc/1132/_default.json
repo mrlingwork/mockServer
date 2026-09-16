@@ -1,0 +1,20 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "TAXABNORMALCHECK2025060316573287398493",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "TaxNo": "913402257xxxxxxx",
+        "AddOffice": "国家税务总局xx市税务局",
+        "AddDate": "2021-09-01"
+      }
+    ]
+  }
+}

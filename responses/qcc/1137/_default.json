@@ -1,0 +1,29 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "COMPANYANNOUNCEMENT2025090815205868003290",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Title": "xxx：2025年8月产销快报",
+        "NoticeProject": "重要事项、公司治理",
+        "NoticeType": "其他重要事项、日常经营",
+        "SecurityType": "A股",
+        "SecurityList": [
+          {
+            "SecurityAbbreviation": "xxx",
+            "SecurityCode": "xxxxxx.SZ"
+          }
+        ],
+        "PublishDate": "2025-09-02",
+        "Details": "https://qccdata.qichacha.com/ReportFile/ORIGINAL/71c74a6xxxxx8c2399894d9588ea9.pdf"
+      }
+    ]
+  }
+}

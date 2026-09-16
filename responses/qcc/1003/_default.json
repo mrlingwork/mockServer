@@ -1,0 +1,63 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "BENEFICIALOWNER2024062014140426505830",
+  "Result": {
+    "CompanyName": "企查查科技股份有限公司",
+    "KeyNo": "fabhhypj5l5rpmejepim5labppmvajibij",
+    "FindMatched": "Y",
+    "OperName": null,
+    "BenifitType": null,
+    "Position": null,
+    "Remark": null,
+    "BreakThroughList": [
+      {
+        "Name": "陈德强",
+        "KeyNo": "pbhp5yj5mbmpb9lj3ejeilbpmr59bberhi",
+        "TotalStockPercent": "xx.xxxx%",
+        "BenifitType": "直接和间接持股",
+        "Position": "董事长",
+        "Calculation": "xx.xxxx% + xx.xxxx% * xx.xxxx% + xx% * xx.xxxx%",
+        "DetailInfoList": [
+          {
+            "Level": 1,
+            "ShouldCapi": 128576121,
+            "CapitalType": "货币",
+            "BreakthroughStockPercent": "xx.xxxx%",
+            "StockType": "直接",
+            "Path": "陈德强(xx.xxxx%)->企查查科技股份有限公司",
+            "StockPercent": "xx.xxxx%"
+          },
+          {
+            "Level": 2,
+            "ShouldCapi": 79.8674,
+            "CapitalType": "货币",
+            "BreakthroughStockPercent": "x.xxxx%",
+            "StockType": "间接",
+            "Path": "陈德强(xx.xxxx%)->苏州知彼信息科技中心(有限合伙)(xx.xxxx%)->企查查科技股份有限公司",
+            "StockPercent": "xx.xxxx%"
+          },
+          {
+            "Level": 2,
+            "ShouldCapi": 1503.1918,
+            "CapitalType": "货币",
+            "BreakthroughStockPercent": "x.xxxx%",
+            "StockType": "间接",
+            "Path": "陈德强(xx%)->苏州知己网络科技中心(有限合伙)(xx.xxxx%)->企查查科技股份有限公司",
+            "StockPercent": "xx%"
+          }
+        ]
+      }
+    ],
+    "Executives": [],
+    "ActualExecutives": [
+      {
+        "Name": "杨京",
+        "KeyNo": "phrvmyal5kphp5vjj53arvsish5mmslpi3",
+        "StockPercent": "xx.xxxx%",
+        "BenifitType": "高级管理人员",
+        "Position": "总经理,董事"
+      }
+    ]
+  }
+}

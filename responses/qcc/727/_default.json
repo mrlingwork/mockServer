@@ -1,0 +1,40 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 317
+  },
+  "Result": [
+    {
+      "Id": "xxxxxxxxxxxxxxb0d27a92",
+      "OrgKeyNo": "8xxxxxxxxxxxxx4e4c6ce",
+      "OrgName": "xxxxxxxxxxxx有限公司",
+      "OrgShortName": "xx国际",
+      "ComRatingLevel": "AAA",
+      "RatingDate": "2021-08-31",
+      "Expectation": "-",
+      "AttachedUrl": "http://qcc-data.oss-cn-hangzhou.aliyuncs.com/RatingReprot/xxxxxxxxxxxxxxxxxxc3bf27.pdf",
+      "ImageUrl": "",
+      "DebtRatingLevel": "",
+      "Title": "国家电力投资集团有限公司2021年公开发行公司债券（第十一期）信用评级报告",
+      "ReportType": ""
+    },
+    {
+      "Id": "9xxxxxxxxxxxxxxx002b57",
+      "OrgKeyNo": "xxxxxxxxxxxxxxxxxxxe4c6ce",
+      "OrgName": "xxxxxxxxxxx有限公司",
+      "OrgShortName": "xx国际",
+      "ComRatingLevel": "AAA",
+      "RatingDate": "2021-08-20",
+      "Expectation": "-",
+      "AttachedUrl": "http://qcc-data.oss-cn-hangzhou.aliyuncs.com/RatingReprot/xxxxxxxxxxxxxxxxx559.pdf",
+      "ImageUrl": "",
+      "DebtRatingLevel": "",
+      "Title": "国家电力投资集团有限公司2021年公开发行公司债券（第十期）信用评级报告",
+      "ReportType": ""
+    }
+  ],
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "CREDITRATING2021090215582314313305"
+}

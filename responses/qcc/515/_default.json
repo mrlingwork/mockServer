@@ -1,0 +1,34 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 5
+  },
+  "Result": [
+    {
+      "KeyNo": "",
+      "CompanyName": "企查查科技有限公司",
+      "HomeSite": "www.qcc.cn",
+      "SDate": "2020-12-23",
+      "Status": 1,
+      "TypeName": "企业",
+      "YuMing": "qcc.cn",
+      "BeiAn": "苏ICP备15042526号-6",
+      "Title": "企查查网"
+    },
+    {
+      "KeyNo": "",
+      "CompanyName": "企查查科技有限公司",
+      "HomeSite": "www.qichacha.net",
+      "SDate": "2020-10-26",
+      "Status": 1,
+      "TypeName": "企业",
+      "YuMing": "qichacha.co;qichacha.cn;qichacha.com.cn;qichacha.net",
+      "BeiAn": "苏ICP备15042526号-3",
+      "Title": "企查查网"
+    }
+  ],
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "WEBSITE2021010711000845467206"
+}

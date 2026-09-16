@@ -1,0 +1,39 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "SHOPINFO20231017163808xxxx3571",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "DataMonth": "2023-08",
+      "Shopid": "2249461xxx",
+      "Shopname": "SH腾裕xxx",
+      "Platformid": "4",
+      "Platform": "淘宝网",
+      "Creditcode": "91310115059306xxxx",
+      "Companyname": "上海xxxx科技有限公司",
+      "Shopitemnum": "106",
+      "Isselfrun": "否",
+      "Shopurl": "shop11361xxxx.taobao.com",
+      "Shopopendate": "2014-09-17",
+      "Shopopenyears": "9",
+      "Shopsatatus": "开店",
+      "Shopclosedate": "",
+      "Mainbusiness": "数码",
+      "Statmainbusiness": "文化办公用品",
+      "Businessscope": "手机数码,家居建材,其他,母婴用品",
+      "Companyprovince": "上海市",
+      "Companycity": "上海市",
+      "Companycounty": "青浦区",
+      "Companyareacode": "310118",
+      "Shopprovince": "",
+      "Shopcity": "",
+      "Shopcounty": "",
+      "Shopareacode": "",
+      "Shopdeliveryprovince": "上海市",
+      "Shopdeliverycity": "上海市",
+      "Shopdeliverycounty": "",
+      "Shopdeliverycode": "310100"
+    }
+  }
+}

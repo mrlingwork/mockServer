@@ -1,0 +1,31 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 7
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "CompanyName": "xxxxx公司",
+        "CompanyKeyNo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxx1bd2b",
+        "Oper": {
+          "KeyNo": "pxxxxxxxxxxxxxxxxxxxxxxxx52121e",
+          "Name": "xxx"
+        },
+        "RegistCapi": "5000万元",
+        "RegisteredCapital": "5000",
+        "RegisteredCapitalUnit": "万",
+        "RegisteredCapitalCCY": "CNY",
+        "StartDate": "2014-03-12",
+        "Status": "存续",
+        "CreditCode": "9xxxxxxxxxxx672L",
+        "CompanyLevel": "直接控股"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "GROUPMEMBER2021032517535962610733"
+}

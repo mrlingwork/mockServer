@@ -1,0 +1,23 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 10
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "xxxxxxxxx1c6b1f4b",
+        "CaseNo": "xxxxxxxxx69号",
+        "PunishDate": "2019-09-05",
+        "IllegalType": "",
+        "PunishGov": "北京市生态环境局",
+        "PunishAmt": "50000"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HISTORYENVPUNISHMENTCHECK2021082410012345524322"
+}

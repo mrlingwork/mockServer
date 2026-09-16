@@ -1,0 +1,22 @@
+{
+  "OrderNumber": "ECIEMPLOYEE2020042117403050071073",
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 2
+  },
+  "Result": [
+    {
+      "KeyNo": "p283698248c8c18693974f0ed8e2c488",
+      "Name": "XXX",
+      "Job": "经理,执行董事"
+    },
+    {
+      "KeyNo": "pa0cfb811658ed88d645cbf45f495cce",
+      "Name": "XXX",
+      "Job": "监事"
+    }
+  ],
+  "Status": "200",
+  "Message": "查询成功"
+}

@@ -1,0 +1,30 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 2
+  },
+  "Result": [
+    {
+      "Category": "美术",
+      "Name": "岭南e贷",
+      "Owner": "中国银行股份有限公司",
+      "RegisterNo": "国作登字-2015-F-00209489",
+      "RegisterDate": "2015-07-28",
+      "FinishDate": "2014-12-18",
+      "PublishDate": "2014-12-18"
+    },
+    {
+      "Category": "美术",
+      "Name": "山形图形",
+      "Owner": "中国银行股份有限公司",
+      "RegisterNo": "国作登字-2013-F-00081038",
+      "RegisterDate": "2013-01-15",
+      "FinishDate": "2010-06-01",
+      "PublishDate": "2010-06-01"
+    }
+  ],
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "COPYRIGHT2021070316041894834523"
+}

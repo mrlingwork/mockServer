@@ -1,0 +1,25 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HISTORYADMINLICENSECHECK2024062410461534354202",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "f5li5yb3miha9vxxxxjplva3sjakvvp9l",
+        "LicenseNo": "苏园防许准字﹝2021﹞xxx号",
+        "LicenseName": "城市及城市规划区内新建民用建筑建设防空地下室审批",
+        "ValidityFrom": "2021-07-14",
+        "ValidityTo": "2023-07-14",
+        "LicensOffice": "苏州工业园区规划建设委员会",
+        "LicensContent": "xxxxxxx地块项目（1#研发总部大楼）",
+        "Source": "苏州工业园区规划建设委员会"
+      }
+    ]
+  }
+}

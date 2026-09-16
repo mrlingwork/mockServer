@@ -1,0 +1,29 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 126
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "247b36127036abf801b2decdbedf85c5",
+        "CaseNo": "（2021）京0491执3014号",
+        "PersonName": "刘延峰",
+        "PersonId": "pr1b0263756a68c7cd303c575c7fe796",
+        "JudgeDate": "2021-12-01",
+        "PublishDate": "2022-02-21",
+        "KeyNo": "84c17a005a759a5e0d875c1ebb6c9846",
+        "CompanyName": "乐视网信息技术（北京）股份有限公司",
+        "Applicant": "杭州摩登大自然科技开发有限公司",
+        "ApplicantNo": "fa0c08798eb882b51a108dd22b88c3ba",
+        "Amount": "38699866.05",
+        "ExecuteCourt": "广东省广州市荔湾区人民法院"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "SUMPTUARYCHECK2022022814524842423505"
+}

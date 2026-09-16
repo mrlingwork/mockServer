@@ -1,0 +1,26 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 96
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "xxxxxxxxxxxxxxx",
+        "DocNo": "xxxxxx号",
+        "PunishReason": "未取得施工许可证擅自施工",
+        "PunishResult": "罚款人民币10000",
+        "PunishOffice": "xxxxxxxxxxxxx建设局",
+        "PunishDate": "2022-01-10",
+        "Source": "工商局",
+        "SourceCode": "",
+        "PunishAmt": "299.16"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ADMINPENALTYCHECK2022011815271444457064"
+}

@@ -1,0 +1,10 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "TAXDATA2024052815351837763994",
+  "Result": {
+    "DataStatus": "S",
+    "OrderNo": "2697445xxxx278784",
+    "OrderResult": "认证成功！"
+  }
+}

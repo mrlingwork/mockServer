@@ -1,0 +1,37 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "EQUITYPLEDGEDCHECK2022041917355741567505",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 10
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "xxxxxxxxxxxxx",
+        "RegistNo": "xxxxxxx",
+        "PledgorName": "xxx",
+        "PledgeeName": "xxxxxx有限公司",
+        "RegDate": "2019-06-26",
+        "Status": "有效",
+        "RelatedCompanyName": "xxxxxxxx有限公司",
+        "PledgedAmount": "13500万股",
+        "PledgeeList": [
+          {
+            "Name": "xxxxxx有限公司",
+            "KeyNo": "xxxxxxxxxxxxxxx"
+          }
+        ],
+        "PledgorList": [
+          {
+            "Name": "xxx",
+            "KeyNo": "xxxxxxxxxxxxxxxx"
+          }
+        ]
+      }
+    ]
+  }
+}

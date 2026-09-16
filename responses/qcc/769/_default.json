@@ -1,0 +1,34 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 138
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "xxxxxx574940xxxxxx1a7",
+        "Court": "北京市第三中级人民法院",
+        "CaseName": "xxxx等民事执行裁定书",
+        "CaseNo": "（2020）xxxxxxx号",
+        "CaseReason": "民事案件执行",
+        "SubmitDate": "1619884800",
+        "Amount": "",
+        "CaseRoleList": [
+          {
+            "Name": "xxxxxx",
+            "Role": "申请执行人",
+            "KeyNo": "xxxxxxxxxx1936dbc4a"
+          }
+        ],
+        "SubmitDateFmt": "2021-05-02",
+        "JudgeDate": "2021-01-27",
+        "JudgeResult": "一、解除对被执行人xxxxxx的查封及抵押。"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "PERSONJUDGEDOCCHECK2021082311202550792264"
+}

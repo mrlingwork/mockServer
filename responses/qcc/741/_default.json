@@ -1,0 +1,23 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ZHIXINGCHECK2022121311090952718050",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 4
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "dd9d2xxxxxxxxxxxxa9f7a1",
+        "Liandate": "2022-06-14",
+        "Anno": "（2022）xxxxxxxxx号",
+        "ExecuteGov": "北京金融法院",
+        "Biaodi": "240600000",
+        "SuspectedApplicant": "中国证券监督管理委员会"
+      }
+    ]
+  }
+}

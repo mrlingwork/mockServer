@@ -1,0 +1,23 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "PERSONZXCHECK2022121310280927859399",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 6
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "5be6xxxxxxxxxxxxba5a71",
+        "Liandate": "2021-09-14",
+        "Anno": "（2021）xxxxxxxx号",
+        "ExecuteGov": "xxxxxxxx中级人民法院",
+        "Biaodi": "456072768",
+        "SuspectedApplicant": "xxxxxxxxxxx有限公司"
+      }
+    ]
+  }
+}

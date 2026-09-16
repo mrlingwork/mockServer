@@ -1,0 +1,38 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "OFFFILINGCHECK2022022818244034771104",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "xxxxxxxxxx",
+        "NoticeStatus": "已发布",
+        "Detail": {
+          "LiqReferenceInfo": {
+            "CompanyName": "xxxxxxxxxx",
+            "CreditCode": "xxxxxxxxxx",
+            "BelongOrg": "xxxxxxxxxx",
+            "ReferenceDate": "2021-02-25",
+            "StartDate": "2021-02-15",
+            "CancelReason": "决议解散",
+            "LiqAddress": "xxxxxxxxxxxxxxx",
+            "LiqTelNo": "xxxxxxxxx",
+            "LiqLeader": "xxx",
+            "LiqMember": "xxxxxxxxxxxxx"
+          },
+          "CreditorAnnoInfo": {
+            "CompanyName": "xxxxxxxxxxxx",
+            "CreditCode": "xxxxxxxxxxxxxxxxxx",
+            "BelongOrg": "xxxxxxxxxxxx",
+            "AnnoDate": "2021年02月25日-2021年04月10日",
+            "AnnoContent": "xxxxxxxxxxxxxx",
+            "DeclareMember": "xxxxxxxxxxx",
+            "DeclareTelNo": "xxxxxxxxxx",
+            "DeclareAddress": "xxxxxxxxxxxxx"
+          }
+        }
+      }
+    ]
+  }
+}

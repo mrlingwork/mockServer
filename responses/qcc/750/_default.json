@@ -1,0 +1,33 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 99
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "c5d878731aef64a51aee900d117bfe30",
+        "BillNo": "3080005395561086",
+        "Name": "唐山中南国际旅游岛房地产投资开发有限公司",
+        "PublishDate": "2015-07-23",
+        "PublishOrg": "无锡市崇安区人民法院",
+        "BillType": "银行承兑汇票",
+        "BillAmt": "100000元"
+      },
+      {
+        "Id": "32a07bcc2d5f8e647ddaf5b5257f140c",
+        "BillNo": "3030005122479721",
+        "Name": "唐山中南国际旅游岛房地产投资开发有限公司",
+        "PublishDate": "2015-05-28",
+        "PublishOrg": "南京市鼓楼区人民法院",
+        "BillType": "银行承兑汇票",
+        "BillAmt": "50000元"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "PUBLISHNOTICECHECK2020071618120826458681"
+}

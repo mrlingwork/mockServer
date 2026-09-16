@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "code": "0",
+  "message": "查询成功",
+  "data": {
+    "name": "测试公司A",
+    "id": "123456789987654321",
+    "model": "ENTOUT",
+    "version": "1.3",
+    "entout": {
+      "caseCount": 3,
+      "executedCount": 1,
+      "executedAmount": 1520000.00,
+      "latestCaseDate": "2023-08-12",
+      "cases": [
+        {
+          "caseNo": "(2023)沪0105执1234号",
+          "court": "上海市长宁区人民法院",
+          "caseType": "执行案件",
+          "role": "被执行人",
+          "status": "已结案",
+          "filingDate": "2023-08-12",
+          "amount": 1520000.00
+        },
+        {
+          "caseNo": "(2022)京0108民初5678号",
+          "court": "北京市海淀区人民法院",
+          "caseType": "民事案件",
+          "role": "被告",
+          "status": "已结案",
+          "filingDate": "2022-03-21",
+          "amount": 0.00
+        }
+      ]
+    }
+  }
+}

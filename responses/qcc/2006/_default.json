@@ -1,0 +1,922 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ENTERPRISEINFO2023040110353488211611",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "KeyNo": "xxxxxxxxxxx73bc2120479d31",
+      "Name": "xxxx有限责任公司",
+      "CreditCode": "9111xxxxxxxxxxxx82Q",
+      "OperName": "xxx",
+      "DesignatedRepresentativeList": [
+        {
+          "PartnerName": "xxx股权投资有限公司",
+          "DelegatedName": "xxx"
+        }
+      ],
+      "Status": "存续（在营、开业、在册）",
+      "StartDate": "2010-03-03",
+      "RegistCapi": "185000万元",
+      "RegisteredCapital": "185000",
+      "RegisteredCapitalUnit": "万",
+      "RegisteredCapitalCCY": "CNY",
+      "RealCapi": "185000万元",
+      "PaidUpCapital": "185000",
+      "PaidUpCapitalUnit": "万",
+      "PaidUpCapitalCCY": "CNY",
+      "OrgNo": "xxxx8508-x",
+      "No": "xxxxxxxx012660422",
+      "TaxNo": "9xxxxxxxxxx85082Q",
+      "EconKind": "有限责任公司（自然人投资或控股）",
+      "TermStart": "2010-03-03",
+      "TermEnd": "2025-05-01",
+      "TaxpayerType": "一般纳税人",
+      "PersonScope": "10000以上",
+      "InsuredCount": "81",
+      "CheckDate": "2022-07-20",
+      "AreaCode": "110108",
+      "Area": {
+        "Province": "北京市",
+        "City": "北京市",
+        "County": "海淀区"
+      },
+      "BelongOrg": "北京市海淀区市场监督管理局",
+      "ImExCode": "11xxxxxxxxxx082",
+      "Industry": {
+        "IndustryCode": "M",
+        "Industry": "科学研究和技术服务业",
+        "SubIndustryCode": "75",
+        "SubIndustry": "科技推广和应用服务业",
+        "MiddleCategoryCode": "751",
+        "MiddleCategory": "技术推广服务",
+        "SmallCategoryCode": "7519",
+        "SmallCategory": "其他技术推广服务"
+      },
+      "EnglishName": "Xiaomi Inc.",
+      "Address": "北京市海淀区西xxxxxxxxxxx号",
+      "AddressPostalCode": "100085",
+      "AnnualAddress": "北京市朝阳区xxxxxxxx号",
+      "AnnualAddressPostalCode": "100085",
+      "Scope": "技术开发；货物进出口、技术进出口、代理进出口；销售通讯设备、厨房用品、卫生用品（含个人护理用品）、日用杂货、化妆品、医疗器械Ⅰ类、Ⅱ类、避孕器具、玩具、体育用品、文化用品、服装鞋帽、钟表眼镜、针纺织品、家用电器、家具（不从事实体店铺经营）、花、草及观赏植物、不再分装的包装种子、照相器材、工艺品、礼品、计算机、软件及辅助设备、珠宝首饰、食用农产品、宠物食品、电子产品、摩托车、电动车、自行车及零部件、智能卡、五金交电（不从事实体店铺经营）、建筑材料（不从事实体店铺经营）；维修仪器仪表；维修办公设备；承办展览展示活动；会议服务；筹备、策划、组织大型庆典；设计、制作、代理、发布广告；摄影扩印服务；文艺演出票务代理、体育赛事票务代理、展览会票务代理、博览会票务代理；手机技术开发；手机生产、手机服务；从事互联网文化活动；出版物零售；出版物批发；销售第三类医疗器械；销售食品；零售药品；广播电视节目制作；经营电信业务。（市场主体依法自主选择经营项目，开展经营活动；从事互联网文化活动、出版物批发、出版物零售、销售食品、经营电信业务、广播电视节目制作、零售药品、销售第三类医疗器械以及依法须经批准的项目，经相关部门批准后依批准的内容开展经营活动；不得从事国家和本市产业政策禁止和限制类项目的经营活动。）",
+      "EntType": "0",
+      "OrgCodeList": [
+        {
+          "PrimaryCode": "100100",
+          "SecondaryCode": "100101"
+        }
+      ],
+      "ImageUrl": "https://image.qcc.com/logo/xxxxxxxxxxxx20479d31.jpg",
+      "RevokeInfo": {
+        "CancelDate": "2022-09-01",
+        "CancelReason": "决议解散",
+        "RevokeDate": "2023-01-21",
+        "RevokeReason": "《中华人民共和国公司法》第二百一十一条第一款"
+      },
+      "OriginalName": [
+        {
+          "Name": "xxxx有限责任公司",
+          "ChangeDate": "2013-07-30"
+        }
+      ],
+      "StockInfo": {
+        "StockNumber": "xxxxxx",
+        "StockType": "新三板"
+      },
+      "ContactInfo": {
+        "WebSiteList": [
+          "http://www.xxxx.com"
+        ],
+        "Email": "xxxxxxxxxxx@xxxx.com",
+        "MoreEmailList": [
+          {
+            "Email": "xxxxxxxxx@xx.com",
+            "Source": "2021年报"
+          }
+        ],
+        "Tel": "010-6xxxxxxxxxx6",
+        "MoreTelList": [
+          {
+            "Tel": "010-6xxxxxxxx8",
+            "Source": "2021年报"
+          },
+          {
+            "Tel": "40xxxxxxxx88",
+            "Source": "互联网"
+          }
+        ],
+        "MoreAddressList": [
+          {
+            "Address": "北京市海淀区西二旗中路xxxx号",
+            "Type": "注册地址",
+            "Source": "工商官网"
+          },
+          {
+            "Address": "北京市海淀区西二旗中路xx号院xxx科技园",
+            "Type": "通信地址",
+            "Source": "2024年报"
+          }
+        ]
+      },
+      "LongLat": {
+        "Longitude": "116.321582690887",
+        "Latitude": "40.062387328797"
+      },
+      "BankInfo": {
+        "Bank": "xxxx有限公司xxxxx支行",
+        "BankAccount": "xxxxxxxxxxxxx6962",
+        "Name": "xxxx有限责任公司",
+        "CreditCode": "xxxxxxxxxxxxx1385082Q",
+        "Address": "北京市海淀区西xxxxxxxxxxxxxxxx号",
+        "Tel": "010-6xxxxxxxx6"
+      },
+      "IsSmall": "0",
+      "Scale": "L",
+      "QccIndustry": {
+        "AName": "消费",
+        "BName": "文娱传媒",
+        "CName": "出版",
+        "DName": "报纸杂志"
+      },
+      "IsOfficialEnglish": "1",
+      "CompanyType": "5",
+      "FinancialInstitutionType": "资金互助社",
+      "MainProductList": [
+        "企业大数据",
+        "知识图谱平台",
+        "企业工商信息"
+      ],
+      "PartnerList": [
+        {
+          "KeyNo": "p9xxxxxxxxxxxxxe3d099c542",
+          "StockName": "xxx",
+          "StockType": "自然人股东",
+          "StockPercent": "10.0665%",
+          "ShouldCapi": "18623.099",
+          "SubscribedCapital": "18623.099",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "ShoudDate": "2015-10-30",
+          "StakeDate": "2010-05-12",
+          "CreditCode": "xxxxxxxxxxxxxx",
+          "Area": "",
+          "SubscribedList": [
+            {
+              "ContributionType": "货币",
+              "Capital": "8623.099",
+              "Date": "2023-06-30"
+            },
+            {
+              "ContributionType": "货币",
+              "Capital": "1000",
+              "Date": "2016-10-31"
+            }
+          ]
+        }
+      ],
+      "PubPartnerList": [
+        {
+          "StockName": "贾xx",
+          "StockPercent": "15.00%",
+          "HoldType": "1",
+          "Amount": "598,360,728",
+          "SubscribedCapital": "",
+          "SubscribedCapitalUnit": "",
+          "SubscribedCapitalCCY": "",
+          "SubscriptionDate": "2022-12-21",
+          "CreditCode": "xxxxxxxxxxxxxxxxxxx",
+          "Area": ""
+        }
+      ],
+      "EmployeeList": [
+        {
+          "KeyNo": "p191xxxxxxxxxxxxx1cd44",
+          "Name": "xxx",
+          "Job": "董事长,经理,法定代表人"
+        }
+      ],
+      "PubEmployeeList": [
+        {
+          "Name": "刘xx",
+          "Job": "监事会主席"
+        }
+      ],
+      "BranchList": [
+        {
+          "KeyNo": "exxxxxxxxxxxb8aeb",
+          "Name": "xxxx有限责任公司xxxx分公司",
+          "CreditCode": "9111xxxxxxxxxxxx82Q",
+          "OperName": "xxx",
+          "StartDate": "2022-03-04",
+          "Status": "存续",
+          "Area": {
+            "Province": "河北省",
+            "City": "保定市",
+            "County": "莲池区"
+          }
+        }
+      ],
+      "ChangeList": [
+        {
+          "ProjectName": "经营范围变更（含业务范围变更）",
+          "ChangeDate": "2021-04-27",
+          "BeforeList": [
+            "技术开发",
+            "货物进出口、技术进出口、代理进出口",
+            "销售通讯设备、厨房用品、卫生用品（含个人护理用品）、日用杂货、化妆品、医疗器械Ⅰ类、Ⅱ类、避孕器具、玩具、体育用品、文化用品、服装鞋帽、钟表眼镜、针纺织品、家用电器、家具（不从事实体店铺经营）、花、草及观赏植物、不再分装的包装种子、照相器材、工艺品、礼品、计算机、软件及辅助设备、珠宝首饰、食用农产品、宠物食品、电子产品、摩托车、电动车、自行车及零部件、智能卡、五金交电（不从事实体店铺经营）、建筑材料（不从事实体店铺经营）",
+            "维修仪器仪表",
+            "维修办公设备",
+            "承办展览展示活动",
+            "会议服务",
+            "筹备、策划、组织大型庆典",
+            "设计、制作、代理、发布广告",
+            "摄影扩印服务",
+            "文艺演出票务代理、体育赛事票务代理、展览会票务代理、博览会票务代理",
+            "手机技术开发",
+            "手机生产、手机服务（限海淀区永捷北路2号二层经营）",
+            "从事互联网文化活动",
+            "出版物零售",
+            "出版物批发",
+            "销售第三类医疗器械",
+            "销售食品",
+            "零售药品",
+            "广播电视节目制作",
+            "经营电信业务。（市场主体依法自主选择经营项目,开展经营活动",
+            "从事互联网文化活动、出版物批发、出版物零售、销售食品、经营电信业务、广播电视节目制作、零售药品、销售第三类医疗器械以及依法须经批准的项目,经相关部门批准后依批准的内容开展经营活动",
+            "不得从事国家和本市产业政策禁止和限制类项目的经营活动。）"
+          ],
+          "AfterList": [
+            "技术开发",
+            "货物进出口、技术进出口、代理进出口",
+            "销售通讯设备、厨房用品、卫生用品（含个人护理用品）、日用杂货、化妆品、医疗器械Ⅰ类、Ⅱ类、避孕器具、玩具、体育用品、文化用品、服装鞋帽、钟表眼镜、针纺织品、家用电器、家具（不从事实体店铺经营）、花、草及观赏植物、不再分装的包装种子、照相器材、工艺品、礼品、计算机、软件及辅助设备、珠宝首饰、食用农产品、宠物食品、电子产品、摩托车、电动车、自行车及零部件、智能卡、五金交电（不从事实体店铺经营）、建筑材料（不从事实体店铺经营）",
+            "维修仪器仪表",
+            "维修办公设备",
+            "承办展览展示活动",
+            "会议服务",
+            "筹备、策划、组织大型庆典",
+            "设计、制作、代理、发布广告",
+            "摄影扩印服务",
+            "文艺演出票务代理、体育赛事票务代理、展览会票务代理、博览会票务代理",
+            "手机技术开发",
+            "手机生产、手机服务",
+            "从事互联网文化活动",
+            "出版物零售",
+            "出版物批发",
+            "销售第三类医疗器械",
+            "销售食品",
+            "零售药品",
+            "广播电视节目制作",
+            "经营电信业务。（市场主体依法自主选择经营项目,开展经营活动",
+            "从事互联网文化活动、出版物批发、出版物零售、销售食品、经营电信业务、广播电视节目制作、零售药品、销售第三类医疗器械以及依法须经批准的项目,经相关部门批准后依批准的内容开展经营活动",
+            "不得从事国家和本市产业政策禁止和限制类项目的经营活动。）"
+          ],
+          "ChangeSubject": "经营范围变更"
+        }
+      ],
+      "TagList": [
+        {
+          "Type": "99",
+          "Name": "曾用名"
+        },
+        {
+          "Type": "208",
+          "Name": "投资机构"
+        }
+      ],
+      "Parent": {
+        "KeyNo": "9ccxxxxxxxxxxxx79d31",
+        "Name": "xxxx有限责任公司",
+        "OperName": "xx",
+        "StartDate": "2010-03-03",
+        "Status": "存续",
+        "RegistCapi": "185000万元"
+      },
+      "BeneficiaryList": [
+        {
+          "KeyNo": "p1xxxxxxxxxx1d61cd44",
+          "Name": "xx",
+          "FinalBenefitPercent": "77.8022%",
+          "Reason": "穿透识别出直接或间接拥有超过25%公司股权或者表决权的自然人"
+        }
+      ],
+      "ActualControllerList": [
+        {
+          "KeyNo": "p19xxxxxxxxx1d61cd44",
+          "Name": "xx",
+          "FinalBenefitPercent": "77.8022%",
+          "ControlPercent": "77.8022%",
+          "IsActual": "1"
+        }
+      ],
+      "EmergingIndustyList": [],
+      "GroupInfo": {
+        "GroupId": "mxxxxxxxxxxxxx479d31",
+        "Name": "xx集团",
+        "Logo": "https://image.qcc.com/group/mcxxxxxxxxxxx3bc2120479d31.jpg"
+      },
+      "InvestmentList": [
+        {
+          "KeyNo": "xxxxxxxxxxxxxxx6caa4d422d3",
+          "Name": "xxxxxxxx有限公司",
+          "StartDate": "2013-12-26",
+          "Status": "存续",
+          "FundedRatio": "100%",
+          "ShouldCapi": "247655.7552万元",
+          "SubscribedCapital": "247655.7552",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "J",
+            "Industry": "金融业",
+            "SubIndustryCode": "67",
+            "SubIndustry": "资本市场服务",
+            "MiddleCategoryCode": "673",
+            "MiddleCategory": "非公开募集证券投资基金",
+            "SmallCategoryCode": "6731",
+            "SmallCategory": "创业投资基金"
+          },
+          "Area": {
+            "Province": "天津市",
+            "City": "天津市",
+            "County": "东丽区"
+          }
+        }
+      ],
+      "ProductList": [
+        {
+          "Name": "xxxx有限责任公司",
+          "StartDate": "2010-03-03",
+          "RoundDesc": "",
+          "Location": "北京",
+          "Description": "xxxx是xxx公司旗下基于Android系统深度优化、定制、开发的第三方手机操作系统，也是xxxx的第一个产品。从2010年8月16日首个内测版发布至今，xxxx目前已经拥有国内外2.8亿用户，覆盖55种语言，支持142个国家与地区。"
+        }
+      ],
+      "AdminLicenseList": [
+        {
+          "LicensDocNo": "京网文xxxxxxxxxxx号",
+          "LicensDocName": "网络文化经营许可证",
+          "ValidityFrom": "2023-01-11",
+          "ValidityTo": "2026-01-12",
+          "LicensOffice": "北京市文化和旅游局",
+          "LicensContent": "xxxx有限责任公司申请设立经营性互联网文化单位审批(延续)",
+          "Source": "信用中国"
+        }
+      ],
+      "ApproveSiteList": [
+        {
+          "Name": "xxxx有限责任公司",
+          "WebAddress": "www.xxxxxx.com",
+          "DomainName": "xxxxxx.com",
+          "LesenceNo": "京ICP备xxxxxx号-7",
+          "AuditDate": "2022-07-08"
+        }
+      ],
+      "SpotCheckList": [
+        {
+          "ExecutiveOrg": "淮滨县市场监督管理局",
+          "Type": "检查",
+          "Date": "2022-08-01",
+          "Consequence": "符合"
+        }
+      ],
+      "TaxCreditList": [
+        {
+          "TaxNo": "9111xxxxxxxxxxx2Q",
+          "Year": "2020",
+          "Level": "A",
+          "Org": "国家税务总局"
+        }
+      ],
+      "FinancialInformation": {
+        "AccountTitle": "营业收入",
+        "Amount": "4.23亿元",
+        "Year": "2022"
+      },
+      "IndustryChainList": [
+        {
+          "IndustryChainName": "大数据",
+          "NodeList": [
+            {
+              "NodeName": "企业大数据",
+              "RelevanceLevel": "强"
+            }
+          ]
+        }
+      ],
+      "ShiXin": {
+        "TotalAmount": "22310.61",
+        "TotalCount": "27",
+        "DataList": [
+          {
+            "Id": "8a4xxxxxxxxxx775692",
+            "CaseNo": "（2022）京0108执xxxxxx号",
+            "ExecuteCourt": "北京市海淀区人民法院",
+            "ExecuteNo": "（2020）京73民终xxxxx号",
+            "Amount": "2141166",
+            "ExecuteStatus": "全部未履行",
+            "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+            "RegisterDate": "2022-03-05",
+            "PublicDate": "2022-07-27"
+          },
+          {
+            "Id": "595f39xxxxxxxxxxxx9e901a32",
+            "CaseNo": "（2022）京0491执xxx号",
+            "ExecuteCourt": "北京互联网法院",
+            "ExecuteNo": "（2021）京0491民初xxxxx号",
+            "Amount": "2000",
+            "ExecuteStatus": "全部未履行",
+            "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+            "RegisterDate": "2022-02-07",
+            "PublicDate": "2022-07-05"
+          },
+          {
+            "Id": "c2edcxxxxxxxxxxxxxxxxa8df1432",
+            "CaseNo": "（2021）京0105执xxxxx号",
+            "ExecuteCourt": "北京市朝阳区人民法院",
+            "ExecuteNo": "（2020）京0105民初xxxxx号",
+            "Amount": "1098000",
+            "ExecuteStatus": "全部未履行",
+            "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+            "RegisterDate": "2021-08-10",
+            "PublicDate": "2022-01-07"
+          }
+        ]
+      },
+      "ZhiXing": {
+        "TotalAmount": "3288.2631",
+        "TotalCount": "525",
+        "DataList": [
+          {
+            "Id": "667fbxxxxxxxxxxx4f63adaedb1",
+            "CaseNo": "（2023）鄂0103执xxxxxx号",
+            "BiaoDi": "1056319",
+            "ExecuteCourt": "湖北省武汉市江汉区人民法院",
+            "RegisterDate": "2023-03-31"
+          },
+          {
+            "Id": "6a523xxxxxxxxxxxxxxx219371",
+            "CaseNo": "（2023）鄂0103执xxxxxx号",
+            "BiaoDi": "107141",
+            "ExecuteCourt": "湖北省武汉市江汉区人民法院",
+            "RegisterDate": "2023-03-31"
+          },
+          {
+            "Id": "b284xxxxxxxxxxxxxxxcc7761",
+            "CaseNo": "（2023）豫0182执xxxxxx号",
+            "BiaoDi": "126620",
+            "ExecuteCourt": "河南省郑州市荥阳市人民法院",
+            "RegisterDate": "2023-03-31"
+          }
+        ]
+      },
+      "AdminPenalty": {
+        "TotalAmount": "24060.10",
+        "TotalCount": "91",
+        "DataList": [
+          {
+            "Id": "576faxxxxxxxxxxxxc699e7",
+            "DocNo": "平人社监察罚决字﹝2022﹞第xxx号",
+            "PunishReason": "在承建新乡市平原示范区王府井商业小镇(44#地块住宅）工程项目中，未按照有关规定存储工资保证金",
+            "PunishResult": "罚款人民币玖万元整（90000.00元）",
+            "PunishAmt": "90000.0000",
+            "PunishOffice": "平原示范区社会事务局",
+            "PunishDate": "2022-03-15"
+          },
+          {
+            "Id": "e5897xxxxxxxxxxxxxxffd5",
+            "DocNo": "中原城综罚决字﹝2021﹞第xxxxxxxx号",
+            "PunishReason": "施工工地未采取有效防尘降尘措施",
+            "PunishResult": "施工工地未采取有效防尘降尘措施",
+            "PunishAmt": "40000.0000",
+            "PunishOffice": "郑州市中原区城市管理局",
+            "PunishDate": "2022-01-14"
+          },
+          {
+            "Id": "2bc99xxxxxxxxxxxxxa17",
+            "DocNo": "晋城罚决字﹝2022﹞第xxxxxxxxxxxx号",
+            "PunishReason": "将承包的晋宁蓝光新城碧桂园·古滇水云城项目一期一标段建设工程,劳务部分分包给未取得建筑业企业资质证书的武汉致鑫昇建设工程有限公司、昆明腾耀装饰工程有限公司,张祖文、朱怀治个人。",
+            "PunishResult": "处以违法分包劳务部分及混凝土工程总合同价款人民币18690945.4元（壹仟捌佰陆拾玖万零玖佰肆拾伍元肆角）0.8%的罚款,罚款金额为人民币149527.56元（壹拾肆万玖仟伍佰贰拾柒元伍角陆分）。",
+            "PunishAmt": "149527.5600",
+            "PunishOffice": "昆明市晋宁区城市管理局",
+            "PunishDate": "2022-01-10"
+          }
+        ]
+      },
+      "Exception": {
+        "TotalCount": "29",
+        "DataList": [
+          {
+            "AddDate": "2022-08-25",
+            "AddOffice": "西安市碑林区市场监督管理局",
+            "AddReason": "通过登记的住所或者经营场所无法联系"
+          },
+          {
+            "AddDate": "2022-06-16",
+            "AddOffice": "西安市碑林区市场监督管理局",
+            "AddReason": "通过登记的住所或者经营场所无法联系"
+          },
+          {
+            "AddDate": "2022-01-17",
+            "AddOffice": "西安市碑林区市场监督管理局",
+            "AddReason": "通过登记的住所或者经营场所无法联系"
+          }
+        ]
+      },
+      "ChattelMortgage": {
+        "TotalCount": "309",
+        "DataList": [
+          {
+            "RegisterNo": "33xxxxxxxxx350",
+            "Status": "有效",
+            "RegisterDate": "2020-11-19",
+            "SecureClaimsAmount": "56.0万人民币",
+            "Pledger": [
+              "江山市xxx家庭农场"
+            ],
+            "Pledgee": [
+              "江山市xxxx担保基金管理中心"
+            ],
+            "DebtTerm": "2020-11-18至2021-11-17"
+          },
+          {
+            "RegisterNo": "330xxxxxxxxx674",
+            "Status": "有效",
+            "RegisterDate": "2020-08-20",
+            "SecureClaimsAmount": "20.0万人民币",
+            "Pledger": [
+              "江山市xxxx物质燃料有限公司"
+            ],
+            "Pledgee": [
+              "江山市xxxx担保基金管理中心"
+            ],
+            "DebtTerm": "2020-08-20至2021-08-19"
+          },
+          {
+            "RegisterNo": "33xxxxxxxxxxx4380",
+            "Status": "有效",
+            "RegisterDate": "2020-07-23",
+            "SecureClaimsAmount": "90.0万人民币",
+            "Pledger": [
+              "江山xxxxxxxx制品有限公司"
+            ],
+            "Pledgee": [
+              "江山市xxxx担保基金管理中心"
+            ],
+            "DebtTerm": "2020-07-23至2021-07-19"
+          }
+        ]
+      },
+      "Liquidation": {
+        "Leader": "谢xx",
+        "Member": "谢xx;梁xx"
+      },
+      "EquityPledge": {
+        "TotalCount": "165",
+        "DataList": [
+          {
+            "Id": "ed8bxxxxxxxxxxxx7e07ff7",
+            "RegisterNo": "A1xxxxxxxxxxx7484",
+            "PledgorList": [
+              "xxxxxxxxx房地产开发有限公司"
+            ],
+            "PledgeeList": [
+              "xxxxxxxxxx基金管理（香港）有限公司"
+            ],
+            "RelatedCompany": "xxxxxxxxxx医疗用品有限公司",
+            "PledgedAmount": "490.0万股",
+            "RegisterDate": "2017-04-17",
+            "Status": "有效"
+          },
+          {
+            "Id": "3950xxxxxxxxxxx6a00b3d",
+            "RegisterNo": "A16xxxxxxxxx052",
+            "PledgorList": [
+              "xxxxxxxx用品有限公司"
+            ],
+            "PledgeeList": [
+              "xxxxxxx基金管理（香港）有限公司"
+            ],
+            "RelatedCompany": "xxxxxxxxxxx品有限公司",
+            "PledgedAmount": "210.0万股",
+            "RegisterDate": "2017-04-17",
+            "Status": "有效"
+          },
+          {
+            "Id": "38xxxxxxxxxxeb6803c5",
+            "RegisterNo": "A1601556962",
+            "PledgorList": [
+              "xxxxxxxx"
+            ],
+            "PledgeeList": [
+              "xxxxxxxxxxx管理（香港）有限公司"
+            ],
+            "RelatedCompany": "xxxxxxxxxxx开发有限责任公司",
+            "PledgedAmount": "200.0万股",
+            "RegisterDate": "2017-02-24",
+            "Status": "有效"
+          }
+        ]
+      },
+      "SeriousIllegal": {
+        "TotalCount": "10",
+        "DataList": [
+          {
+            "AddDate": "2022-07-21",
+            "AddOffice": "黑龙江省市场监督管理局",
+            "AddReason": "被列入经营异常名录届满3年仍未履行相关义务的"
+          },
+          {
+            "AddDate": "2022-07-21",
+            "AddOffice": "宁安市市场监督管理局",
+            "AddReason": "被列入经营异常名录届满3年仍未履行相关义务的"
+          },
+          {
+            "AddDate": "2021-07-12",
+            "AddOffice": "黑龙江省市场监督管理局",
+            "AddReason": "被列入经营异常名录届满3年仍未履行相关义务的"
+          }
+        ]
+      },
+      "EquityFreeze": {
+        "TotalCount": "119",
+        "DataList": [
+          {
+            "Id": "17edxxxxxxxxxxxxx33610804",
+            "DocNo": "（2023）京74执xxx号",
+            "BeExecuted": "贾xx",
+            "FreezeCompany": "xxxxxxxxx股份有限公司",
+            "EquityAmount": "4680.8万元人民币",
+            "ExecuteCourt": "北京金融法院",
+            "Status": "股权冻结|冻结",
+            "FreezeStartDate": "2023-03-31",
+            "FreezeEndDate": "2026-03-30"
+          },
+          {
+            "Id": "9472xxxxxxxxxxx017ff46",
+            "DocNo": "（2019）京03执保xxx号",
+            "BeExecuted": "xxxxxxxxxx股份有限公司",
+            "FreezeCompany": "xxxxxxxxxx文化传媒有限公司",
+            "EquityAmount": "1000万元人民币",
+            "ExecuteCourt": "北京市第三中级人民法院",
+            "Status": "股权冻结|冻结",
+            "FreezeStartDate": "2022-03-27",
+            "FreezeEndDate": "2025-03-26"
+          },
+          {
+            "Id": "ca2xxxxxxxxxebcd8",
+            "DocNo": "（2021）京03执恢xxx号",
+            "BeExecuted": "xxxxxxxxxxx股份有限公司",
+            "FreezeCompany": "xxxxxxxxxx文化传媒有限公司",
+            "EquityAmount": "1000万元人民币",
+            "ExecuteCourt": "北京市第三中级人民法院",
+            "Status": "股权冻结|冻结",
+            "FreezeStartDate": "",
+            "FreezeEndDate": ""
+          }
+        ]
+      },
+      "JudicialSale": {
+        "TotalCount": "11952",
+        "DataList": [
+          {
+            "Id": "599xxxxxxxxxx9bfc1b",
+            "Name": "（xxxxxxxx1号2瓶",
+            "CaseNo": "（2020）粤0307执xxxxx号之一,（2020）粤0307执xxxxxxxx号",
+            "AuctionTime": "2022年11月1日10时至2022年11月2日10时止",
+            "ExecuteGov": "深圳市龙岗区人民法院"
+          },
+          {
+            "Id": "5781xxxxxxxxxxxxx4e1195d",
+            "Name": "xxxxxxxxxx1号3瓶",
+            "CaseNo": "（2020）粤0307执xxxxxxxx号之一,（2020）粤0307执xxxxxxxxxxxx号",
+            "AuctionTime": "2022年11月1日10时至2022年11月2日10时止",
+            "ExecuteGov": "深圳市龙岗区人民法院"
+          },
+          {
+            "Id": "177xxxxxxxxxxx499c76",
+            "Name": "xxxxxxxxx瑕疵散酒一批",
+            "CaseNo": "（2020）粤0307执xxxxxx号之一,（2020）粤0307执xxxxxxxx号",
+            "AuctionTime": "2022年11月1日10时至2022年11月2日10时止",
+            "ExecuteGov": "深圳市龙岗区人民法院"
+          }
+        ]
+      },
+      "Bankruptcy": {
+        "TotalCount": "226",
+        "DataList": [
+          {
+            "Id": "2250xxxxxxxdc4e2f1cc",
+            "CaseNo": "（2022）陕04破申xxxx号",
+            "PublicDate": "2022-05-31",
+            "ApplicantList": [
+              "xxxxxxxxxxx有限公司"
+            ],
+            "RespondentList": [
+              "xxxxxxxxx有限公司"
+            ]
+          },
+          {
+            "Id": "15e1xxxxxxxxx1ffeb12",
+            "CaseNo": "（2022）陕0404破申xxxx号",
+            "PublicDate": "2022-03-30",
+            "ApplicantList": [
+              "xxxxxxxxxxx",
+              "刘xx"
+            ],
+            "RespondentList": [
+              "xxxxxxxxxxxxx有限公司"
+            ]
+          },
+          {
+            "Id": "1cdcfxxxxxxxxxxx8dc0bed8",
+            "CaseNo": "（2022）陕0404破申xxxx号",
+            "PublicDate": "2022-03-30",
+            "ApplicantList": [
+              "程xxxx"
+            ],
+            "RespondentList": [
+              "xxxxxxxxxx有限公司"
+            ]
+          }
+        ]
+      },
+      "Sumptuary": {
+        "TotalAmount": "936920.56",
+        "TotalCount": "399",
+        "DataList": [
+          {
+            "Id": "c408xxxxxxxxxx581c65",
+            "CaseNo": "（2022）冀0184执xxx号",
+            "CompanyName": "xxxxxxxxxxx学院",
+            "RelatedName": "杨xx",
+            "Applicant": "xxxxxxxx有限公司",
+            "Amount": "",
+            "RegisterDate": "2022-03-10",
+            "PublicDate": "2022-03-30",
+            "ExecuteCourt": "河北省石家庄市新乐市人民法院"
+          },
+          {
+            "Id": "c361dxxxxxxxxxx066fe",
+            "CaseNo": "（2021）冀0184执xxx号",
+            "CompanyName": "xxxxxxxxx学院",
+            "RelatedName": "杨xx",
+            "Applicant": "xxxxxxxx农村信用合作联社",
+            "Amount": "27000000",
+            "RegisterDate": "2021-07-19",
+            "PublicDate": "2021-09-27",
+            "ExecuteCourt": "河北省石家庄市新乐市人民法院"
+          },
+          {
+            "Id": "3xxxxxxxxxxxdcd1cc",
+            "CaseNo": "（2021）冀0184执xxx号",
+            "CompanyName": "xxxxxxxxx学院",
+            "RelatedName": "杨xx",
+            "Applicant": "xxxxxx农村信用联社股份有限公司",
+            "Amount": "12000000",
+            "RegisterDate": "2021-07-20",
+            "PublicDate": "2021-09-16",
+            "ExecuteCourt": "河北省石家庄市新乐市人民法院"
+          }
+        ]
+      },
+      "EnvPunishment": {
+        "TotalAmount": "6920.56",
+        "TotalCount": "364",
+        "DataList": [
+          {
+            "Id": "de4xxxxxxx0bb5",
+            "DocNo": "穗番钟村处字﹝2023﹞xxxxxxxx号",
+            "PunishReason": "当事人xxxx集团有限公司未取得建设行政主管部门出具的证明，于2022年10月19日00时25分起在广州市番禺区钟村街道南站商务区谢村组团工地使用一台混凝土泵车及三台混凝土搅拌车，进行夜间施工，作业产生噪音，造成环境污染。2022年10月19日00时45分，当事人仍未停止施工。",
+            "PunishResult": "作出罚款壹拾万元整的行政处罚。",
+            "PunishAmt": "100000.0000",
+            "PunishOffice": "广州市番禺区人民政府钟村街道办事处",
+            "PunishDate": "2023-03-07"
+          },
+          {
+            "Id": "c909xxxxxxxxxxxxxx42a356",
+            "DocNo": "彭埠综执罚决字﹝2022﹞第xxxxxxxx号",
+            "PunishReason": "进行禁止夜间进行产生环境噪声污染的建筑施工作业",
+            "PunishAmt": "15000.0000",
+            "PunishOffice": "彭埠街道办事处",
+            "PunishDate": "2023-03-03"
+          },
+          {
+            "Id": "f678cxxxxxxxxxxx0a82",
+            "DocNo": "临城罚决字﹝2023﹞第xxxxxxxx号",
+            "PunishReason": "未采取扬尘污染防治措施案",
+            "PunishResult": "处人民币肆万元罚款(￥40000.00)",
+            "PunishAmt": "4000.0000",
+            "PunishOffice": "临泉县城市管理行政执法局",
+            "PunishDate": "2023-01-16"
+          }
+        ]
+      },
+      "TaxOweNotice": {
+        "TotalAmount": "2.56",
+        "TotalCount": "316",
+        "DataList": [
+          {
+            "Id": "4d98cxxxxxxxxxxxb927e5",
+            "Title": "增值税、城市维护建设税、房产税、印花税",
+            "Amount": "1701378.69",
+            "NewAmount": "16898.43",
+            "PublishDate": "2023-01-18",
+            "PublishOffice": "国家税务总局揭阳产业转移工业园税务局"
+          },
+          {
+            "Id": "f4e3eexxxxxxxxxxxx865ebe24c1",
+            "Title": "增值税、营业税、企业所得税、城市维护建设税、房产税、城镇土地使用税、土地增值税",
+            "Amount": "15708181.99",
+            "NewAmount": "",
+            "PublishDate": "2023-01-18",
+            "PublishOffice": "国家税务总局揭阳市税务局"
+          },
+          {
+            "Id": "012bbe9xxxxxxxxxxxx17ff1a98119",
+            "Title": "教育费附加",
+            "Amount": "171.43",
+            "NewAmount": "",
+            "PublishDate": "",
+            "PublishOffice": "国家税务总局广东省税务局_电子税务局"
+          }
+        ]
+      },
+      "TaxIllegal": {
+        "TotalCount": "8",
+        "DataList": [
+          {
+            "Id": "cb72fxxxxxxxx6db7",
+            "PublishDate": "2019-08-01",
+            "CaseNature": "虚开增值税专用发票或者虚开用于骗取出口退税、抵扣税款的其他发票",
+            "TaxGov": "国家税务总局上海市税务局第二稽查局",
+            "IllegalContent": "经国家税务总局上海市税务局第四稽查局检查，发现其在2017年9月至2018年9月期间，主要存在以下问题：虚开增值税专用发票99份，金额合计975.94万元，税额合计156.15万元。",
+            "PunishContent": "依照《中华人民共和国税收征收管理法》等相关的法律法规的有关规定，定性虚开并移送司法机关。"
+          },
+          {
+            "Id": "383f9xxxxxxxxxxxxb12be",
+            "PublishDate": "",
+            "CaseNature": "虚开增值税专用发票或者用于骗取出口退税、抵扣税款的其他发票",
+            "TaxGov": "国家税务总局上海市税务局第二稽查局",
+            "IllegalContent": "经国家税务总局上海市税务局第四稽查局检查，发现其在2017年09月至2018年09月期间，主要存在以下问题：对外虚开增值税销项发票99份,金额9759489.27元，税额1561518.31元;",
+            "PunishContent": "依照《中华人民共和国税收征收管理法》等相关法律法规的有关规定，定性虚开并移送司法机关。"
+          },
+          {
+            "Id": "43a5f0xxxxxxxxxxxxxxx7009574",
+            "PublishDate": "",
+            "CaseNature": "虚开增值税专用发票或者用于骗取出口退税、抵扣税款的其他发票",
+            "TaxGov": "国家税务总局上海市税务局第二稽查局",
+            "IllegalContent": "经国家税务总局上海市税务局第二稽查局检查，发现其在2018年01月01日至2018年12月31日期间，主要存在以下问题：对外虚开增值税销项发票99份",
+            "PunishContent": "依照《中华人民共和国税收征收管理法》等相关法律法规的有关规定，已作出定性虚开的税务行政处理。"
+          }
+        ]
+      },
+      "TaxAbnormal": {
+        "TotalCount": "1",
+        "DataList": [
+          {
+            "TaxNo": "91440101MA5B6YER1L",
+            "AddOffice": "国家税务总局广州市增城区税务局",
+            "AddDate": "2024-02-05"
+          }
+        ]
+      },
+      "TaxHurry": {
+        "TotalCount": "1",
+        "DataList": [
+          {
+            "TaxCategory": "增值税",
+            "TaxOwedAmt": "109.73",
+            "PeriodStartDate": "",
+            "PeriodEndDate": "",
+            "DeadlineDate": "2021-11-15",
+            "TaxAuthority": "国家税务总局上海市杨浦区税务局",
+            "PublishDate": "2021-12-03"
+          }
+        ]
+      },
+      "TaxReminder": {
+        "TotalCount": "1",
+        "DataList": [
+          {
+            "TaxCategory": "城市维护建设税",
+            "PeriodStartDate": "2023-07-01",
+            "PeriodEndDate": "2023-07-31",
+            "TaxAuthority": "国家税务总局上海市杨浦区税务局",
+            "PublishDate": "2023-08-16"
+          }
+        ]
+      },
+      "PublicSecurityNotice": {
+        "TotalCount": "1",
+        "DataList": [
+          {
+            "Name": "浙江xxxxx集团有限公司",
+            "CaseReason": "非法吸收公众存款、非法集资",
+            "PublishOffice": "xx公安局xx分局",
+            "PublishDate": "2024-05-13"
+          }
+        ]
+      }
+    }
+  }
+}

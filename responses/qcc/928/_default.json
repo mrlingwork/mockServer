@@ -1,0 +1,33 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 2
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "fa2dc4bd87482c5d1daf7025e5c22c84",
+        "CaseNo": "（2019）京01执279号",
+        "Court": "北京市第一中级人民法院",
+        "EndDate": "2019-06-26",
+        "LianDate": "2019-02-22",
+        "ExecuteSubject": "109423770",
+        "UnperformedAmt": "109423770"
+      },
+      {
+        "Id": "8f98ad028706ec70f7be7e4088cab131",
+        "CaseNo": "（2018）京0108执16251号",
+        "Court": "北京市海淀区人民法院",
+        "EndDate": "2018-11-26",
+        "LianDate": "2018-10-15",
+        "ExecuteSubject": "150267",
+        "UnperformedAmt": "150267"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "HISTORYENDEXCASECHECK2021011818191684539708"
+}

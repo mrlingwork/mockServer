@@ -1,0 +1,28 @@
+{
+  "OrderNumber": "TELECOMLICENSE2019103015325895894970",
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 3
+  },
+  "Result": [
+    {
+      "Id": "b3f4574a7362134060aa7bc2253ab448",
+      "KeyNo": "4659626b1e5e43f1bcad8c268753216e",
+      "CompanyName": "XXXXXX",
+      "Scope": "国内互联网虚拟专用网业务：广州市;北京市国内呼叫中心业务：全国信息服务业务（不含互联网信息服务）：全国互联网接入服务业务：广州市;北京市互联网数据中心业务：广州市;北京市国内多方通信服务业务：全国内容分发网络业务：北京市;广东省",
+      "LicenseNo": "B1.B2-20160181",
+      "IsValid": "是"
+    },
+    {
+      "Id": "1a43c0edab687410f19b657383e87ee2",
+      "KeyNo": "4659626b1e5e43f1bcad8c268753216e",
+      "CompanyName": "XXXXXXX",
+      "Scope": "信息服务业务（仅限互联网信息服务）",
+      "LicenseNo": "京ICP证150329号",
+      "IsValid": "是"
+    }
+  ],
+  "Status": "200",
+  "Message": "查询成功"
+}

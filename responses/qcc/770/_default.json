@@ -1,0 +1,37 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 49
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "101d91d99e21002611373dffd1904d83",
+        "Name": "贾跃亭",
+        "KeyNo": "p3483c261f318de061fb3ded0508bf90",
+        "CompanyName": "乐视网信息技术(北京)股份有限公司",
+        "CompanyKeyNo": "84c17a005a759a5e0d875c1ebb6c9846",
+        "PledgeAmount": "50.00万",
+        "PledgeValue": "0",
+        "Status": "已解除质押",
+        "NoticeDate": "2019-04-22"
+      },
+      {
+        "Id": "7dab70276fc27fa8577498a541fc92c2",
+        "Name": "贾跃亭",
+        "KeyNo": "p3483c261f318de061fb3ded0508bf90",
+        "CompanyName": "乐视网信息技术(北京)股份有限公司",
+        "CompanyKeyNo": "84c17a005a759a5e0d875c1ebb6c9846",
+        "PledgeAmount": "150.00万",
+        "PledgeValue": "0",
+        "Status": "已解除质押",
+        "NoticeDate": "2019-02-14"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "PERSONSRPLEDGECHECK2020071619040165397036"
+}

@@ -1,0 +1,63 @@
+{
+  "Result": {
+    "KeyNo": "xxxxxxxxxxxx",
+    "Name": "xxxxxxx公司",
+    "No": "xxxxxxxxxxxxxxx",
+    "BelongOrg": "xxxxxxxxxxxx管理局",
+    "OperId": "xxxxxxxxxxxxx",
+    "OperName": "xxx",
+    "DesignatedRepresentativeList": [
+      {
+        "PartnerName": "xxx股权投资有限公司",
+        "DelegatedName": "xxx"
+      }
+    ],
+    "StartDate": "1994-03-04 00:00:00",
+    "EndDate": "",
+    "Status": "注销",
+    "Province": "JS",
+    "UpdatedDate": "2021-12-17 12:34:53",
+    "CreditCode": "",
+    "RegistCapi": "36225万元",
+    "RegisteredCapital": "36225",
+    "RegisteredCapitalUnit": "万",
+    "RegisteredCapitalCCY": "CNY",
+    "EconKind": "全民所有制",
+    "Address": "xxx",
+    "Scope": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "TermStart": "1994-03-04 00:00:00",
+    "TermEnd": "2029-06-28 00:00:00",
+    "CheckDate": "2018-06-28 00:00:00",
+    "OrgNo": "0881xxxx-7",
+    "IsOnStock": "0",
+    "StockNumber": null,
+    "StockType": null,
+    "OriginalName": [
+      {
+        "Name": "xxxxx有限公司",
+        "ChangeDate": "2023-07-06"
+      }
+    ],
+    "ImageUrl": "xxxxxxxxxxxxxxxxxxxxx",
+    "EntType": "0",
+    "RecCap": "36225万元",
+    "PaidUpCapital": "36225",
+    "PaidUpCapitalUnit": "万",
+    "PaidUpCapitalCCY": "CNY",
+    "RevokeInfo": {
+      "CancelDate": "2018-06-28",
+      "CancelReason": "其他原因",
+      "RevokeDate": "",
+      "RevokeReason": ""
+    },
+    "Area": {
+      "Province": "江苏省",
+      "City": "苏州市",
+      "County": "苏州工业园区"
+    },
+    "AreaCode": "320571"
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ECI2021123010294871571463"
+}

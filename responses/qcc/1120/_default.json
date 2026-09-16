@@ -1,0 +1,35 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "PRELITIGATIONMEDIATIONCHECK2024040909485367255739",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 30
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "CaseNo": "（2021）苏xxxx诉前调xxxx号",
+        "Court": "苏州工业园区人民法院",
+        "PunishDate": "2021-03-17",
+        "CaseReason": "侵害作品信息网络传播权纠纷",
+        "RoleList": [
+          {
+            "RoleType": "0",
+            "RoleItemList": [
+              "上海xxxx传播有限公司"
+            ]
+          },
+          {
+            "RoleType": "1",
+            "RoleItemList": [
+              "xxxx有限公司"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

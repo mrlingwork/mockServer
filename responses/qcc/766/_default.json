@@ -1,0 +1,39 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 18
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "f38365b76202b88cf422a3fc93d6c335",
+        "CaseNo": "（2019）京0105执38009号",
+        "LimitObject": "乐视网信息技术（北京）股份有限公司",
+        "LimitObjectKeyNo": "84c17a005a759a5e0d875c1ebb6c9846",
+        "RelatedName": "贾跃亭",
+        "RelatedKeyNo": "p3483c261f318de061fb3ded0508bf90",
+        "JudgeDate": "2019-09-12",
+        "PublishDate": "2019-11-01",
+        "Applicant": "合肥新娱文化发展有限公司",
+        "ApplicantKeyNo": "5f7f92a45145542b8a49ee6fc19ce440"
+      },
+      {
+        "Id": "10beed87cf99aadbfeea7a54d8aee2fd",
+        "CaseNo": "（2019）京03执781号",
+        "LimitObject": "贾跃亭",
+        "LimitObjectKeyNo": "p3483c261f318de061fb3ded0508bf90",
+        "RelatedName": "",
+        "RelatedKeyNo": "",
+        "JudgeDate": "2019-06-14",
+        "PublishDate": "2019-12-07",
+        "Applicant": "重庆战略性新兴产业乐视云专项股权投资基金合伙企业（有限合伙）",
+        "ApplicantKeyNo": "43b1baeaa68f457a8830f8b79964bf57"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "PERSONSUMPTUARYCHECK2020071618430074971589"
+}

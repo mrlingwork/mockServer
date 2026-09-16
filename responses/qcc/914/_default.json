@@ -1,0 +1,23 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "CompanyName": "万科企业股份有限公司",
+        "KeyNo": "6bc7e7ccdb755391651316a0227c059b",
+        "StockName": "万科A",
+        "StockNumber": "000002",
+        "Exchange": "深圳证券交易所",
+        "ListingDate": ""
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "IPOCOMPANY2021011818072180876483"
+}

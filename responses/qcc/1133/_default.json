@@ -1,0 +1,23 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "LABORCOURTANNOCHECK2025060911540628532183",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "CaseNo": "定劳仲案字（xxxx）xxxx号",
+        "Applicant": "xxx",
+        "Respondent": "浙江xxxx有限公司",
+        "CaseReason": "补发工资",
+        "PublishOrg": "舟山市定海区劳动人事争议仲裁委员会",
+        "PublishDate": "2017-03-21"
+      }
+    ]
+  }
+}

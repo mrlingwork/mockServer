@@ -1,0 +1,36 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 8
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "CaseNo": "（2020）xxxxx号",
+        "LimitList": [
+          {
+            "KeyNo": "xxxxxxxxb9c4104cc",
+            "Name": "xxxx"
+          }
+        ],
+        "ExecutedList": [
+          {
+            "KeyNo": "xxxxxxxxd2fe1b9c4104cc",
+            "Name": "xxxxx"
+          }
+        ],
+        "ExecutedAddress": "xxxxxxxxxxx村47号",
+        "ApplicantList": [],
+        "Amount": "2300000",
+        "Court": "浦江县人民法院",
+        "CourtTel": "6xxx3351",
+        "PublishDate": ""
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "PERSONSELFLIMITEXITCHECK2021082311385959073504"
+}

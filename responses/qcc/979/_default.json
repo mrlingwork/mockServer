@@ -1,0 +1,21 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "ExecutiveOrg": "苏州工业园区市场监督管理局娄葑分局",
+        "Type": "抽查",
+        "Date": "2015-06-24",
+        "Consequence": "正常"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "SPOTCHECK2021061610071136917702"
+}

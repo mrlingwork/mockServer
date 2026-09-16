@@ -1,0 +1,14 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ZHIXINGDETAIL2023032015114629888435",
+  "Result": {
+    "Id": "xxxxxxxxxxxx9d38a9e81",
+    "Name": "xxxxxxxxxxxxxx有限公司",
+    "Liandate": "2023-02-20",
+    "Anno": "（2023）京xxxxxxxxx号",
+    "ExecuteGov": "北京互联网法院",
+    "Biaodi": "1025000",
+    "PartyCardNum": "xxxxxxxxxxx"
+  }
+}

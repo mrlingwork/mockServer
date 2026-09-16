@@ -1,0 +1,42 @@
+[
+  {
+    "KeyNo": "8dc057af59e6c0a05d74de1141341001",
+    "Name": "企查查科技股份有限公司北京分公司",
+    "CreditCode": "91110108MA01AB1C2D",
+    "Status": "存续",
+    "OperInfo": {
+      "KeyNo": "p9d0f8a6c1e2b3d4a5f60718293a4b5c",
+      "Name": "陈德强"
+    }
+  },
+  {
+    "KeyNo": "8dc057af59e6c0a05d74de1141341002",
+    "Name": "企查查科技股份有限公司上海分公司",
+    "CreditCode": "91310115MA1K3E4F5G",
+    "Status": "存续",
+    "OperInfo": {
+      "KeyNo": "p1a2b3c4d5e6f708192a3b4c5d6e7f80",
+      "Name": "李某某"
+    }
+  },
+  {
+    "KeyNo": "8dc057af59e6c0a05d74de1141341003",
+    "Name": "企查查科技股份有限公司深圳分公司",
+    "CreditCode": "91440300MA5F6H7J8K",
+    "Status": "存续",
+    "OperInfo": {
+      "KeyNo": "p2b3c4d5e6f708192a3b4c5d6e7f8091",
+      "Name": "王某某"
+    }
+  },
+  {
+    "KeyNo": "8dc057af59e6c0a05d74de1141341004",
+    "Name": "企查查科技股份有限公司南京分公司",
+    "CreditCode": "91320100MA1M9L0N1P",
+    "Status": "注销",
+    "OperInfo": {
+      "KeyNo": "p3c4d5e6f708192a3b4c5d6e7f8091a2",
+      "Name": "赵某某"
+    }
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 96
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "f927e6f17cb258de6236c7f446f96bbc",
+        "CaseName": "北京盛世骄阳文化传播有限公司与乐视网信息技术（北京）股份有限公司著作权许可使用合同纠纷一审民事裁定书",
+        "CaseReason": "著作权许可使用合同纠纷",
+        "CaseNo": "（2015）朝民（知）初字第13055号",
+        "Amount": "",
+        "JudgeResult": "准许北京盛世骄阳文化传播有限公司撤回起诉。",
+        "JudgeDate": "2015-05-18",
+        "PublishDate": "2016-09-07",
+        "PartyList": [
+          {
+            "Name": "北京盛世骄阳文化传播有限公司",
+            "RoleType": "原告",
+            "Keyno": "91cfca530aef5fd5893cf4b87fb74300"
+          },
+          {
+            "Name": "乐视网信息技术（北京）股份有限公司",
+            "RoleType": "被告",
+            "Keyno": "84c17a005a759a5e0d875c1ebb6c9846"
+          }
+        ]
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "HISTORYJUDGEDOCCHECK2021011818231374637009"
+}

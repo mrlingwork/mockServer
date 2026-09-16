@@ -1,0 +1,25 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "CREDITORBREACHCHECK2024061711204058690746",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "ShortName": "15乐视01",
+        "BondType": "私募债",
+        "Status": "实质违约",
+        "FirstBreakDate": "2018-08-03",
+        "TotalAmount": "0.73",
+        "TotalInterest": "0.07",
+        "EndDate": "2018-08-03",
+        "Id": "f9jhayia3bb3iijjpmssrp5li5bk9baibh"
+      }
+    ]
+  }
+}

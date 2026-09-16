@@ -1,0 +1,18 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HISTORYSERIOUSILLEGALCHECK2022051009512288956237",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "AddReason": "被列入经营异常名录届满3年仍未履行相关义务的",
+        "AddDate": "2020-09-11",
+        "AddOffice": "安徽省市场监督管理局",
+        "RemoveReason": "",
+        "RemoveDate": "2020-10-30",
+        "RemoveOffice": ""
+      }
+    ]
+  }
+}

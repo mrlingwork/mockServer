@@ -1,0 +1,14 @@
+{
+  "Status": "200",
+  "Message": "查询成功",
+  "Result": {
+    "Name": "北京普思投资有限公司",
+    "CreditCode": "91110105697678742F",
+    "EconKind": "企业",
+    "Status": "存续（在营、开业、在册）",
+    "Address": "北京市朝阳区建国路93号A座1605室",
+    "Tel": "010-65818630",
+    "Bank": "XXXXXXXXX",
+    "BankAccount": "XXXXXX"
+  }
+}

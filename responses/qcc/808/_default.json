@@ -1,0 +1,27 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "b2b4f8221875bcd81b9c26438411b267",
+        "CaseNo": "（2017）京0105执20556号",
+        "LimitObject": "乐视致新电子科技（天津）有限公司",
+        "LimitObjectKeyNo": "6129f29192de208800c7b5d23486a154",
+        "RelatedName": "贾跃亭",
+        "RelatedKeyNo": "p3483c261f318de061fb3ded0508bf90",
+        "JudgeDate": "2017-08-28",
+        "PublishDate": "2018-06-07",
+        "Applicant": "北京壹传天下广告有限公司",
+        "ApplicantKeyNo": "98ecd76d8b9013fbbe5ecb6f3ffd75f5"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "PERSONHISSTCHECK2020071711330097707339"
+}

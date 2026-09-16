@@ -1,0 +1,28 @@
+{
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "OperName": "甄立涛",
+        "KeyNo": "p08585eb4f2e2e51ec819bd8389c96c2",
+        "InDate": "2018-05-15",
+        "ChangeDate": "2020-10-14"
+      },
+      {
+        "OperName": "时守明",
+        "KeyNo": "pa3f4fa9c0d19b857a480c34290da7d4",
+        "InDate": "2017-03-13",
+        "ChangeDate": "2018-05-15"
+      },
+      {
+        "OperName": "赵长龙",
+        "KeyNo": "pf51c51dfd078a701363c91ce8df2b43",
+        "InDate": "",
+        "ChangeDate": "2017-03-13"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "HISTORYOPERCHECK2021011818144196456351"
+}

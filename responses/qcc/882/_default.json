@@ -1,0 +1,67 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "COURTNOTICECHECK2022112910551525336457",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 67
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "1axxxxxxxxxxxxbb",
+        "CaseNo": "（2020）xxxxxxxxxxx号",
+        "CaseReason": "债权人代位权纠纷",
+        "Category": "起诉状、上诉状副本",
+        "Court": "北京市第二中级人民法院",
+        "PublishDate": "2022-09-14",
+        "ProsecutorList": [
+          {
+            "KeyNo": "xxxxxxxxxxxxxb6c9846",
+            "Name": "xxxxxxxxxxx股份有限公司"
+          }
+        ],
+        "DefendantList": [
+          {
+            "KeyNo": "a1e9562xxxxxxxxxxxxxxxx8eb78",
+            "Name": "xxxxxxxxxxxx有限公司"
+          }
+        ],
+        "RoleList": [
+          {
+            "RoleType": "0",
+            "RoleName": "原告/上诉人",
+            "RoleItemList": [
+              {
+                "KeyNo": "xxxxxxxxxxxxxb6c9846",
+                "Name": "xxxxxxxxxxx股份有限公司"
+              }
+            ]
+          },
+          {
+            "RoleType": "1",
+            "RoleName": "被告/被上诉人",
+            "RoleItemList": [
+              {
+                "KeyNo": "a1e9562xxxxxxxxxxxxxxxx8eb78",
+                "Name": "xxxxxxxxxxxx有限公司"
+              }
+            ]
+          },
+          {
+            "RoleType": "2",
+            "RoleName": "第三人",
+            "RoleItemList": [
+              {
+                "KeyNo": "xxxxxxxxxx907fbd",
+                "Name": "xxxxxxxxxxx有限公司"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

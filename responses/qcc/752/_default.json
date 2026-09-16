@@ -1,0 +1,30 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "EQUITYFREEZECHECK2022121414122971469558",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 127
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "e924xxxxxxxxxxxx23feaf",
+        "ExecuteName": "xxxxxxxxxxxxxxxx股份有限公司",
+        "ExecuteKeyNo": "84cxxxxxxxxxxxxxxxxxxxb6c9846",
+        "EquityAmount": "50万元人民币",
+        "ExecuteCourt": "北京市第一中级人民法院",
+        "ExecutionNoticeNum": "（2019）法执xxxxxxxx第xxxx号",
+        "Status": "股权冻结|冻结",
+        "RelatedInfo": {
+          "KeyNo": "96adxxxxxxxxxxxde924",
+          "Name": "xxxxxxxxxxxxx有限公司"
+        },
+        "FreezeStartDate": "2019-08-21",
+        "FreezeEndDate": "2025-08-19"
+      }
+    ]
+  }
+}

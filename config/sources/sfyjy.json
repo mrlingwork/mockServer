@@ -1,0 +1,37 @@
+{
+  "_comment": "司法研究院(涉诉信息服务)数据源。鉴权为静态请求头 shesu-auth:{\"uid\":\"test\",\"pwd\":\"12qw90op\"}；返回原始 JSON 模型(无企查查信封)；匹配字段为表单参数 query 内的 name。",
+  "code": "sfyjy",
+  "name": "司法研究院-涉诉信息服务",
+  "basePath": "",
+  "responsesDir": "responses/sfyjy",
+  "auth": {
+    "type": "header",
+    "headerName": "shesu-auth",
+    "uidKey": "uid",
+    "pwdKey": "pwd",
+    "credentials": [
+      { "uid": "test", "pwd": "12qw90op", "remark": "互联网测试账号(文档样例)" }
+    ]
+  },
+  "envelope": "raw",
+  "apis": {
+    "ORG": {
+      "name": "查询涉诉信息-组织机构(ENTOUT)",
+      "path": "/shesu/test/api/entout/portrait/org",
+      "methods": ["GET", "POST"],
+      "match": "query",
+      "matchJsonPath": "name",
+      "minMatchLength": 0,
+      "doc": "POST 表单 query={\"name\":\"\",\"id\":\"\",\"inquired_auth\":\"\"}"
+    },
+    "PEOPLE": {
+      "name": "查询涉诉信息-自然人(ENTOUT)",
+      "path": "/shesu/test/api/entout/portrait/people",
+      "methods": ["GET", "POST"],
+      "match": "query",
+      "matchJsonPath": "name",
+      "minMatchLength": 0,
+      "doc": "POST 表单 query={\"name\":\"\",\"id\":\"\",\"inquired_auth\":\"\"}"
+    }
+  }
+}

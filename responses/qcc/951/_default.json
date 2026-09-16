@@ -1,0 +1,31 @@
+{
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 2
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "RemoveDate": "2018-05-04",
+        "RemoveDecisionOffice": "上海市工商行政管理局",
+        "RemoveReason": "列入经营异常名录3年内且依照《经营异常名录管理办法》第六条规定被列入经营异常名录的企业，可以在补报未报年份的年度报告并公示后，申请移出",
+        "AddDate": "2017-07-07",
+        "DecisionOffice": "上海市工商行政管理局",
+        "AddReason": "未依照《企业信息公示暂行条例》第八条规定的期限公示年度报告的"
+      },
+      {
+        "RemoveDate": "2018-05-21",
+        "RemoveDecisionOffice": "上海市浦东新区市场监督管理局",
+        "RemoveReason": "列入经营异常名录3年内且依照《经营异常名录管理办法》第六条规定被列入经营异常名录的企业，可以在补报未报年份的年度报告并公示后，申请移出",
+        "AddDate": "2016-07-07",
+        "DecisionOffice": "上海市浦东新区市场监督管理局",
+        "AddReason": "未依照《企业信息公示暂行条例》第八条规定的期限公示年度报告的"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HISTORYEXCEPTIONCHECK2021042917082299069961"
+}

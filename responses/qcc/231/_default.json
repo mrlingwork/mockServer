@@ -1,0 +1,39 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "TM2025112116451445540091",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 379
+  },
+  "GroupItems": [
+    {
+      "Key": "applyyear",
+      "Items": [
+        {
+          "Value": "2024",
+          "Desc": "2024",
+          "Count": "224"
+        }
+      ]
+    }
+  ],
+  "Result": [
+    {
+      "ID": "3ee95dexxxxxxxxbad3208",
+      "RegNo": "845x66",
+      "Name": "标xx少",
+      "CategoryId": 42,
+      "Category": "设计研究",
+      "Person": "xxxxx股份有限公司",
+      "HasImage": true,
+      "Flow": "",
+      "ImageUrl": "https://trademark-img.qcc.com/image/b11e721d4xxxxxxd295e2714973.jpg/img",
+      "FlowStatus": "",
+      "FlowStatusDesc": "注册申请中",
+      "AppDate": "2025-04-08",
+      "Status": ""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "KeyNo": "XXXXXX",
+        "Name": "XXXXXX",
+        "RegistCapi": "1000万元",
+        "RegisteredCapital": "100",
+        "RegisteredCapitalUnit": "万",
+        "RegisteredCapitalCCY": "CNY",
+        "Province": "北京市",
+        "Status": "存续",
+        "SubIndustry": null,
+        "PostStartDate": "2018.10",
+        "PostEndDate": "2020.06",
+        "OperInfo": {
+          "KeyNo": "pr4ae0a09e955577e4715fe17eb50a9d",
+          "Name": "卓越"
+        }
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "PERSONHISINVESTCOMPANYCHECK2021011818392865096244"
+}

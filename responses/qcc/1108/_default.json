@@ -1,0 +1,25 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "SHOPSUMSALE20231018103952xxxx7989",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "DataMonth": "2023-08",
+      "PlatformId": "2",
+      "Platform": "苏宁易购",
+      "ShopId": "7099xxxx",
+      "ShopName": "xx数码旗舰店",
+      "Creditcode": "91310115059306xxxx",
+      "CompanyName": "上海xxxx科技有限公司",
+      "ShopSalesVolumeSumSix": "0.0016",
+      "ShopSalesAmountSumSix": "5.6042",
+      "ShopSalesVolumeSumTwelve": "0.0056",
+      "ShopSalesAmountSumTwelve": "21.3898",
+      "ShopSalesVolumeSumYoy": "20.83",
+      "ShopSalesAmountSumYoy": "6.82",
+      "ShopSalesVolumeSum": "0.0029",
+      "ShopSalesAmountSum": "11.6642"
+    }
+  }
+}

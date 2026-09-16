@@ -1,0 +1,55 @@
+{
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 9
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "681f29a83b7647e622fcdf98794f2644",
+        "CaseNo": "（2018）粤1802执372号",
+        "BiaoDi": "清远市清城区横荷清远大道23号金都大厦一幢19层02号",
+        "CourtName": "广东省清远市清城区人民法院",
+        "PublicDate": "2019-10-15",
+        "EvaluationResult": "307876.00 至 453924.00",
+        "BiaoDiOwnerList": [
+          {
+            "Name": "清远市华益置业咨询有限公司",
+            "KeyNo": "ee992ff24c284be275d63cc40023635e"
+          }
+        ],
+        "RelatedList": [
+          {
+            "Name": "徐少华",
+            "KeyNo": "pf918679b7bcb126500261b9c75ededa"
+          }
+        ]
+      },
+      {
+        "Id": "7bb4726ccf9c087ccef6ba129e3d25b5",
+        "CaseNo": "（2018）粤1802执372号",
+        "BiaoDi": "清远市清城区横荷清远大道23号金都大厦一幢19层01号",
+        "CourtName": "广东省清远市清城区人民法院",
+        "PublicDate": "2019-10-15",
+        "EvaluationResult": "303812.00 至 447931.00",
+        "BiaoDiOwnerList": [
+          {
+            "Name": "清远市华益置业咨询有限公司",
+            "KeyNo": "ee992ff24c284be275d63cc40023635e"
+          }
+        ],
+        "RelatedList": [
+          {
+            "Name": "徐少华",
+            "KeyNo": "pf918679b7bcb126500261b9c75ededa"
+          }
+        ]
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "PERSONINQUIRYASSESSCHECK2020071620060636908596"
+}

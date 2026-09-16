@@ -1,0 +1,32 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 12
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "d9631108869360b210e960ab7abccf4c",
+        "CaseNo": "（2020）浙0381破56号",
+        "PublicDate": "2020-07-21",
+        "ApplicantList": [
+          {
+            "KeyNo": "2945f77152c4322cb813442ebbdf1e81",
+            "Name": "中国建设银行股份有限公司瑞安支行"
+          }
+        ],
+        "RespondentList": [
+          {
+            "KeyNo": "ff25ded36596b87e3fae11bdb356422e",
+            "Name": "瑞安市中北法兰有限公司"
+          }
+        ]
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功",
+  "OrderNumber": "HISTORYBANKRUPTCYCHECK2021011818334111258784"
+}

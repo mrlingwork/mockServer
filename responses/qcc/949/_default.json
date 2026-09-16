@@ -1,0 +1,20 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ACCTSCAN2025032509451649246179",
+  "Result": {
+    "CompanyName": "xxxxxxx股份有限公司",
+    "KeyNo": "8kpsbyrsb5akh3rjmb5ljjappvvmhplkra",
+    "VerifyResult": "1",
+    "RiskLevel": "高风险",
+    "RiskScore": "100",
+    "Data": [
+      {
+        "Title": "法定代表人失信",
+        "Description": "TA因自身失信被限制高消费",
+        "Passage": "yellow",
+        "RiskType": "法律风险"
+      }
+    ]
+  }
+}

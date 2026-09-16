@@ -1,0 +1,39 @@
+{
+  "OrderNumber": "SUPPLIER2019103015281732951676",
+  "Paging": {
+    "PageSize": 2,
+    "PageIndex": 1,
+    "TotalRecords": 9
+  },
+  "Result": {
+    "YearList": [
+      "2016",
+      "2015",
+      "2014"
+    ],
+    "DistributorList": [
+      {
+        "Year": "2016",
+        "KeyNo": "32xxxxxxxxxxxxx792325b",
+        "Name": "xxxxxxxxxxx有限公司",
+        "ImageUrl": "https://qccdata.qichacha.com/AutoImage/32cfc2ebacc15144d9d8d04bd792325b.jpg",
+        "PurchaseAmount": "2550.78",
+        "PurchasePercent": "21.64",
+        "Relationship": "非关联方",
+        "Source": "年报"
+      },
+      {
+        "Year": "2016",
+        "KeyNo": "6xxxxxxxxxxxxxx67b497",
+        "Name": "xxxxxxxxxxxx有限公司",
+        "ImageUrl": "https://co-image.qichacha.com/CompanyImage/6fa097c732cf6d0a0d1abe8ab267b497.jpg",
+        "PurchaseAmount": "651.11",
+        "PurchasePercent": "5.52",
+        "Relationship": "非关联方",
+        "Source": "年报"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "查询成功"
+}

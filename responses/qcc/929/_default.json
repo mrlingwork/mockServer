@@ -1,0 +1,27 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 58
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "5713115690973a2bbbc8fef1e895c533",
+        "CaseNo": "（2020）京0491执1500号",
+        "PersonName": "刘延峰",
+        "PersonId": "pr1b0263756a68c7cd303c575c7fe796",
+        "JudgeDate": "2020-12-09",
+        "PublishDate": "2021-03-18",
+        "KeyNo": "84c17a005a759a5e0d875c1ebb6c9846",
+        "CompanyName": "乐视网信息技术（北京）股份有限公司",
+        "Applicant": "北京中影网络传媒技术有限公司",
+        "ApplicantNo": "dfb3dc5aa3dbe24dd24e944720576c71"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HISTORYSUMPTUARYCHECK2022022814570095255079"
+}

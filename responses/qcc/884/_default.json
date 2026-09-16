@@ -1,0 +1,36 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "INVESTMENTCHECK2022090517125197116786",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 36
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxxxxxxx1bd2b",
+        "Name": "xxxxx公司",
+        "RegistCapi": "10000万元",
+        "RegisteredCapital": "10000",
+        "RegisteredCapitalUnit": "万",
+        "RegisteredCapitalCCY": "CNY",
+        "FundedRatio": "100%",
+        "ShouldCapi": "10000万元",
+        "SubscribedCapital": "10000",
+        "SubscribedCapitalUnit": "万",
+        "SubscribedCapitalCCY": "CNY",
+        "StartDate": "2015-12-31",
+        "Status": "存续",
+        "InvestDate": "2017-08-16",
+        "Oper": {
+          "KeyNo": "pxxxxxxxxxxxxxxxxxxxxxxxx52121e",
+          "Name": "xxx"
+        },
+        "CreditCode": "9xxxxxxxxxxx672L"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "HISTORYEQUITYFREEZECHECK2025031415391213716494",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "dkipayha3pa5abhjhjvlvvpajlsm5bel95",
+        "ExecuteName": "青岛xxxx科技股份有限公司",
+        "ExecuteKeyNo": "empihyvrmjrrpl5jhkelkhimmbr3mmbb35",
+        "EquityAmount": "100万元人民币",
+        "ExecuteCourt": "山东省青岛市中级人民法院",
+        "ExecutionNoticeNum": "（2021）鲁xx执xx号之三",
+        "Status": "股权冻结|冻结",
+        "FreezeStartDate": "2024-04-21",
+        "FreezeEndDate": "2027-04-20",
+        "RelatedInfo": {
+          "KeyNo": "7erplybl5mse3vsjj93mihvahsrba39pp5",
+          "Name": "瓜州xxxx科技有限公司"
+        }
+      }
+    ]
+  }
+}

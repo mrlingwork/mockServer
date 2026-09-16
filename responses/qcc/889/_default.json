@@ -1,0 +1,56 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "CASEFILINGCHECK2022121316375368869126",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 1951
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "46f29xxxxxxxxxxx6546fd",
+        "CaseNo": "（2022）xxxxxxxxxxxxx号",
+        "Court": "北京金融法院",
+        "PunishDate": "2022-09-07",
+        "CaseReason": "合同纠纷案件执行",
+        "ProsecutorList": [
+          {
+            "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxxxx",
+            "Name": "黄xx"
+          }
+        ],
+        "DefendantList": [
+          {
+            "KeyNo": "dfd6axxxxxxxxxxxxxxxxxa521",
+            "Name": "xxx会计师事务所（特殊普通合伙）"
+          }
+        ],
+        "RoleList": [
+          {
+            "RoleType": "0",
+            "RoleName": "原告",
+            "RoleItemList": [
+              {
+                "KeyNo": "xxxxxxxxxxxxxxxxxxxxxxx",
+                "Name": "黄xx"
+              }
+            ]
+          },
+          {
+            "RoleType": "1",
+            "RoleName": "被告",
+            "RoleItemList": [
+              {
+                "KeyNo": "dfdxxxxxxxxxxxxxxxxxxxx521",
+                "Name": "xxx会计师事务所（特殊普通合伙）"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
