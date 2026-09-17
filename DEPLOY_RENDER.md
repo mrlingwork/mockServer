@@ -81,7 +81,10 @@ git remote -v          # 确认 origin=gitee, github=GitHub（两个都保留，
 | `deploy_render.py` | **首次创建**服务（已执行过，勿重复运行，否则会多建一个服务） |
 | `redeploy.py` | 触发一次部署并轮询到终态（失败返回码 2） |
 | `watch_deploy.py` | 只轮询当前部署状态，不触发 |
-| `render_test.py` | 线上端到端验证（8 项断言）：健康检查 / 鉴权正反例 / 业务接口 / 信封字段 / 分页切片。**口令失配时自愈** |
+| `render_test.py` | 线上端到端验证（8 项断言）。**口令失配时自愈** |
+| `batch_upload.py` | 批量同步本地报文到线上（HTTP 管理 API，支持 `--dry-run`）。**注意文件系统临时** |
+| `push_deploy.sh` | 一键「push → 触发部署 → 自动验证」，等效自动部署 |
+| `check_service.py` | 只读打印服务当前配置（repo / branch / autoDeploy / plan 等） |
 
 前置凭据（**均已在位，勿提交进任何仓库**）：
 
@@ -147,7 +150,112 @@ PORT=10000 sh -c 'QCCMOCK_PORT=${PORT:-8087} exec python3 run.py'  # 按 Dockerf
 
 ---
 
-## 已废弃方案（历史留存，勿再使用）
+## 九、常见问题（FAQ）
+
+### Q1 免费版支持自动部署吗？
+
+**免费层本身支持，但本项目这种「公开仓库 URL」方式的服务不支持。**
+
+官方原文：*Auto-deploys require a connected Git provider. Services that use a prebuilt Docker image or
+a public Git repository URL must be deployed manually.*
+
+免费层的限制清单里**没有**把 auto-deploy 列为不支持项，所以它不是付费才能用的功能；
+但 Render 要收到「代码变了」的通知，必须握着 Git Provider 的 webhook 通道，而公开仓库 URL 方式没有这个通道。
+
+三条可选路径：
+
+| 路径 | 需要什么 | 代价 |
+|---|---|---|
+| **① 本地 push 后调 API 触发**（已封装 `push_deploy.sh`） | 无 | 无，最省事 |
+| ② Deploy Hook + GitHub 仓库 Webhook | 面板生成 hook URL + 仓库 admin 权限 | 需两步配置 |
+| ③ 重建服务为 Git Provider 方式 | 在 Dashboard 做 GitHub OAuth 授权 | 会换 serviceId |
+
+注意两点：**Git Provider 授权 API 做不了**（Render API 没有任何 provider 相关端点），
+**deploy hook 也只能在 Dashboard 生成**（API 的 `/v1/webhooks` 是「Render 事件出站通知」，不是 deploy hook）。
+
+### Q2 免费版能登录命令行管理报文吗？有批量方式吗？
+
+**不能进 Shell，但能批量——走服务自带的 HTTP 管理 API。**
+
+免费层官方明确不支持 *"Shell access via SSH or the Render Dashboard"*，也不支持一次性任务与持久磁盘。
+
+批量正道是 HTTP 管理 API（`src/qccmock/server.py` 的 `_handle_admin`）：
+
+```
+GET    /admin/api/files?source=&api=          列目录
+GET    /admin/api/file?source=&api=&name=     读单个
+POST   /admin/api/file?source=&api=&name=     写单个（body = 文件内容）
+DELETE /admin/api/file?source=&api=&name=     删单个
+POST   /admin/api/file/rename                 改名
+POST   /admin/api/file/clone                  复制（模板 → 新场景）
+GET    /admin/api/stat?source=&api=&name=     报文属性（大小/时间/结构/分页）
+GET    /admin/api/download?scope=file|api|source|all   下载；后三档打包 zip
+POST   /admin/api/batch/plan                  批量导入预演（落盘前先看动作）
+POST   /admin/api/batch/apply                 批量导入执行（自动备份）
+POST   /admin/api/batch/rollback              回滚指定一次导入
+GET    /admin/api/batch/backups               备份列表（保留最近 10 次）
+GET|POST|PUT /admin/api/config                读/写配置
+POST   /admin/reload                          触发热重载
+```
+
+> 2026-09-17 新增的 6 个端点（`stat` / `download` / `batch/*`）在管理后台均有界面入口：
+> 顶栏「⬇ 打包下载 ▾」（三档粒度）、「⬆ 批量导入」、文件工具栏「ℹ️ 属性」。
+> 注意 `save_file` 强制 `json.loads` 校验，**经 API 只能传 `.json`**，`.yaml` 报文必须走 git。
+
+封装好的脚本：**`python3 ~/.qccmock_render/batch_upload.py <source> <apiCode> <本地目录>`**
+
+- 会先拉远端清单做**增量比对**（JSON 规范化后比较，不是比字节）
+- `--dry-run` 只列差异不写入；`--delete-missing` 删除远端多余文件；`--only 子串` 只处理匹配项
+- 实测：对 `responses/qcc/2003` 目录 dry-run，精准识别出 38 个「本地有、线上无」的报文
+
+两个必须知道的限制：
+
+1. **只能传 `.json`** —— `save_file` 强制 `json.loads` 校验，`.yaml`/`.yml` 报文必须走 git。
+2. ⚠️ **文件系统是临时的**（ephemeral）：服务休眠、重启或重新部署后，经 API 上传的报文**全部丢失**。
+   所以它只适合**联调期间的临时改动**；长期生效必须走「本地改文件 → push → 重新部署」。
+
+### Q3 业务鉴权的环境变量怎么生效？
+
+相关变量 5 个：`QCCMOCK_APP_KEY`、`QCCMOCK_SECRET_KEY`、`QCCMOCK_AUTH_ENABLED`、
+`QCCMOCK_VERIFY_TIMESPAN`、`QCCMOCK_TIMESPAN_TOLERANCE`。
+
+**优先级：环境变量 > `config/sources/<code>.json` 的 `auth` 段 > 内置默认。**
+`QCCMOCK_APP_KEY/SECRET_KEY` 合并后作为 `credentials[0]`，配置文件里原有凭据顺位后移（保留作备用账号）。
+
+四个关键结论（读码 + 实测）：
+
+| 结论 | 证据 |
+|---|---|
+| ⚠️ **只对 `auth.type="qcc"` 的数据源生效** | `rules.py` 的覆盖循环开头即 `if src.signer.auth_type != "qcc": continue`。本仓库 qcc 源当前是 **`type=none`**，所以设了 APP_KEY/SECRET_KEY **也完全不生效**——这是头号坑 |
+| ⚠️ **`QCCMOCK_AUTH_ENABLED=false` 是无效开关** | `engine.py` 无条件调 `signer.verify()`，请求链路**从不读 `auth_conf["enabled"]`**。实测传 `enabled=False` 后，无签名请求仍被判 `keyInvalid` |
+| 生效时机 | 启动读一次；**每次热重载都会重新套用** → 改环境变量必须**重启进程**（Render 上即重新部署） |
+| 与后台口令的区别 | `server.adminAuth`（`QCCMOCK_ADMIN_*`）是另一套机制，**不参与热重载** |
+
+要真正关掉业务签名，只有两条路：把源配置改成 `auth.type = none`，或启动时加 CLI `--no-auth`。
+
+### Q4 GitHub 提交时用户名密码报错怎么办？
+
+**不是你输错了，是 GitHub 的规则变了。**
+
+GitHub 自 **2021-08-13** 起**彻底禁用账号密码做 Git 操作认证**，push/pull/clone 必须用 PAT 或 SSH 密钥。
+
+| 该填什么 | 值 |
+|---|---|
+| **用户名** | GitHub **登录名** `mrlingwork` |
+| **密码** | Personal Access Token（`ghp_...`，classic 勾 `repo`），**不是登录密码** |
+
+⚠️ **最容易踩的坑**：本机 `git config --global user.name` 是 **`lei.ling`**，那是**提交署名**，不是登录名；
+邮箱 `lei.ling@tongdun.net` 也不能当用户名。填这两个必然失败。
+
+生成 PAT：`https://github.com/settings/tokens` → `Generate new token (classic)` → 勾 `repo`。
+让 git 记住凭据：`git config --global credential.helper osxkeychain`。
+更省心的替代是 SSH：`git remote set-url github git@github.com:mrlingwork/mockServer.git`（先在 GitHub 加公钥）。
+
+排查提示：`git ls-remote github` 对公开仓库**匿名可读**——**能读不代表能推**，判断权限用 `git push --dry-run`。
+
+---
+
+## 十、已废弃方案（历史留存，勿再使用）
 
 2026-09-16 为「不注册 GitHub 也要拿到公网地址」尝试过的两条路，**均已放弃并清理**：
 
