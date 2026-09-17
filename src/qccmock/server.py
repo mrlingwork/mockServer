@@ -60,6 +60,9 @@ class MockHTTPRequestHandler(BaseHTTPRequestHandler):
     authenticator = None
     call_log = None
 
+    # 请求体上限（含批量导入的整目录报文），超出直接 413
+    MAX_REQUEST_BODY = 16 * 1024 * 1024
+
     # ---------------------------------------------------------- 基础工具
     def log_message(self, fmt, *args):  # 屏蔽默认访问日志，使用自定义结构化日志
         logger.debug("http: " + fmt, *args)
@@ -210,6 +213,11 @@ class MockHTTPRequestHandler(BaseHTTPRequestHandler):
             return b""
         if size <= 0:
             return b""
+        if size > self.MAX_REQUEST_BODY:
+            # 超大请求体：不读取内容，交由 _handle 统一回复 413 并断开连接，
+            # 避免 keep-alive 连接因残留 body 而错位。
+            self._body_overflow = True
+            return b""
         return self.rfile.read(size)
 
     @staticmethod
@@ -275,6 +283,14 @@ class MockHTTPRequestHandler(BaseHTTPRequestHandler):
             path = path[len(ctx):] or "/"
 
         raw_body = self._read_body() if method in ("POST", "PUT", "DELETE", "PATCH") else b""
+        if getattr(self, "_body_overflow", False):
+            self._body_overflow = False
+            self.close_connection = True
+            self._send_json(413, {
+                "Status": "413",
+                "Message": "请求体过大（上限 %d MB），请分批上传" % (self.MAX_REQUEST_BODY // 1048576),
+            })
+            return
         params, body_params = self._parse_params(parsed.query, raw_body)
         headers = self._headers_dict()
 
@@ -449,6 +465,48 @@ class MockHTTPRequestHandler(BaseHTTPRequestHandler):
             self._send_json(200, self.admin_ui.clone_file(
                 params.get("source", ""), params.get("api", ""),
                 params.get("from", ""), params.get("to", "")), pretty=True)
+            return
+        if sub_path in ("/api/batch/plan", "/api/batch/apply"):
+            if self.command.upper() != "POST":
+                self._send_json(405, {"Status": "405", "Message": "方法不允许，请用 POST"})
+                return
+            payload = None
+            if body_text:
+                try:
+                    payload = json.loads(body_text)
+                except ValueError as exc:
+                    self._send_json(200, self.admin_ui._error("请求体不是合法 JSON: %s" % exc))
+                    return
+            if not isinstance(payload, dict):
+                self._send_json(200, self.admin_ui._error("请求体必须是 JSON 对象"))
+                return
+            scope = payload.get("scope") or "api"
+            source = payload.get("source") or ""
+            api_code = payload.get("api") or ""
+            policy = payload.get("policy") or "overwrite"
+            files = payload.get("files") or []
+            if sub_path.endswith("/plan"):
+                result = self.admin_ui.batch_plan(scope, source, api_code, policy, files)
+            else:
+                result = self.admin_ui.batch_apply(
+                    scope, source, api_code, policy, files,
+                    bool(payload.get("confirm")), payload.get("mirrorConfirm") or "")
+            self._send_json(200, result)
+            return
+        if sub_path == "/api/batch/rollback":
+            if self.command.upper() != "POST":
+                self._send_json(405, {"Status": "405", "Message": "方法不允许，请用 POST"})
+                return
+            backup_id = params.get("backupId", "")
+            if not backup_id and body_text:
+                try:
+                    backup_id = (json.loads(body_text) or {}).get("backupId", "")
+                except ValueError:
+                    backup_id = ""
+            self._send_json(200, self.admin_ui.batch_rollback(backup_id))
+            return
+        if sub_path == "/api/batch/backups":
+            self._send_json(200, self.admin_ui.list_backups())
             return
         if sub_path == "/api/preview":
             source = params.get("source", "")

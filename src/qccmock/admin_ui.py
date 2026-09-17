@@ -12,7 +12,9 @@ from __future__ import unicode_literals
 import json
 import os
 import re
+import shutil
 import time
+import uuid
 
 from . import auth as auth_mod
 from . import confloader
@@ -220,6 +222,39 @@ INDEX_HTML = r'''<!DOCTYPE html>
       font-size: 12px; line-height: 1.5; resize: vertical; outline: none;
     }
     .modal-body textarea:focus { border-color: var(--primary); }
+
+    .batch-card { background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 12px; }
+    .batch-card-title { font-size: 13px; font-weight: bold; margin-bottom: 10px; }
+    .scope-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+    .scope-tabs button {
+      padding: 5px 12px; font-size: 12px; border: 1px solid var(--border); background: var(--panel);
+      border-radius: var(--radius); cursor: pointer; color: var(--text); font-family: inherit;
+    }
+    .scope-tabs button.on { border-color: var(--primary); color: var(--primary); background: #ecf5ff; }
+    .dropzone {
+      flex: 1; min-width: 250px; border: 1.5px dashed var(--border); border-radius: var(--radius);
+      padding: 14px; text-align: center; transition: border-color .15s, background .15s;
+    }
+    .dropzone.over { border-color: var(--primary); background: #ecf5ff; }
+    .radio-row { display: flex; align-items: center; gap: 6px; font-size: 13px; margin-bottom: 4px; cursor: pointer; }
+    .radio-row input { width: auto; }
+    .batch-rows { max-height: 320px; overflow: auto; border: 1px solid var(--border); border-radius: var(--radius); background: #fff; }
+    .batch-row { display: flex; align-items: center; gap: 10px; padding: 6px 10px; font-size: 12px; border-bottom: 1px solid #f0f2f5; }
+    .batch-row:last-child { border-bottom: none; }
+    .batch-row .bn { font-family: monospace; font-size: 11.5px; max-width: 40%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .batch-row .bp { font-family: monospace; font-size: 11px; color: var(--text-muted); flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .batch-row .bs { font-size: 11px; color: var(--text-muted); white-space: nowrap; }
+    .b-badge { font-size: 11px; padding: 1px 7px; border-radius: 9px; white-space: nowrap; }
+    .b-badge.new { background: #e8f5e9; color: #1b7f3b; }
+    .b-badge.overwrite { background: #fff4e5; color: #a05a00; }
+    .b-badge.same { background: #f0f2f5; color: #666; }
+    .b-badge.skip { background: #fdecea; color: #b3261e; }
+    .b-badge.warn { background: #fffbe6; color: #8a6d00; }
+    .batch-log {
+      font-family: monospace; font-size: 11.5px; line-height: 1.6; white-space: pre-wrap;
+      background: #1f2430; color: #dfe6f3; padding: 10px 12px; border-radius: var(--radius);
+      max-height: 220px; overflow: auto;
+    }
   </style>
 </head>
 <body>
@@ -249,6 +284,7 @@ INDEX_HTML = r'''<!DOCTYPE html>
         <button class="btn" id="btnConfig" title="编辑当前数据源接口注册表">⚙ 注册表</button>
         <button class="btn" id="btnToken" title="查看联调密钥/Token">🔑 Token</button>
         <button class="btn" id="btnCalls" title="查看调用记录">📊 调用记录</button>
+        <button class="btn" id="btnBatch" title="从本地文件夹批量上传/覆盖报文">⬆ 批量导入</button>
         <button class="btn btn-success" id="btnReload" title="重新加载配置">🔄 重载</button>
       </div>
       <div class="workspace" id="workspace">
@@ -321,6 +357,78 @@ INDEX_HTML = r'''<!DOCTYPE html>
           </table>
         </div>
       </div>
+      <div class="workspace" id="batchPanel" style="display:none; flex-direction:column; padding:16px; overflow:auto;">
+        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
+          <strong style="font-size:15px;">⬆ 报文批量导入</strong>
+          <span style="font-size:12px; color:var(--text-muted);">本地文件夹 → 服务器 responses 目录（先预演，确认后再执行）</span>
+          <span style="flex:1;"></span>
+          <button class="btn" id="batchBack">← 返回报文管理</button>
+        </div>
+
+        <div class="batch-card">
+          <div class="batch-card-title">1. 选择导入范围</div>
+          <div class="scope-tabs" id="batchScopeTabs">
+            <button type="button" data-scope="all">全部数据源</button>
+            <button type="button" data-scope="source">指定数据源</button>
+            <button type="button" data-scope="api">指定接口</button>
+          </div>
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-top:10px;">
+            <select id="batchSource" style="padding:6px 10px; font-size:13px; border:1px solid var(--border); border-radius:var(--radius);"></select>
+            <select id="batchApi" style="padding:6px 10px; font-size:13px; border:1px solid var(--border); border-radius:var(--radius);"></select>
+            <span style="font-size:12px; color:var(--text-muted);">映射到</span>
+            <code id="batchTarget" style="font-size:12px; background:#f5f7fa; padding:4px 8px; border-radius:var(--radius);">responses/</code>
+          </div>
+          <div id="batchScopeHint" style="font-size:11px; color:var(--text-muted); margin-top:8px;"></div>
+        </div>
+
+        <div class="batch-card">
+          <div class="batch-card-title">2. 选择本地文件夹</div>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <div class="dropzone" id="batchDrop">
+              <div style="font-size:13px;">把文件夹拖到这里</div>
+              <div style="font-size:11px; color:var(--text-muted); margin:6px 0;">或</div>
+              <div style="display:flex; gap:8px; justify-content:center;">
+                <button class="btn btn-outline" id="batchPickDir">选择文件夹</button>
+                <button class="btn" id="batchPickFiles">选择文件</button>
+              </div>
+              <div style="font-size:11px; color:var(--text-muted); margin-top:8px;">自动跳过 ._* / .DS_Store / 非 .json</div>
+            </div>
+            <div style="flex:1; min-width:250px;">
+              <div class="batch-card-title" style="margin-bottom:8px;">覆盖策略</div>
+              <label class="radio-row"><input type="radio" name="batchPolicy" value="overwrite" checked>覆盖已存在（内容相同则跳过）</label>
+              <label class="radio-row"><input type="radio" name="batchPolicy" value="addonly">仅新增（已存在的跳过）</label>
+              <label class="radio-row"><input type="radio" name="batchPolicy" value="mirror">镜像同步（删除本地没有的）<span style="color:var(--danger); font-size:11px;">危险</span></label>
+              <div style="font-size:11px; color:var(--text-muted); margin-top:6px;">_default.json 永不删除</div>
+              <div id="batchPicked" style="font-size:12px; margin-top:10px; color:var(--text-muted);">尚未选择文件</div>
+              <button class="btn btn-primary" id="batchPlan" style="margin-top:8px;" disabled>🔍 开始预演</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="batch-card" id="batchResultCard" style="display:none;">
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:10px;">
+            <div class="batch-card-title" style="margin:0;">3. 预演结果</div>
+            <span id="batchSummary" style="font-size:12px; color:var(--text-muted);"></span>
+            <span style="flex:1;"></span>
+            <label style="font-size:12px; display:flex; align-items:center; gap:4px; color:var(--text-muted);">
+              <input type="checkbox" id="batchOnlyChange" style="width:auto;">只看有变化的
+            </label>
+          </div>
+          <div class="batch-rows" id="batchRows"></div>
+          <div id="batchIssues" style="font-size:11.5px; color:var(--text-muted); margin-top:8px;"></div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:12px; padding-top:12px; border-top:1px solid var(--border);">
+            <button class="btn" id="batchBackups">🕘 历史备份</button>
+            <button class="btn" id="batchRollback">↩ 回滚上次导入</button>
+            <span style="flex:1;"></span>
+            <button class="btn" id="batchReplan">重新预演</button>
+            <button class="btn btn-danger" id="batchApply">执行导入</button>
+          </div>
+        </div>
+
+        <div id="batchLog" class="batch-log" style="display:none;"></div>
+      </div>
+      <input type="file" id="batchPickerDir" webkitdirectory directory multiple style="display:none;">
+      <input type="file" id="batchPickerFiles" multiple style="display:none;">
       <div class="status-bar" id="statusBar">就绪</div>
     </div>
   </div>
@@ -873,6 +981,7 @@ INDEX_HTML = r'''<!DOCTYPE html>
       $('editor').value = ''; $('editorInfo').innerHTML = '';
       $('btnPreview').disabled = true; $('btnCopyCurl').disabled = true;
       hideCalls();
+      hideBatch();
       await loadApis();
     };
     $('callRefresh').onclick = loadCalls;
@@ -980,6 +1089,368 @@ INDEX_HTML = r'''<!DOCTYPE html>
       setInterval(tick, 1000);
     })();
 
+    // -------------------------------------------------------- 报文批量导入
+    state.batch = { scope: 'api', files: [], plan: null, lastBackup: '' };
+
+    function batchPolicy() {
+      const el = document.querySelector('input[name="batchPolicy"]:checked');
+      return el ? el.value : 'overwrite';
+    }
+
+    function batchScopeLabel() {
+      const s = state.batch.scope;
+      if (s === 'all') return 'ALL';
+      if (s === 'source') return $('batchSource').value;
+      return $('batchSource').value + '/' + $('batchApi').value;
+    }
+
+    function updateBatchTarget() {
+      const s = state.batch.scope;
+      const src = $('batchSource').value || '';
+      const api = $('batchApi').value || '';
+      let text = 'responses/';
+      let hint = '本地文件夹里直接放 <数据源>/<接口>/<文件>.json 三层结构（选中 responses 目录即可）';
+      if (s === 'source') {
+        text = 'responses/' + src + '/';
+        hint = '本地文件夹里直接放 <接口>/<文件>.json（选中 ' + src + ' 的报文目录即可）';
+      } else if (s === 'api') {
+        text = 'responses/' + src + '/' + api + '/';
+        hint = '本地文件夹里的 .json 全部导入接口 ' + api + '，平铺即可，无需再套目录';
+      }
+      $('batchTarget').textContent = text;
+      $('batchScopeHint').textContent = hint;
+      $('batchSource').disabled = (s === 'all');
+      $('batchApi').disabled = (s !== 'api');
+      document.querySelectorAll('#batchScopeTabs button').forEach(b => {
+        b.classList.toggle('on', b.dataset.scope === s);
+      });
+    }
+
+    async function refreshBatchApis() {
+      const code = $('batchSource').value;
+      const r = await fetchJSON('/admin/api/apis?source=' + encodeURIComponent(code));
+      const apis = (r.ok && r.data.Result) || [];
+      $('batchApi').innerHTML = apis.map(a =>
+        `<option value="${escapeHtml(a.apiCode)}">${escapeHtml(a.apiCode)} ${escapeHtml(a.name || '')}</option>`).join('');
+      updateBatchTarget();
+    }
+
+    function showBatch() {
+      $('workspace').style.display = 'none';
+      $('callsPanel').style.display = 'none';
+      $('batchPanel').style.display = 'flex';
+      const sel = $('batchSource');
+      sel.innerHTML = state.sources.map(s =>
+        `<option value="${escapeHtml(s.code)}">${escapeHtml(s.name)}（${escapeHtml(s.code)}）</option>`).join('');
+      sel.value = state.source || (state.sources[0] ? state.sources[0].code : '');
+      refreshBatchApis();
+      setStatus('批量导入：先选范围与本地文件夹，预演不影响任何文件');
+    }
+
+    function hideBatch() {
+      $('batchPanel').style.display = 'none';
+      $('workspace').style.display = 'flex';
+    }
+
+    async function collectEntry(entry, prefix, out) {
+      if (entry.isFile) {
+        const f = await new Promise((res) => entry.file(res, () => res(null)));
+        if (!f) return;
+        try { Object.defineProperty(f, 'webkitRelativePath', { value: prefix + entry.name }); }
+        catch (err) { /* 部分浏览器不可定义，退回 f.name */ }
+        out.push(f);
+      } else if (entry.isDirectory) {
+        const reader = entry.createReader();
+        const entries = await new Promise((res) => {
+          const acc = [];
+          const read = () => reader.readEntries(batch => {
+            if (!batch.length) { res(acc); return; }
+            for (const e of batch) acc.push(e);
+            read();
+          }, () => res(acc));
+          read();
+        });
+        for (const en of entries) await collectEntry(en, prefix + entry.name + '/', out);
+      }
+    }
+
+    async function readBatchFileObjects(list) {
+      const picked = [];
+      const skipped = [];
+      for (const f of list) {
+        const rel = f.webkitRelativePath || f.name;
+        const base = rel.split('/').pop();
+        if (base.startsWith('.')) { skipped.push(rel + '（隐藏文件）'); continue; }
+        if (!/\.json$/i.test(base)) { skipped.push(rel + '（非 .json）'); continue; }
+        picked.push({ file: f, rel: rel, size: f.size });
+      }
+      const out = new Array(picked.length);
+      let idx = 0;
+      async function worker() {
+        while (idx < picked.length) {
+          const i = idx++;
+          const p = picked[i];
+          let text = null;
+          try { text = await p.file.text(); } catch (e) { text = null; }
+          if (typeof text === 'string') out[i] = { path: p.rel, size: p.size, content: text };
+          else skipped.push(p.rel + '（读取失败）');
+        }
+      }
+      const n = Math.max(1, Math.min(6, picked.length));
+      await Promise.all(Array.from({ length: n }, worker));
+      return { files: out.filter(Boolean), skipped: skipped };
+    }
+
+    async function acceptBatchFiles(list) {
+      if (!list || !list.length) { toast('没有取到文件', 'error'); return; }
+      setStatus('正在读取本地文件…');
+      const res = await readBatchFileObjects(Array.from(list));
+      state.batch.files = res.files;
+      state.batch.plan = null;
+      $('batchResultCard').style.display = 'none';
+      $('batchLog').style.display = 'none';
+      const total = res.files.length;
+      $('batchPicked').innerHTML = total
+        ? '已选择 <b>' + total + '</b> 个 .json 文件' + (res.skipped.length ? '，过滤 ' + res.skipped.length + ' 个' : '')
+        : '未识别到可导入的 .json 文件';
+      $('batchPlan').disabled = !total;
+      setStatus(total ? '已读取 ' + total + ' 个文件，点「开始预演」' : '未读取到可导入文件');
+      if (res.skipped.length) toast('已过滤 ' + res.skipped.length + ' 个文件（隐藏文件 / 非 .json）', 'error');
+    }
+
+    function batchPayload(extra) {
+      const p = {
+        scope: state.batch.scope,
+        source: $('batchSource').value,
+        api: $('batchApi').value,
+        policy: batchPolicy(),
+        files: state.batch.files
+      };
+      return Object.assign(p, extra || {});
+    }
+
+    function fmtSize(n) {
+      if (!n) return '—';
+      if (n < 1024) return n + ' B';
+      return (n / 1024).toFixed(1) + ' KB';
+    }
+
+    function badgeText(action) {
+      return { new: '新增', overwrite: '覆盖', same: '无变化', skip: '跳过' }[action] || action;
+    }
+
+    function batchLogLine(text) {
+      const el = $('batchLog');
+      el.style.display = 'block';
+      el.textContent += text + '\n';
+      el.scrollTop = el.scrollHeight;
+    }
+
+    async function runBatchPlan() {
+      if (!state.batch.files.length) { toast('请先选择本地文件夹', 'error'); return; }
+      $('batchPlan').disabled = true;
+      $('batchReplan').disabled = true;
+      if (!state.batch.plan) $('batchLog').style.display = 'none';
+      setStatus('正在预演（不会修改任何文件）…');
+      const r = await fetchJSON('/admin/api/batch/plan', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(batchPayload())
+      });
+      $('batchPlan').disabled = false;
+      $('batchReplan').disabled = false;
+      if (!r.ok) {
+        toast((r.data && r.data.Message) || '预演失败', 'error');
+        batchLogLine('✕ 预演失败：' + ((r.data && r.data.Message) || '未知错误'));
+        setStatus('预演失败');
+        return;
+      }
+      state.batch.plan = r.data.Result;
+      renderBatchPlan();
+      setStatus('预演完成，未修改任何文件');
+    }
+
+    function renderBatchPlan() {
+      const plan = state.batch.plan;
+      if (!plan) return;
+      const s = plan.summary || {};
+      $('batchResultCard').style.display = 'block';
+      $('batchSummary').textContent = `共 ${s.total || 0} 个文件 · 新增 ${s.new || 0} · 覆盖 ${s.overwrite || 0}`
+        + ` · 无变化 ${s.same || 0} · 跳过 ${s.skip || 0}` + (s.delete ? ' · 待删除 ' + s.delete : '');
+      const onlyChange = $('batchOnlyChange').checked;
+      const rows = (plan.items || [])
+        .filter(it => !onlyChange || it.action !== 'same')
+        .map(it => `
+          <div class="batch-row">
+            <span class="bn" title="${escapeHtml(it.name)}">${escapeHtml(it.name)}</span>
+            <span class="bp">${escapeHtml(it.rel)}</span>
+            <span class="bs">${it.action === 'new' ? '' : fmtSize(it.oldSize) + ' → '}${fmtSize(it.newSize)}</span>
+            <span class="b-badge ${it.action}">${badgeText(it.action)}</span>
+          </div>`).join('');
+      const delRows = (plan.toDelete || []).map(d => `
+        <div class="batch-row">
+          <span class="bn">${escapeHtml(d.rel.split('/').pop())}</span>
+          <span class="bp">${escapeHtml(d.rel)}</span>
+          <span class="bs">${fmtSize(d.size)}</span>
+          <span class="b-badge skip">将删除</span>
+        </div>`).join('');
+      $('batchRows').innerHTML = (rows + delRows)
+        || '<div class="empty" style="padding:14px;">没有需要处理的文件</div>';
+
+      const issues = [];
+      (plan.warnings || []).forEach(w => issues.push('⚠ ' + w.path + '：' + w.reason));
+      (plan.skipped || []).forEach(w => issues.push('✕ ' + w.path + '：' + w.reason));
+      $('batchIssues').innerHTML = issues.length
+        ? `<div style="margin-bottom:4px;">${issues.length} 条提示（不影响其余文件执行）</div>`
+          + issues.slice(0, 20).map(x => '<div>' + escapeHtml(x) + '</div>').join('')
+          + (issues.length > 20 ? `<div>… 其余 ${issues.length - 20} 条见执行日志</div>` : '')
+        : '';
+
+      const changes = (s.new || 0) + (s.overwrite || 0);
+      $('batchApply').textContent = s.delete
+        ? `执行导入（${changes} 个变更 + 删除 ${s.delete} 个）`
+        : `执行导入（${changes} 个变更）`;
+      $('batchApply').disabled = !(changes + (s.delete || 0));
+    }
+
+    async function applyBatch() {
+      if (!state.batch.plan) { toast('请先预演', 'error'); return; }
+      const policy = batchPolicy();
+      const extra = { confirm: true };
+      if (policy === 'mirror') {
+        const label = batchScopeLabel();
+        const v = prompt('镜像同步会删除服务器上「' + label + '」范围内、本地没有的报文（_default.json 除外）。\n\n请输入 ' + label + ' 以确认：');
+        if (v === null) return;
+        if (v.trim() !== label) { toast('确认标识不匹配，已取消', 'error'); return; }
+        extra.mirrorConfirm = v.trim();
+      }
+      $('batchApply').disabled = true;
+      $('batchLog').textContent = '';
+      batchLogLine('[' + new Date().toLocaleTimeString() + '] 开始导入 · 范围 ' + batchScopeLabel() + ' · 策略 ' + policy);
+      setStatus('正在导入…');
+      const r = await fetchJSON('/admin/api/batch/apply', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(batchPayload(extra))
+      });
+      $('batchApply').disabled = false;
+      if (!r.ok) {
+        const msg = (r.data && r.data.Message) || '导入失败';
+        batchLogLine('✕ ' + msg);
+        toast(msg, 'error');
+        setStatus('导入失败');
+        return;
+      }
+      const res = r.data.Result || {};
+      state.batch.lastBackup = res.backupId || '';
+      batchLogLine('✓ 写入 ' + (res.written || 0) + ' 个，删除 ' + (res.deleted || 0) + ' 个');
+      if (res.backupId) batchLogLine('备份编号：' + res.backupId + '（可一键回滚）');
+      (res.failed || []).forEach(f => batchLogLine('✕ ' + f.rel + '：' + f.error));
+      (res.warnings || []).forEach(w => batchLogLine('⚠ ' + w.path + '：' + w.reason));
+      (res.skipped || []).forEach(w => batchLogLine('- 跳过 ' + w.path + '：' + w.reason));
+      batchLogLine('服务端已自动热重载，报文即刻生效。');
+      toast((r.data && r.data.Message) || '导入完成');
+      setStatus('导入完成');
+      if (state.currentApi) await loadFiles(state.currentApi);
+      await runBatchPlan();
+    }
+
+    async function rollbackBatch() {
+      let id = state.batch.lastBackup;
+      if (!id) {
+        const rb = await fetchJSON('/admin/api/batch/backups');
+        const usable = ((rb.ok && rb.data.Result) || []).filter(b => !b.rolledBack);
+        if (!usable.length) { toast('没有可回滚的备份', 'error'); return; }
+        id = usable[0].backupId;
+      }
+      if (!confirm('确定回滚备份 ' + id + ' 吗？\n覆盖的文件会还原，本次新增的文件会被删除。')) return;
+      setStatus('正在回滚…');
+      const r = await fetchJSON('/admin/api/batch/rollback?backupId=' + encodeURIComponent(id), { method: 'POST' });
+      if (!r.ok) {
+        toast((r.data && r.data.Message) || '回滚失败', 'error');
+        setStatus('回滚失败');
+        return;
+      }
+      const res = r.data.Result || {};
+      batchLogLine('↩ 回滚 ' + id + '：还原 ' + (res.restored || 0) + ' 个，移除 ' + (res.removed || 0) + ' 个');
+      toast((r.data && r.data.Message) || '回滚完成');
+      setStatus('回滚完成');
+      state.batch.lastBackup = '';
+      if (state.currentApi) await loadFiles(state.currentApi);
+      await runBatchPlan();
+    }
+
+    async function showBatchBackups() {
+      const r = await fetchJSON('/admin/api/batch/backups');
+      const list = (r.ok && r.data.Result) || [];
+      $('modalTitle').textContent = '🕘 批量导入历史备份';
+      const rows = list.length ? list.map(b => {
+        const c = b.counts || {};
+        const parts = [];
+        if (c.new) parts.push('新增 ' + c.new);
+        if (c.overwrite) parts.push('覆盖 ' + c.overwrite);
+        if (c.delete) parts.push('删除 ' + c.delete);
+        const title = b.backupId + (b.rolledBack ? '（已回滚）' : '');
+        const detail = [b.time, b.api, parts.join(' / ') || '无变更'].filter(Boolean).join(' · ');
+        return `<div class="kv"><label>${escapeHtml(title)}</label><code>${escapeHtml(detail)}</code>`
+          + (b.rolledBack ? '' : `<div class="copy-row"><button class="btn" data-rollback="${escapeHtml(b.backupId)}">↩ 回滚这一批</button></div>`)
+          + '</div>';
+      }).join('') : '<div class="kv">暂无备份记录</div>';
+      $('modalBody').innerHTML = '<div style="font-size:12px;color:var(--text-muted);margin-bottom:10px;">'
+        + '仅保留最近 10 次，存于服务器 logs/backup/ 下；免费云实例重启后备份会丢失。</div>' + rows;
+      $('modalBody').querySelectorAll('button[data-rollback]').forEach(btn => {
+        btn.onclick = async () => {
+          state.batch.lastBackup = btn.dataset.rollback;
+          hideModal('modalMask');
+          await rollbackBatch();
+        };
+      });
+      showModal('modalMask');
+    }
+
+    $('btnBatch').onclick = showBatch;
+    $('batchBack').onclick = hideBatch;
+    $('batchScopeTabs').addEventListener('click', e => {
+      const b = e.target.closest('button[data-scope]');
+      if (!b) return;
+      state.batch.scope = b.dataset.scope;
+      updateBatchTarget();
+    });
+    $('batchSource').onchange = refreshBatchApis;
+    $('batchApi').onchange = updateBatchTarget;
+    $('batchPickDir').onclick = () => $('batchPickerDir').click();
+    $('batchPickFiles').onclick = () => $('batchPickerFiles').click();
+    $('batchPickerDir').onchange = (e) => { acceptBatchFiles(e.target.files); e.target.value = ''; };
+    $('batchPickerFiles').onchange = (e) => { acceptBatchFiles(e.target.files); e.target.value = ''; };
+    $('batchPlan').onclick = runBatchPlan;
+    $('batchReplan').onclick = runBatchPlan;
+    $('batchApply').onclick = applyBatch;
+    $('batchOnlyChange').onchange = renderBatchPlan;
+    $('batchRollback').onclick = rollbackBatch;
+    $('batchBackups').onclick = showBatchBackups;
+    document.querySelectorAll('input[name="batchPolicy"]').forEach(el => {
+      el.onchange = () => { if (state.batch.plan) renderBatchPlan(); };
+    });
+    (function bindBatchDrop() {
+      const dz = $('batchDrop');
+      const stop = e => { e.preventDefault(); e.stopPropagation(); };
+      ['dragenter', 'dragover'].forEach(ev => dz.addEventListener(ev, e => { stop(e); dz.classList.add('over'); }));
+      ['dragleave', 'drop'].forEach(ev => dz.addEventListener(ev, e => { stop(e); dz.classList.remove('over'); }));
+      dz.addEventListener('drop', async e => {
+        const dt = e.dataTransfer;
+        const picked = [];
+        if (dt && dt.items && dt.items.length && dt.items[0].webkitGetAsEntry) {
+          const entries = [];
+          for (const it of dt.items) {
+            const en = it.webkitGetAsEntry && it.webkitGetAsEntry();
+            if (en) entries.push(en);
+          }
+          for (const en of entries) await collectEntry(en, '', picked);
+        } else if (dt && dt.files) {
+          for (const f of dt.files) picked.push(f);
+        }
+        acceptBatchFiles(picked);
+      });
+    })();
+
     // 运行信息徽章：悬浮由 CSS 处理，点击可固定显示（兼容触屏）
     (function () {
       const badge = $('serverInfoBadge');
@@ -1007,6 +1478,46 @@ def _safe_name(name):
     if not _SAFE_NAME_RE.match(name):
         return None
     return name
+
+
+# --------------------------------------------------------------- 批量导入限制
+BATCH_MAX_FILES = 800                      # 单次最多文件数
+BATCH_MAX_FILE_BYTES = 2 * 1024 * 1024     # 单文件最大 2MB
+BATCH_MAX_BODY_BYTES = 12 * 1024 * 1024    # 请求体最大 12MB（含全部文件内容）
+BATCH_KEEP_BACKUPS = 10                    # 备份目录保留份数
+BATCH_POLICIES = ("overwrite", "addonly", "mirror")
+BATCH_SCOPES = ("all", "source", "api")
+BATCH_PROTECTED_NAME = "_default.json"     # 任何情况下都不删除
+_BATCH_ID_RE = re.compile(r'^[0-9A-Za-z_\-]+$')
+
+
+def _json_same(text_a, text_b):
+    """语义比较两段 JSON 文本（键顺序无关）。任一方非法则视为不同。"""
+    try:
+        return json.loads(text_a) == json.loads(text_b)
+    except Exception:
+        return False
+
+
+_SEGMENT_BAD_RE = re.compile(r'[\x00-\x1f]')
+
+
+def _safe_segment(seg):
+    """校验单个目录层级（如接口编号）：禁止空值、.. 、路径分隔符、隐藏目录。
+
+    批量导入的「接口编号」可能直接来自请求参数，必须单独校验，
+    否则 os.path.join(base, api) 会被 ../.. 越出 responses 目录。
+    """
+    if not seg or not isinstance(seg, str):
+        return None
+    seg = seg.strip()
+    if not seg or seg in (".", "..") or seg.startswith("."):
+        return None
+    if "/" in seg or "\\" in seg or ".." in seg:
+        return None
+    if _SEGMENT_BAD_RE.search(seg):
+        return None
+    return seg
 
 
 class AdminUIHandler(object):
@@ -1389,6 +1900,492 @@ class AdminUIHandler(object):
             lines.append("  -H '%s: %s'" % (k, v))
         curl = " \\\n".join(lines)
         return self._ok(curl, "生成成功")
+
+    # ------------------------------------------------------------ 批量导入
+    def _backup_root(self):
+        """备份根目录（logs/backup），与日志目录同源。"""
+        log_conf = (self.config or {}).get("log") or {}
+        d = log_conf.get("dir", "logs")
+        if not os.path.isabs(d):
+            d = os.path.join(self.base_dir, d)
+        return os.path.join(d, "backup")
+
+    def _source_dir_map(self):
+        """{数据源 code: 报文根目录}"""
+        result = {}
+        for src in self.registry_manager.registry.sources:
+            result[src.code] = src.response_store.dir
+        return result
+
+    def _api_dir_abs(self, source_code, api_code):
+        """按数据源 code 解析接口目录（不依赖 _resolve_source 的默认兜底）。"""
+        dir_map = self._source_dir_map()
+        base = dir_map.get(source_code)
+        if base is None:
+            return None
+        return os.path.join(base, api_code)
+
+    def _registered_api_codes(self, source_code):
+        src = self.registry_manager.registry.find_source(source_code)
+        if src is None:
+            return None
+        return set(a.api_code for a in src.apis)
+
+    def _resolve_batch_targets(self, scope, source, api_code, files):
+        """把上传的相对路径解析为目标三元组。
+
+        返回 (targets, skipped, warnings)：
+        - targets: [{source, api, name, rel, content, size}]
+        - skipped: [{path, reason}]
+        - warnings: [{path, reason}]
+        """
+        targets, skipped, warnings = [], [], []
+        dir_map = self._source_dir_map()
+        root_name = os.path.basename(self.responses_dir.rstrip(os.sep)) or "responses"
+        seen = {}
+
+        for item in files:
+            if not isinstance(item, dict):
+                skipped.append({"path": "", "reason": "非法条目（非对象）"})
+                continue
+            raw_path = item.get("path") or item.get("name") or ""
+            rel = str(raw_path).replace("\\", "/").lstrip("/")
+            parts = [p for p in rel.split("/") if p not in ("", ".")]
+            if not parts:
+                skipped.append({"path": rel, "reason": "空路径"})
+                continue
+            if any(p == ".." for p in parts):
+                skipped.append({"path": rel, "reason": "路径含 ..，已拒绝"})
+                continue
+            hidden = [p for p in parts if p.startswith(".")]
+            if hidden:
+                skipped.append({"path": rel, "reason": "隐藏文件/目录（%s），已跳过" % hidden[0]})
+                continue
+            # 用户在本地可能直接选中 responses 目录，最外层同名则剥离
+            if len(parts) > 1 and parts[0].lower() == root_name.lower():
+                parts = parts[1:]
+            if not parts:
+                skipped.append({"path": rel, "reason": "仅有目录层级，缺少文件名"})
+                continue
+
+            name = parts[-1]
+            rest = parts[:-1]
+            src_code, api = source, api_code
+            if scope == "all":
+                if len(rest) < 2:
+                    skipped.append({
+                        "path": rel,
+                        "reason": "路径层级不足，需 <数据源>/<接口>/<文件>.json"})
+                    continue
+                src_code, api = rest[-2], rest[-1]
+                if len(rest) > 2:
+                    warnings.append({"path": rel, "reason": "多余的上级目录已忽略，按最后两层解析"})
+            elif scope == "source":
+                if not rest:
+                    skipped.append({"path": rel, "reason": "路径层级不足，需 <接口>/<文件>.json"})
+                    continue
+                api = rest[-1]
+                if len(rest) > 1:
+                    warnings.append({"path": rel, "reason": "多余的上级目录已忽略，按最后两层解析"})
+            else:  # api：整目录平铺导入指定接口
+                if rest:
+                    warnings.append({"path": rel, "reason": "冗余目录前缀已剥离"})
+
+            # 接口编号同样要过安全校验（可能来自上传路径，禁止 ../.. 越权）
+            safe_api = _safe_segment(api)
+            if safe_api is None:
+                skipped.append({"path": rel, "reason": "接口编号不合法：%s" % (api or "(空)")})
+                continue
+            api = safe_api
+
+            safe = _safe_name(name)
+            if safe is None:
+                if name.startswith("."):
+                    reason = "隐藏文件（如 ._xxx / .DS_Store），已跳过"
+                elif not name.lower().endswith(".json"):
+                    reason = "非 .json 文件，已跳过"
+                else:
+                    reason = "文件名不合法（含路径分隔符或保留字符），已跳过"
+                skipped.append({"path": rel, "reason": reason})
+                continue
+
+            content = item.get("content")
+            if not isinstance(content, str):
+                skipped.append({"path": rel, "reason": "缺少文件内容"})
+                continue
+            size = len(content.encode("utf-8"))
+            if size > BATCH_MAX_FILE_BYTES:
+                skipped.append({"path": rel, "reason": "单文件超过 %d MB 上限" % (BATCH_MAX_FILE_BYTES // 1048576)})
+                continue
+            try:
+                json.loads(content)
+            except ValueError as exc:
+                skipped.append({"path": rel, "reason": "内容不是合法 JSON：%s" % exc})
+                continue
+
+            if src_code not in dir_map:
+                skipped.append({"path": rel, "reason": "未知数据源：%s" % (src_code or "(空)")})
+                continue
+            full_rel = "%s/%s/%s" % (src_code, api, safe)
+            if full_rel in seen:
+                warnings.append({"path": rel, "reason": "同一目标重复出现，以前者为准"})
+                continue
+            seen[full_rel] = True
+            targets.append({
+                "source": src_code, "api": api, "name": safe,
+                "rel": full_rel, "content": content, "size": size,
+            })
+        return targets, skipped, warnings
+
+    def _existing_names(self, target, dir_map):
+        """接口目录下已有的 .json 文件名集合（排除备份/临时文件）。"""
+        api_dir = os.path.join(dir_map[target["source"]], target["api"])
+        names = {}
+        if os.path.isdir(api_dir):
+            for fn in os.listdir(api_dir):
+                if not fn.endswith(".json") or fn.startswith("."):
+                    continue
+                path = os.path.join(api_dir, fn)
+                if os.path.isfile(path):
+                    names[fn] = path
+        return api_dir, names
+
+    def _compute_batch(self, scope, source, api_code, policy, files):
+        """计算每个文件的动作。返回 (items, skipped, warnings, toDelete, unregistered, dir_map)"""
+        dir_map = self._source_dir_map()
+        targets, skipped, warnings = self._resolve_batch_targets(scope, source, api_code, files)
+        items, to_delete, unregistered = [], [], []
+
+        for target in targets:
+            api_dir, names = self._existing_names(target, dir_map)
+            dest = os.path.join(api_dir, target["name"])
+            exists = target["name"] in names
+            codes = self._registered_api_codes(target["source"])
+            if codes is not None and target["api"] not in codes:
+                unregistered.append({"path": target["rel"], "reason": "接口 %s 未在注册表中登记，将自动创建目录" % target["api"]})
+            action, reason = "new", "服务器上不存在"
+            if exists:
+                try:
+                    with open(dest, "r", encoding="utf-8") as fp:
+                        old_text = fp.read()
+                except Exception:
+                    old_text = ""
+                if _json_same(old_text, target["content"]):
+                    action, reason = "same", "内容一致，跳过"
+                elif policy == "addonly":
+                    action, reason = "skip", "已存在（仅新增策略）"
+                else:
+                    action, reason = "overwrite", "内容不同，覆盖"
+            items.append({
+                "source": target["source"], "api": target["api"], "name": target["name"],
+                "rel": target["rel"], "action": action, "reason": reason,
+                "oldSize": os.path.getsize(dest) if exists else 0, "newSize": target["size"],
+                "_content": target["content"],
+            })
+
+        if policy == "mirror":
+            upload_set = set((i["source"], i["api"], i["name"]) for i in items)
+            for source_code, api, name, path in self._scope_existing_files(scope, source, api_code):
+                if name == BATCH_PROTECTED_NAME:
+                    continue
+                if (source_code, api, name) in upload_set:
+                    continue
+                to_delete.append({
+                    "source": source_code, "api": api, "name": name,
+                    "rel": "%s/%s/%s" % (source_code, api, name),
+                    "size": os.path.getsize(path), "path": path,
+                })
+        return items, skipped, warnings, to_delete, unregistered, dir_map
+
+    def _scope_existing_files(self, scope, source, api_code):
+        """枚举范围内磁盘上已有的报文文件，返回 [(source, api, name, path)]。"""
+        dir_map = self._source_dir_map()
+        found = []
+        if scope == "api":
+            source_codes = [source] if source in dir_map else []
+            api_filter = [api_code]
+        elif scope == "source":
+            source_codes = [source] if source in dir_map else []
+            api_filter = None
+        else:
+            source_codes = list(dir_map.keys())
+            api_filter = None
+        for code in source_codes:
+            base = dir_map[code]
+            if not os.path.isdir(base):
+                continue
+            for api_dir_name in sorted(os.listdir(base)):
+                if api_dir_name.startswith("."):
+                    continue
+                if api_filter is not None and api_dir_name not in api_filter:
+                    continue
+                api_dir = os.path.join(base, api_dir_name)
+                if not os.path.isdir(api_dir):
+                    continue
+                for fn in sorted(os.listdir(api_dir)):
+                    if not fn.endswith(".json") or fn.startswith("."):
+                        continue
+                    path = os.path.join(api_dir, fn)
+                    if os.path.isfile(path):
+                        found.append((code, api_dir_name, fn, path))
+        return found
+
+    def batch_plan(self, scope, source, api_code, policy, files):
+        """只读预演：不写任何文件，返回将要执行的动作明细。"""
+        scope = (scope or "api").strip()
+        policy = (policy or "overwrite").strip()
+        if scope not in BATCH_SCOPES:
+            return self._error("非法范围: %s（可选 %s）" % (scope, "/".join(BATCH_SCOPES)))
+        if policy not in BATCH_POLICIES:
+            return self._error("非法策略: %s（可选 %s）" % (policy, "/".join(BATCH_POLICIES)))
+        if scope == "api":
+            api_code = _safe_segment(api_code)
+            if api_code is None:
+                return self._error("非法接口编号: %s" % (api_code or "(空)"))
+        if not isinstance(files, list) or not files:
+            return self._error("files 不能为空")
+        if len(files) > BATCH_MAX_FILES:
+            return self._error("单次最多 %d 个文件，当前 %d 个，请分批上传" % (BATCH_MAX_FILES, len(files)))
+
+        items, skipped, warnings, to_delete, unregistered, _ = self._compute_batch(
+            scope, source, api_code, policy, files)
+        summary = {"total": len(files), "new": 0, "overwrite": 0, "same": 0, "skip": 0,
+                   "delete": len(to_delete), "rejected": len(skipped),
+                   "warning": len(warnings) + len(unregistered)}
+        for it in items:
+            summary[it["action"]] = summary.get(it["action"], 0) + 1
+        for it in items:
+            it.pop("_content", None)
+        return self._ok({
+            "scope": scope, "policy": policy,
+            "summary": summary,
+            "items": items,
+            "skipped": skipped,
+            "warnings": warnings + unregistered,
+            "toDelete": [{"rel": d["rel"], "size": d["size"]} for d in to_delete],
+        }, "预演完成，未修改任何文件")
+
+    def _write_backup(self, backup_dir, rel, text):
+        path = os.path.join(backup_dir, rel)
+        parent = os.path.dirname(path)
+        if parent and not os.path.isdir(parent):
+            os.makedirs(parent, exist_ok=True)
+        with open(path, "w", encoding="utf-8") as fp:
+            fp.write(text)
+
+    def _prune_backups(self):
+        """只保留最近 BATCH_KEEP_BACKUPS 份备份。"""
+        root = self._backup_root()
+        if not os.path.isdir(root):
+            return
+        dirs = sorted(d for d in os.listdir(root) if os.path.isdir(os.path.join(root, d)))
+        stale = dirs[:-BATCH_KEEP_BACKUPS] if len(dirs) > BATCH_KEEP_BACKUPS else []
+        for old in stale:
+            try:
+                shutil.rmtree(os.path.join(root, old))
+            except Exception:
+                logger.exception("清理旧备份失败: %s", old)
+
+    def batch_apply(self, scope, source, api_code, policy, files, confirm=False, mirror_confirm=""):
+        """执行批量导入：写盘前先备份，返回 backupId 供回滚。"""
+        if not confirm:
+            return self._error("缺少确认标记（confirm=true），已拒绝执行")
+        scope = (scope or "api").strip()
+        policy = (policy or "overwrite").strip()
+        if scope not in BATCH_SCOPES:
+            return self._error("非法范围: %s" % scope)
+        if policy not in BATCH_POLICIES:
+            return self._error("非法策略: %s" % policy)
+        if scope == "api":
+            api_code = _safe_segment(api_code)
+            if api_code is None:
+                return self._error("非法接口编号: %s" % (api_code or "(空)"))
+        if not isinstance(files, list) or not files:
+            return self._error("files 不能为空")
+        if len(files) > BATCH_MAX_FILES:
+            return self._error("单次最多 %d 个文件，当前 %d 个" % (BATCH_MAX_FILES, len(files)))
+
+        items, skipped, warnings, to_delete, unregistered, dir_map = self._compute_batch(
+            scope, source, api_code, policy, files)
+
+        if to_delete:
+            expect = self._mirror_label(scope, source, api_code)
+            if (mirror_confirm or "").strip() != expect:
+                return self._error(
+                    "镜像同步将删除 %d 个文件，请输入确认标识「%s」后重试" % (len(to_delete), expect))
+
+        todo = [it for it in items if it["action"] in ("new", "overwrite")]
+        if not todo and not to_delete:
+            return self._ok({"written": 0, "deleted": 0, "failed": [], "backupId": "",
+                             "summary": {"new": 0, "overwrite": 0, "same": len(items)},
+                             "skipped": skipped, "warnings": warnings + unregistered},
+                            "没有需要变更的文件")
+
+        backup_id = time.strftime("%Y%m%d-%H%M%S") + "-" + uuid.uuid4().hex[:6]
+        backup_dir = os.path.join(self._backup_root(), backup_id)
+        manifest = {"backupId": backup_id, "time": time.strftime("%Y-%m-%d %H:%M:%S"),
+                    "scope": scope, "source": source, "api": api_code, "policy": policy,
+                    "entries": [], "rolledBack": False}
+        written, deleted, failed = 0, 0, []
+
+        for it in todo:
+            api_dir = os.path.join(dir_map[it["source"]], it["api"])
+            dest = os.path.join(api_dir, it["name"])
+            rel = "responses/%s" % it["rel"]
+            try:
+                if not os.path.isdir(api_dir):
+                    os.makedirs(api_dir, exist_ok=True)
+                old_exists = os.path.isfile(dest)
+                if old_exists:
+                    with open(dest, "r", encoding="utf-8") as fp:
+                        self._write_backup(backup_dir, rel, fp.read())
+                parsed = json.loads(it["_content"])
+                tmp_path = dest + ".tmp"
+                with open(tmp_path, "w", encoding="utf-8") as fp:
+                    json.dump(parsed, fp, ensure_ascii=False, indent=2)
+                    fp.write("\n")
+                os.replace(tmp_path, dest)
+                written += 1
+                manifest["entries"].append({
+                    "rel": rel, "action": "new" if not old_exists else "overwrite",
+                    "api": it["api"], "name": it["name"], "backup": rel if old_exists else "",
+                })
+            except Exception as exc:
+                logger.exception("批量导入写入失败: %s", dest)
+                failed.append({"rel": it["rel"], "error": str(exc)})
+
+        for d in to_delete:
+            try:
+                if os.path.isfile(d["path"]):
+                    with open(d["path"], "r", encoding="utf-8") as fp:
+                        self._write_backup(backup_dir, "responses/%s" % d["rel"], fp.read())
+                    os.remove(d["path"])
+                    deleted += 1
+                    manifest["entries"].append({
+                        "rel": "responses/%s" % d["rel"], "action": "delete",
+                        "api": d["api"], "name": d["name"], "backup": "responses/%s" % d["rel"],
+                    })
+            except Exception as exc:
+                logger.exception("批量导入删除失败: %s", d["path"])
+                failed.append({"rel": d["rel"], "error": str(exc)})
+
+        try:
+            if not os.path.isdir(backup_dir):
+                os.makedirs(backup_dir, exist_ok=True)
+            with open(os.path.join(backup_dir, "manifest.json"), "w", encoding="utf-8") as fp:
+                json.dump(manifest, fp, ensure_ascii=False, indent=2)
+            self._prune_backups()
+        except Exception:
+            logger.exception("写入批量备份清单失败: %s", backup_dir)
+
+        try:
+            self.registry_manager.reload()
+        except Exception:
+            logger.exception("批量导入后热重载失败")
+
+        summary = {"new": 0, "overwrite": 0, "same": 0, "skip": 0}
+        for it in items:
+            summary[it["action"]] = summary.get(it["action"], 0) + 1
+        summary["rejected"] = len(skipped)
+        return self._ok({
+            "backupId": backup_id, "written": written, "deleted": deleted,
+            "failed": failed, "summary": summary,
+            "skipped": skipped, "warnings": warnings + unregistered,
+        }, "已导入 %d 个文件%s" % (written, "，删除 %d 个" % deleted if deleted else ""))
+
+    def _mirror_label(self, scope, source, api_code):
+        if scope == "all":
+            return "ALL"
+        if scope == "source":
+            return source
+        return "%s/%s" % (source, api_code)
+
+    def list_backups(self):
+        root = self._backup_root()
+        out = []
+        if os.path.isdir(root):
+            for name in sorted(os.listdir(root), reverse=True):
+                d = os.path.join(root, name)
+                if not os.path.isdir(d):
+                    continue
+                info = {"backupId": name, "time": "", "counts": {}, "rolledBack": False, "files": 0}
+                mpath = os.path.join(d, "manifest.json")
+                if os.path.isfile(mpath):
+                    try:
+                        with open(mpath, "r", encoding="utf-8") as fp:
+                            m = json.load(fp)
+                        info["time"] = m.get("time", "")
+                        info["rolledBack"] = bool(m.get("rolledBack"))
+                        info["api"] = "%s/%s" % (m.get("source", ""), m.get("api", ""))
+                        for e in m.get("entries", []):
+                            key = e.get("action", "?")
+                            info["counts"][key] = info["counts"].get(key, 0) + 1
+                        info["files"] = len(m.get("entries", []))
+                    except Exception:
+                        info["time"] = "(清单损坏)"
+                out.append(info)
+        return self._ok(out)
+
+    def batch_rollback(self, backup_id):
+        """回滚某次批量导入：覆盖/删除的还原，本次新增的移除。"""
+        if not backup_id or not _BATCH_ID_RE.match(backup_id):
+            return self._error("非法 backupId: %s" % backup_id)
+        backup_dir = os.path.join(self._backup_root(), backup_id)
+        mpath = os.path.join(backup_dir, "manifest.json")
+        if not os.path.isfile(mpath):
+            return self._error("备份不存在或已清理: %s" % backup_id, "404")
+        try:
+            with open(mpath, "r", encoding="utf-8") as fp:
+                manifest = json.load(fp)
+        except Exception as exc:
+            return self._error("读取备份清单失败: %s" % exc)
+        if manifest.get("rolledBack"):
+            return self._error("该批次已回滚过，请勿重复执行")
+
+        dir_map = self._source_dir_map()
+        restored, removed, failed = 0, 0, []
+        for entry in manifest.get("entries", []):
+            rel = entry.get("rel", "")
+            action = entry.get("action")
+            source_code = (rel.split("/") or [""])[1] if rel.startswith("responses/") else ""
+            dest = os.path.join(dir_map.get(source_code, self.responses_dir), entry.get("api", ""), entry.get("name", ""))
+            try:
+                if action == "new":
+                    if os.path.isfile(dest):
+                        os.remove(dest)
+                        removed += 1
+                else:
+                    src = os.path.join(backup_dir, entry.get("backup", ""))
+                    if not os.path.isfile(src):
+                        failed.append({"rel": rel, "error": "备份文件缺失"})
+                        continue
+                    with open(src, "r", encoding="utf-8") as fp:
+                        text = fp.read()
+                    parent = os.path.dirname(dest)
+                    if parent and not os.path.isdir(parent):
+                        os.makedirs(parent, exist_ok=True)
+                    tmp_path = dest + ".tmp"
+                    with open(tmp_path, "w", encoding="utf-8") as fp:
+                        fp.write(text)
+                    os.replace(tmp_path, dest)
+                    restored += 1
+            except Exception as exc:
+                logger.exception("回滚失败: %s", rel)
+                failed.append({"rel": rel, "error": str(exc)})
+
+        manifest["rolledBack"] = True
+        manifest["rolledBackAt"] = time.strftime("%Y-%m-%d %H:%M:%S")
+        try:
+            with open(mpath, "w", encoding="utf-8") as fp:
+                json.dump(manifest, fp, ensure_ascii=False, indent=2)
+        except Exception:
+            logger.exception("标记回滚状态失败: %s", mpath)
+        try:
+            self.registry_manager.reload()
+        except Exception:
+            logger.exception("回滚后热重载失败")
+        return self._ok({"backupId": backup_id, "restored": restored, "removed": removed, "failed": failed},
+                        "回滚完成：还原 %d 个，移除 %d 个" % (restored, removed))
 
     def index_html(self):
         ts = int(self.started_at) if self.started_at else 0
