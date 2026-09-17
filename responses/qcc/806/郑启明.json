@@ -1,0 +1,24 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "C80601",
+        "Liandate": "2026-07-10 00:00:00",
+        "Anno": "(2026)川0824执135号",
+        "Executegov": "苍溪县人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-07-14",
+        "Executeno": "(2026)川0824民初246号",
+        "ActionRemark": "有履行能力而拒不履行",
+        "Amount": "800000"
+      }
+    ]
+  }
+}

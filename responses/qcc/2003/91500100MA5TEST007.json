@@ -1,0 +1,70 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ENTERPRISEINFO20260910184441",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "KeyNo": "TESTKEYNO001",
+      "Name": "测试企业有限公司",
+      "CreditCode": "91500100MA5TEST007",
+      "OperName": "张三",
+      "Status": "存续（在营、开业、在册）",
+      "StartDate": "2010-01-01",
+      "RegistCapi": "100万元",
+      "RealCapi": "60万元",
+      "EconKind": "有限责任公司（自然人投资或控股）",
+      "CompanyType": "5",
+      "AreaCode": "500000",
+      "Area": {
+        "Province": "重庆市",
+        "City": "重庆市",
+        "County": "渝中区"
+      },
+      "Scope": "一般项目：技术服务",
+      "StockInfo": {
+        "StockNumber": "300987",
+        "StockName": "测试企业"
+      },
+      "PartnerList": [
+        {
+          "StockType": "企业法人",
+          "StockName": "控股集团有限公司",
+          "StockPercent": "80%",
+          "ShouldCapi": "5000万元",
+          "CreditCode": "91500100MA5HOLDER01"
+        },
+        {
+          "StockType": "自然人股东",
+          "StockName": "赵六",
+          "StockPercent": "20%",
+          "ShouldCapi": "1000万元",
+          "CreditCode": ""
+        }
+      ],
+      "EmployeeList": [],
+      "ActualControllerList": [
+        {
+          "IsActual": "1",
+          "Name": "控股集团有限公司",
+          "FinalBenefitPercent": "80%"
+        }
+      ],
+      "ChangeList": [],
+      "RevokeInfo": {},
+      "TaxCreditList": [],
+      "PubPartnerList": [],
+      "InvestmentList": [],
+      "Industry": {},
+      "SmallCategoryCode": "0000",
+      "TagList": [
+        {
+          "Name": "民营企业"
+        },
+        {
+          "Name": "ST"
+        }
+      ]
+    }
+  }
+}

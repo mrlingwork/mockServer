@@ -1,0 +1,35 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 2
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "C2006001",
+        "CaseNo": "(2026)川0802执1234号",
+        "ExecuteGov": "四川省广元市利州区人民法院",
+        "ExecuteNo": "(2026)川0802民初2345号",
+        "ExecuteStatus": "全部未履行",
+        "ActionRemark": "有履行能力而拒不履行",
+        "LiAnDate": "2026-07-20 00:00:00",
+        "Amount": "1500000",
+        "PublicDate": "2026-07-24"
+      },
+      {
+        "Id": "C2006002",
+        "CaseNo": "(2026)川08执567号",
+        "ExecuteGov": "四川省广元市中级人民法院",
+        "ExecuteNo": "(2026)川08民初345号",
+        "ExecuteStatus": "部分未履行",
+        "ActionRemark": "违反财产报告制度",
+        "LiAnDate": "2026-04-05 00:00:00",
+        "Amount": "3200000",
+        "PublicDate": "2026-04-12"
+      }
+    ]
+  }
+}

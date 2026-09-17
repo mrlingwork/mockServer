@@ -1,0 +1,79 @@
+{
+  "Status": "200",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "RegistCapi": "10000万元",
+      "RealCapi": "10000万元",
+      "StartDate": "2026-02-20",
+      "TaxCreditList": [
+        {
+          "Year": "2025",
+          "Level": "A"
+        }
+      ],
+      "AreaCode": "510824",
+      "CompanyType": "5",
+      "TagList": [
+        {
+          "Name": "民营企业"
+        },
+        {
+          "Name": "*ST"
+        }
+      ],
+      "StockInfo": {
+        "StockNumber": "300888"
+      },
+      "SmallCategoryCode": "3731",
+      "InvestmentList": [
+        {
+          "FundedRatio": "60%",
+          "Status": "存续",
+          "Name": "重庆渝启置业有限公司"
+        },
+        {
+          "FundedRatio": "30%",
+          "Status": "存续",
+          "Name": "重庆渝启商贸有限公司"
+        }
+      ],
+      "PartnerList": [
+        {
+          "StockType": "自然人股东",
+          "StockPercent": "60%",
+          "StockName": "郑启明",
+          "ShouldCapi": "6000万元"
+        },
+        {
+          "StockType": "企业法人",
+          "StockPercent": "25%",
+          "StockName": "重庆渝启产业投资有限公司",
+          "ShouldCapi": "2500万元",
+          "CreditCode": "91500100MA5HH6666X"
+        },
+        {
+          "StockType": "自然人股东",
+          "StockPercent": "15%",
+          "StockName": "方小雨",
+          "ShouldCapi": "1500万元"
+        }
+      ],
+      "EmployeeList": [
+        {
+          "Name": "郑启明"
+        },
+        {
+          "Name": "方小雨"
+        }
+      ],
+      "ActualControllerList": [
+        {
+          "IsActual": "1",
+          "Name": "郑启明",
+          "FinalBenefitPercent": "60.0000%"
+        }
+      ]
+    }
+  }
+}

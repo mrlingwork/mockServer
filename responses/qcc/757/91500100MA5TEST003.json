@@ -1,0 +1,26 @@
+{
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "TESTID757",
+        "Title": "增值税",
+        "Amount": "126253.14",
+        "NewAmount": "0",
+        "PublishDate": "2026-01-08",
+        "IssuedBy": "某税务局",
+        "TaxType": "增值税",
+        "ArrearsAmount": "50000",
+        "TaxOrg": "某税务局"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "QUERY20260910184441"
+}

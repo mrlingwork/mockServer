@@ -1,0 +1,73 @@
+{
+  "Status": "200",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "ChangeList": [
+        {
+          "ChangeDate": "2026-08-26 00:00:00",
+          "ProjectName": "注册资本变更",
+          "BeforeList": [
+            "1000万元"
+          ],
+          "AfterList": [
+            "2000万元"
+          ]
+        },
+        {
+          "ChangeDate": "2026-08-16 00:00:00",
+          "ProjectName": "法定代表人变更",
+          "BeforeList": [
+            "王五"
+          ],
+          "AfterList": [
+            "赵六"
+          ]
+        }
+      ],
+      "RegistCapi": "2000万元",
+      "RealCapi": "2000万元",
+      "StartDate": "2008-03-15",
+      "RevokeInfo": {
+        "CancelDate": "2026-08-06 00:00:00",
+        "CancelReason": "决议解散"
+      },
+      "TaxCreditList": [
+        {
+          "Year": "2025",
+          "Level": "B"
+        }
+      ],
+      "PubPartnerList": [],
+      "InvestmentList": [],
+      "CompanyType": "1",
+      "TagList": [
+        {
+          "Name": "国有控股企业"
+        },
+        {
+          "Name": "*ST"
+        }
+      ],
+      "StockInfo": {},
+      "SmallCategoryCode": "4420",
+      "AreaCode": "110000",
+      "PartnerList": [
+        {
+          "StockType": "国有法人",
+          "StockPercent": "70%",
+          "StockName": "北京市某某国有资产经营有限公司",
+          "ShouldCapi": "1400万元"
+        }
+      ],
+      "EmployeeList": [],
+      "ActualControllerList": [
+        {
+          "IsActual": "1",
+          "Name": "北京市某某国有资产经营有限公司",
+          "FinalBenefitPercent": "70%"
+        }
+      ]
+    }
+  }
+}

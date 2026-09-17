@@ -1,0 +1,28 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 3
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "1027001",
+        "CaseNo": "(2026)渝05破申1号",
+        "PublicDate": "2026-07-10"
+      },
+      {
+        "Id": "1027002",
+        "CaseNo": "(2026)渝0103破申2号",
+        "PublicDate": "2026-06-18"
+      },
+      {
+        "Id": "1027003",
+        "CaseNo": "(2025)渝0112破申3号",
+        "PublicDate": "2025-12-05"
+      }
+    ]
+  }
+}

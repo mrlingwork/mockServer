@@ -1,0 +1,38 @@
+{
+  "Status": "200",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "ChangeList": [],
+      "RegistCapi": "500万元",
+      "RealCapi": "500万元",
+      "StartDate": "2020-05-05",
+      "TaxCreditList": [],
+      "PubPartnerList": [],
+      "InvestmentList": [],
+      "CompanyType": "5",
+      "TagList": [
+        {
+          "Name": "民营企业"
+        }
+      ],
+      "StockInfo": {},
+      "SmallCategoryCode": "9999",
+      "AreaCode": "500000",
+      "PartnerList": [
+        {
+          "StockType": "自然人股东",
+          "StockPercent": "55%",
+          "StockName": "李四",
+          "ShouldCapi": "275万元"
+        }
+      ],
+      "EmployeeList": [
+        {
+          "Name": "张三"
+        }
+      ],
+      "ActualControllerList": []
+    }
+  }
+}

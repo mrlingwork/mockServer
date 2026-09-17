@@ -1,0 +1,61 @@
+{
+  "Status": "200",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "ChangeList": [],
+      "RegistCapi": "1000万元",
+      "RealCapi": "1000万元",
+      "StartDate": "2010-01-20",
+      "TaxCreditList": [],
+      "PubPartnerList": [],
+      "InvestmentList": [
+        {
+          "FundedRatio": "70%",
+          "Status": "存续",
+          "Name": "深圳某某科技子公司有限公司"
+        }
+      ],
+      "CompanyType": "6",
+      "TagList": [
+        {
+          "Name": "民营企业"
+        }
+      ],
+      "StockInfo": {
+        "StockNumber": "300001"
+      },
+      "SmallCategoryCode": "9999",
+      "AreaCode": "440300",
+      "PartnerList": [
+        {
+          "StockType": "自然人股东",
+          "StockPercent": "60%",
+          "StockName": "张三",
+          "ShouldCapi": "600万元"
+        },
+        {
+          "StockType": "企业法人",
+          "StockPercent": "40%",
+          "StockName": "深圳某某投资有限公司",
+          "ShouldCapi": "400万元"
+        }
+      ],
+      "EmployeeList": [
+        {
+          "Name": "张三"
+        },
+        {
+          "Name": "王五"
+        }
+      ],
+      "ActualControllerList": [
+        {
+          "IsActual": "1",
+          "Name": "张三",
+          "FinalBenefitPercent": "60%"
+        }
+      ]
+    }
+  }
+}

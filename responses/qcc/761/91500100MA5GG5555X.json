@@ -1,0 +1,18 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "C76101",
+        "CaseNo": "(2026)川0824破申1号",
+        "PublicDate": "2026-07-22"
+      }
+    ]
+  }
+}

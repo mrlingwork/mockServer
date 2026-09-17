@@ -1,0 +1,46 @@
+{
+  "Status": "200",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "RegistCapi": "10000万元",
+      "RealCapi": "10000万元",
+      "StartDate": "2026-06-15",
+      "TaxCreditList": [
+        {
+          "Year": "2025",
+          "Level": "A"
+        }
+      ],
+      "AreaCode": "500112",
+      "TagList": [
+        {
+          "Name": "国有企业"
+        }
+      ],
+      "PartnerList": [
+        {
+          "StockType": "企业法人",
+          "StockPercent": "45%",
+          "StockName": "重庆渝弘建设投资有限公司",
+          "ShouldCapi": "4500万元",
+          "CreditCode": "91500112MA5E52222X"
+        },
+        {
+          "StockType": "企业法人",
+          "StockPercent": "45%",
+          "StockName": "重庆渝弘交通发展有限公司",
+          "ShouldCapi": "4500万元",
+          "CreditCode": "91500112MA5E53333X"
+        },
+        {
+          "StockType": "企业法人",
+          "StockPercent": "10%",
+          "StockName": "重庆市渝北区国有资产监督管理委员会",
+          "ShouldCapi": "1000万元",
+          "CreditCode": "91500112MA5E54444X"
+        }
+      ]
+    }
+  }
+}

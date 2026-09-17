@@ -1,0 +1,1583 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "CUSTOMERDUEDILIGENCE2026090712214451140813",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "KeyNo": "3kp59ylaj9km39rjrlsmiejjim35v5ar3r",
+      "Name": "重庆九黎旅游控股集团有限公司",
+      "CreditCode": "915002435771613432",
+      "OperName": "廖昌鸿",
+      "DesignatedRepresentativeList": [],
+      "Status": "存续（在营、开业、在册）",
+      "StartDate": "2011-06-13",
+      "RegistCapi": "92160万元",
+      "RegisteredCapital": "92160",
+      "RegisteredCapitalUnit": "万",
+      "RegisteredCapitalCCY": "CNY",
+      "RealCapi": "92160万元",
+      "PaidUpCapital": "92160",
+      "PaidUpCapitalUnit": "万",
+      "PaidUpCapitalCCY": "CNY",
+      "OrgNo": "57716134-3",
+      "No": "500243000008185",
+      "TaxNo": "915002435771613432",
+      "EconKind": "有限责任公司（国有独资）",
+      "TermStart": "2011-06-13",
+      "TermEnd": "",
+      "TaxpayerType": "一般纳税人",
+      "PersonScope": "50-99人",
+      "InsuredCount": "67",
+      "CheckDate": "2026-03-18",
+      "AreaCode": "500243",
+      "Area": {
+        "Province": "重庆市",
+        "City": "重庆市",
+        "County": "彭水苗族土家族自治县"
+      },
+      "BelongOrg": "彭水苗族土家族自治县市场监督管理局",
+      "ImExCode": "",
+      "Industry": {
+        "IndustryCode": "L",
+        "Industry": "租赁和商务服务业",
+        "SubIndustryCode": "72",
+        "SubIndustry": "商务服务业",
+        "MiddleCategoryCode": "722",
+        "MiddleCategory": "综合管理服务",
+        "SmallCategoryCode": "7229",
+        "SmallCategory": "其他综合管理服务"
+      },
+      "EnglishName": "Chongqing Jiuli Tourism Holding Group Co., Ltd.",
+      "Address": "重庆市彭水县靛水街道张家坝居委一组",
+      "AddressPostalCode": "409600",
+      "AnnualAddress": "重庆市彭水县靛水街道张家坝社区一组",
+      "AnnualAddressPostalCode": "409600",
+      "Scope": "许可项目：餐饮服务；住宿服务。（依法须经批准的项目，经相关部门批准后方可开展经营活动，具体经营项目以相关部门批准文件或许可证件为准） 一般项目：谷物种植；水果种植；中草药种植；蔬菜种植；农副产品销售；烟草种植；停车场服务；林业产品销售；人工造林；森林改培；林产品采集；森林经营和管护；新鲜蔬菜批发；新鲜蔬菜零售；酒店管理；旅游开发；批发、零售：民族服饰、工艺美术品（不含文物）、皮革制品、橡胶制品、塑料制品；土地整治开发；能源开发；矿产资源开发（不含开采）；林业开发；农业产业开发；旅游项目策划、咨询（不得从事吸收公众存款或变相吸收公众存款、发放贷款以及证券、期货等金融业务）；广告设计、制作与安装。（除依法须经批准的项目外，凭营业执照依法自主开展经营活动）",
+      "EntType": "0",
+      "OrgCodeList": [
+        {
+          "PrimaryCode": "100100",
+          "SecondaryCode": "100109"
+        }
+      ],
+      "ImageUrl": "https://image.qcc.com/logo/EntImage.png",
+      "RevokeInfo": null,
+      "OriginalName": [
+        {
+          "Name": "彭水中业实业发展有限公司",
+          "ChangeDate": "2017-03-02"
+        }
+      ],
+      "StockInfo": null,
+      "ContactInfo": {
+        "WebSiteList": [
+          "http://www.cqjljt.com"
+        ],
+        "Email": "690142412@qq.com",
+        "MoreEmailList": [
+          {
+            "Email": "690142412@qq.com",
+            "Source": "2025年报"
+          },
+          {
+            "Email": "493446959@qq.com",
+            "Source": "2017年报"
+          },
+          {
+            "Email": "451967254@qq.com",
+            "Source": "2016年报"
+          },
+          {
+            "Email": "115097690@qq.com",
+            "Source": "2015年报"
+          }
+        ],
+        "Tel": "023-78492078",
+        "MoreTelList": [
+          {
+            "Tel": "023-78492078",
+            "Source": "2025年报"
+          }
+        ],
+        "MoreAddressList": [
+          {
+            "Address": "重庆市彭水县靛水街道张家坝居委一组",
+            "Type": "注册地址",
+            "Source": "工商官网"
+          },
+          {
+            "Address": "重庆市彭水县靛水街道张家坝社区一组",
+            "Type": "通信地址",
+            "Source": "2025年报"
+          }
+        ]
+      },
+      "LongLat": {
+        "Longitude": "108.137587",
+        "Latitude": "29.326336"
+      },
+      "BankInfo": {
+        "Bank": "中国农业银行重庆彭水支行",
+        "BankAccount": "31830101040017370",
+        "Name": "重庆九黎旅游控股集团有限公司",
+        "CreditCode": "915002435771613432",
+        "Address": "重庆市彭水县靛水街道张家坝居委一组",
+        "Tel": "023-78495778"
+      },
+      "IsSmall": "1",
+      "Scale": "M",
+      "QccIndustry": {
+        "AName": "社会服务",
+        "BName": "旅游业",
+        "CName": "景区运营",
+        "DName": "人工景区"
+      },
+      "IsOfficialEnglish": "0",
+      "CompanyType": "2",
+      "FinancialInstitutionType": "",
+      "MainProductList": [
+        "餐饮服务",
+        "谷类",
+        "住宿服务",
+        "水果",
+        "药材作物",
+        "蔬菜作物",
+        "农副产品销售",
+        "烟草",
+        "林业产品销售",
+        "造林服务"
+      ],
+      "PartnerList": [
+        {
+          "KeyNo": "gvmaay3airivesij3sjvljkbvle9eel5pm",
+          "StockName": "彭水苗族土家族自治县财政局（彭水苗族土家族自治县国有资产监督管理办公室）",
+          "StockType": "机关法人",
+          "StockPercent": "100%",
+          "ShouldCapi": "92160",
+          "SubscribedCapital": "92160",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "ShoudDate": "2015-10-23",
+          "StakeDate": "2021-04-29",
+          "CreditCode": "11500243009150363J",
+          "Area": "",
+          "SubscribedList": [
+            {
+              "ContributionType": "其他",
+              "Capital": "77260",
+              "Date": "2015-10-23"
+            },
+            {
+              "ContributionType": "货币",
+              "Capital": "3400",
+              "Date": "2015-10-23"
+            },
+            {
+              "ContributionType": "货币",
+              "Capital": "1500",
+              "Date": "2015-10-23"
+            },
+            {
+              "ContributionType": "货币",
+              "Capital": "4500",
+              "Date": "2012-06-07"
+            },
+            {
+              "ContributionType": "实物",
+              "Capital": "5500",
+              "Date": "2012-06-07"
+            }
+          ]
+        }
+      ],
+      "PubPartnerList": null,
+      "EmployeeList": [
+        {
+          "KeyNo": "pjepsysb9p55kbmjs59r3bpmjkv9kjvvbl",
+          "Name": "廖昌鸿",
+          "Job": "董事长"
+        },
+        {
+          "KeyNo": "pvbbmye0krlk35rjpkhbv5r3mp5vevmk9r",
+          "Name": "冉青松",
+          "Job": "经理"
+        },
+        {
+          "KeyNo": "pe533yv0ev5apaajiaer5k3k3bip5i9ss9",
+          "Name": "赵光辉",
+          "Job": "董事,副总经理"
+        },
+        {
+          "KeyNo": "pmk5vyi03kmj959jermpiabblelmmparle",
+          "Name": "胡嘉",
+          "Job": "董事"
+        },
+        {
+          "KeyNo": "p9jmsy9pkskhljrjs3l3bj3jmrish9vjj9",
+          "Name": "蒋晓莲",
+          "Job": "董事"
+        },
+        {
+          "KeyNo": "ppab9yp09svrk93jeamvv9pj93erkmsmp3",
+          "Name": "郭荣华",
+          "Job": "董事"
+        },
+        {
+          "KeyNo": "pblvmyk0lhsk9rhjmhhlahljie5ska33rh",
+          "Name": "刘丽莉",
+          "Job": "董事"
+        },
+        {
+          "KeyNo": "paialybls5ebssjjahielpe9mpsiavhp9h",
+          "Name": "唐小川",
+          "Job": "董事"
+        },
+        {
+          "KeyNo": "pbjkjya0shkev3kjeehmhasasi5ehi55ap",
+          "Name": "杨清明",
+          "Job": "副总经理"
+        },
+        {
+          "KeyNo": "prb3ayijja9hb39jvjlslvkajavsal59ir",
+          "Name": "赵丹",
+          "Job": "副总经理"
+        }
+      ],
+      "PubEmployeeList": null,
+      "BranchList": null,
+      "ChangeList": [
+        {
+          "ProjectName": "章程备案",
+          "ChangeDate": "2026-03-18",
+          "BeforeList": [
+            "章程备案"
+          ],
+          "AfterList": [
+            "章程备案"
+          ],
+          "ChangeSubject": "章程备案"
+        },
+        {
+          "ProjectName": "联络员备案",
+          "ChangeDate": "2026-03-18",
+          "BeforeList": [
+            "王玲【退出】"
+          ],
+          "AfterList": [
+            "杨胡娜【新进】"
+          ],
+          "ChangeSubject": "登记联络员"
+        },
+        {
+          "ProjectName": "经营范围变更（含业务范围变更）",
+          "ChangeDate": "2026-03-18",
+          "BeforeList": [
+            "一般项目:旅游开发",
+            "批发、零售:民族服饰、工艺美术品（不含文物）、皮革制品、橡胶制品、塑料制品",
+            "土地整治开发",
+            "能源开发",
+            "矿产资源开发（不含开采）",
+            "林业开发",
+            "农业产业开发",
+            "旅游项目策划、咨询（不得从事吸收公众存款或变相吸收公众存款、发放贷款以及证券、期货等金融业务）",
+            "广告设计、制作与安装。（依法须经批准的项目,经相关部门批准后方可开展经营活动）★★★   （除依法须经批准的项目外,凭营业执照依法自主开展经营活动）"
+          ],
+          "AfterList": [
+            "许可项目:餐饮服务",
+            "住宿服务。（依法须经批准的项目,经相关部门批准后方可开展经营活动,具体经营项目以相关部门批准文件或许可证件为准）一般项目:谷物种植",
+            "水果种植",
+            "中草药种植",
+            "蔬菜种植",
+            "农副产品销售",
+            "烟草种植",
+            "停车场服务",
+            "林业产品销售",
+            "人工造林",
+            "森林改培",
+            "林产品采集",
+            "森林经营和管护",
+            "新鲜蔬菜批发",
+            "新鲜蔬菜零售",
+            "酒店管理",
+            "旅游开发",
+            "批发、零售:民族服饰、工艺美术品（不含文物）、皮革制品、橡胶制品、塑料制品",
+            "土地整治开发",
+            "能源开发",
+            "矿产资源开发（不含开采）",
+            "林业开发",
+            "农业产业开发",
+            "旅游项目策划、咨询（不得从事吸收公众存款或变相吸收公众存款、发放贷款以及证券、期货等金融业务）",
+            "广告设计、制作与安装。（除依法须经批准的项目外,凭营业执照依法自主开展经营活动）"
+          ],
+          "ChangeSubject": "经营范围变更"
+        },
+        {
+          "ProjectName": "章程备案",
+          "ChangeDate": "2025-10-27",
+          "BeforeList": [
+            "章程备案"
+          ],
+          "AfterList": [
+            "章程备案"
+          ],
+          "ChangeSubject": "章程备案"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2025-10-27",
+          "BeforeList": [
+            "郭荣华(董事)",
+            "蒋晓莲(董事)",
+            "赵光辉(董事、副总经理)",
+            "刘丽莉(董事)",
+            "胡嘉(董事)",
+            "唐小川(董事)",
+            "赵丹(副总经理)",
+            "杨清明(副总经理)",
+            "廖昌鸿*(董事长、经理)",
+            "任正权(董事)【退出】"
+          ],
+          "AfterList": [
+            "郭荣华(董事)",
+            "蒋晓莲(董事)",
+            "赵光辉(董事、副总经理)",
+            "刘丽莉(董事)",
+            "胡嘉(董事)",
+            "唐小川(董事)",
+            "赵丹(副总经理)",
+            "杨清明(副总经理)",
+            "廖昌鸿*(董事长)",
+            "冉青松(经理)【新进】"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "章程备案",
+          "ChangeDate": "2025-06-30",
+          "BeforeList": [
+            "章程备案"
+          ],
+          "AfterList": [
+            "章程备案"
+          ],
+          "ChangeSubject": "章程备案"
+        },
+        {
+          "ProjectName": "投资人变更（包括出资额、出资方式、出资日期、投资人名称等）",
+          "ChangeDate": "2025-06-30",
+          "BeforeList": [
+            "彭水苗族土家族自治县财政局（彭水苗族土家族自治县国有资产监督管理办公室）",
+            "认缴出资额:88760万元（人民币）",
+            "国开发展基金有限公司【退出】",
+            "认缴出资额:3400万元（人民币）（持股-3.6892%）"
+          ],
+          "AfterList": [
+            "彭水苗族土家族自治县财政局（彭水苗族土家族自治县国有资产监督管理办公室）",
+            "认缴出资额:92160（+3400）万元（人民币）（持股+3.6892%）"
+          ],
+          "ChangeSubject": "股东、发起人变更"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2025-06-30",
+          "BeforeList": [
+            "郭荣华,职务:董事",
+            "杨清明,职务:副总经理",
+            "胡嘉,职务:董事",
+            "赵光辉,职务:董事",
+            "赵光辉,职务:副总经理",
+            "任正权,职务:董事",
+            "廖昌鸿*,职务:董事长",
+            "廖昌鸿*,职务:经理",
+            "唐小川,职务:董事",
+            "蒋晓莲,职务:董事",
+            "黄和西,职务:监事【退出】",
+            "杨亚芳,职务:监事【退出】",
+            "何鑫鑫,职务:监事【退出】",
+            "吕秋容,职务:监事【退出】",
+            "龚于洁,职务:副总经理【退出】",
+            "代朝今,职务:监事会主席【退出】"
+          ],
+          "AfterList": [
+            "郭荣华,职务:董事",
+            "杨清明,职务:副总经理",
+            "胡嘉,职务:董事",
+            "赵光辉,职务:董事",
+            "赵光辉,职务:副总经理",
+            "任正权,职务:董事",
+            "廖昌鸿*,职务:董事长",
+            "廖昌鸿*,职务:经理",
+            "唐小川,职务:董事",
+            "蒋晓莲,职务:董事",
+            "刘丽莉,职务:董事【新进】",
+            "赵丹,职务:副总经理【新进】"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2024-09-29",
+          "BeforeList": [
+            "黄和西,职务:监事",
+            "杨亚芳,职务:监事",
+            "郭荣华,职务:董事",
+            "何鑫鑫,职务:监事",
+            "胡嘉,职务:董事",
+            "赵光辉,职务:副总经理",
+            "吕秋容,职务:监事",
+            "廖昌鸿*,职务:经理",
+            "唐小川,职务:董事",
+            "蒋晓莲,职务:董事",
+            "龚于洁,职务:副总经理",
+            "代朝今,职务:监事会主席",
+            "廖昌鸿*,职务:董事",
+            "王栋梁,职务:董事长【退出】",
+            "冯田松,职务:董事【退出】"
+          ],
+          "AfterList": [
+            "黄和西,职务:监事",
+            "杨亚芳,职务:监事",
+            "郭荣华,职务:董事",
+            "何鑫鑫,职务:监事",
+            "胡嘉,职务:董事",
+            "赵光辉,职务:副总经理",
+            "吕秋容,职务:监事",
+            "廖昌鸿*,职务:经理",
+            "唐小川,职务:董事",
+            "蒋晓莲,职务:董事",
+            "龚于洁,职务:副总经理",
+            "代朝今,职务:监事会主席",
+            "赵光辉,职务:董事",
+            "廖昌鸿*,职务:董事长",
+            "杨清明,职务:副总经理【新进】",
+            "任正权,职务:董事【新进】"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "负责人变更（法定代表人、负责人、首席代表、合伙事务执行人等变更）",
+          "ChangeDate": "2024-09-29",
+          "BeforeList": [
+            "王栋梁"
+          ],
+          "AfterList": [
+            "廖昌鸿*"
+          ],
+          "ChangeSubject": "法定代表人、负责人变更"
+        },
+        {
+          "ProjectName": "章程备案",
+          "ChangeDate": "2023-06-01",
+          "BeforeList": [
+            "章程备案"
+          ],
+          "AfterList": [
+            "章程备案"
+          ],
+          "ChangeSubject": "章程备案"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2023-06-01",
+          "BeforeList": [
+            "主要人员信息变更"
+          ],
+          "AfterList": [
+            "主要人员信息变更"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "负责人变更（法定代表人、负责人、首席代表、合伙事务执行人等变更）",
+          "ChangeDate": "2023-06-01",
+          "BeforeList": [
+            "法定代表人姓名变更"
+          ],
+          "AfterList": [
+            "法定代表人姓名变更"
+          ],
+          "ChangeSubject": "法定代表人、负责人变更"
+        },
+        {
+          "ProjectName": "负责人变更（法定代表人、负责人、首席代表、合伙事务执行人等变更）",
+          "ChangeDate": "2023-06-01",
+          "BeforeList": [
+            "何良"
+          ],
+          "AfterList": [
+            "王栋梁"
+          ],
+          "ChangeSubject": "法定代表人、负责人变更"
+        },
+        {
+          "ProjectName": "章程备案",
+          "ChangeDate": "2022-10-12",
+          "BeforeList": [
+            "章程备案"
+          ],
+          "AfterList": [
+            "章程备案"
+          ],
+          "ChangeSubject": "章程备案"
+        },
+        {
+          "ProjectName": "投资人变更（包括出资额、出资方式、出资日期、投资人名称等）",
+          "ChangeDate": "2022-10-12",
+          "BeforeList": [
+            "投资人备案"
+          ],
+          "AfterList": [
+            "投资人备案"
+          ],
+          "ChangeSubject": "股东、发起人变更"
+        },
+        {
+          "ProjectName": "投资人变更（包括出资额、出资方式、出资日期、投资人名称等）",
+          "ChangeDate": "2021-04-29",
+          "BeforeList": [
+            "国开发展基金有限公司",
+            "彭水苗族土家族自治县国有资产管理局【退出】（持股-94.6832%）"
+          ],
+          "AfterList": [
+            "国开发展基金有限公司",
+            "彭水苗族土家族自治县财政局（彭水苗族土家族自治县国有资产监督管理办公室）【新进】（持股+94.6832%）"
+          ],
+          "ChangeSubject": "股东、发起人变更"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2021-04-29",
+          "BeforeList": [
+            "主要人员信息变更"
+          ],
+          "AfterList": [
+            "主要人员信息变更"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "地址变更（住所地址、经营场所、驻在地址等变更）",
+          "ChangeDate": "2021-04-29",
+          "BeforeList": [
+            "重庆市彭水县汉葭镇北门乌江商贸园汇景4#2-1"
+          ],
+          "AfterList": [
+            "重庆市彭水县靛水街道张家坝居委一组"
+          ],
+          "ChangeSubject": "住所、经营场所变更"
+        },
+        {
+          "ProjectName": "投资人变更（包括出资额、出资方式、出资日期、投资人名称等）",
+          "ChangeDate": "2018-05-28",
+          "BeforeList": [
+            "国开发展基金有限公司",
+            "彭水苗族土家族自治县国有资产管理局",
+            "重庆君友财务咨询服务有限公司【退出】（持股-14.2036%）"
+          ],
+          "AfterList": [
+            "国开发展基金有限公司",
+            "彭水苗族土家族自治县国有资产管理局（持股+14.2036%）"
+          ],
+          "ChangeSubject": "股东、发起人变更"
+        },
+        {
+          "ProjectName": "名称变更（字号名称、集团名称等）",
+          "ChangeDate": "2017-03-02",
+          "BeforeList": [
+            "彭水中业实业发展有限公司（2011-06-13 至 2017-03-02）"
+          ],
+          "AfterList": [
+            "重庆九黎旅游控股集团有限公司"
+          ],
+          "ChangeSubject": "企业名称变更"
+        },
+        {
+          "ProjectName": "经营范围变更（含业务范围变更）",
+          "ChangeDate": "2017-03-02",
+          "BeforeList": [
+            "土地整治开发",
+            "旅游开发",
+            "能源开发",
+            "矿产资源开发",
+            "林业开发",
+            "农业产业开发",
+            "商贸物流",
+            "项目策划、咨询",
+            "广告设计、制作与安装。（以上经营范围法律、行政法规禁止的不得经营",
+            "法律、行政法规规定需经审批的未获审批前不得经营。）★★★"
+          ],
+          "AfterList": [
+            "旅游开发",
+            "批发、零售:民族服饰、工艺美术品（不含文物）、皮革制品、橡胶制品、塑料制品",
+            "土地整治开发",
+            "能源开发",
+            "矿产资源开发（不含开采）",
+            "林业开发",
+            "农业产业开发",
+            "旅游项目策划、咨询（不得从事吸收公众存款或变相吸收公众存款、发放贷款以及证券、期货等金融业务）",
+            "广告设计、制作与安装。（依法须经批准的项目,经相关部门批准后方可开展经营活动）★★★"
+          ],
+          "ChangeSubject": "经营范围变更"
+        },
+        {
+          "ProjectName": "注册资本变更（注册资金、资金数额等变更）",
+          "ChangeDate": "2016-01-08",
+          "BeforeList": [
+            "10000.0万元"
+          ],
+          "AfterList": [
+            "92160.0万元（+82160万元）"
+          ],
+          "ChangeSubject": "注册资本、出资额变更"
+        },
+        {
+          "ProjectName": "投资人变更（包括出资额、出资方式、出资日期、投资人名称等）",
+          "ChangeDate": "2016-01-08",
+          "BeforeList": [
+            "彭水苗族土家族自治县国有资产管理局",
+            "重庆君友财务咨询服务有限公司"
+          ],
+          "AfterList": [
+            "彭水苗族土家族自治县国有资产管理局",
+            "重庆君友财务咨询服务有限公司",
+            "国开发展基金有限公司【新进】（持股+5.3168%）"
+          ],
+          "ChangeSubject": "股东、发起人变更"
+        },
+        {
+          "ProjectName": "经营范围变更（含业务范围变更）",
+          "ChangeDate": "2014-11-06",
+          "BeforeList": [
+            "房地产开发（凭资质证书执业）。★★★土地整治开发",
+            "旅游开发",
+            "能源开发",
+            "矿产资源开发",
+            "林业开发",
+            "农业产业开发",
+            "商贸物流",
+            "项目策划、咨询",
+            "广告设计、制作与安装。（以上经营范围法律、行政法规禁止的不得经营",
+            "法律、行政法规规定需经审批的未获审批前不得经营。）★★★"
+          ],
+          "AfterList": [
+            "土地整治开发",
+            "旅游开发",
+            "能源开发",
+            "矿产资源开发",
+            "林业开发",
+            "农业产业开发",
+            "商贸物流",
+            "项目策划、咨询",
+            "广告设计、制作与安装。（以上经营范围法律、行政法规禁止的不得经营",
+            "法律、行政法规规定需经审批的未获审批前不得经营。）★★★"
+          ],
+          "ChangeSubject": "经营范围变更"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2014-11-06",
+          "BeforeList": [
+            "主要人员信息变更"
+          ],
+          "AfterList": [
+            "主要人员信息变更"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "实收资本变更",
+          "ChangeDate": "2012-06-19",
+          "BeforeList": [
+            "2200.000000万元"
+          ],
+          "AfterList": [
+            "10000.000000万元（+7800万元）"
+          ],
+          "ChangeSubject": "实收资本变更"
+        },
+        {
+          "ProjectName": "高级管理人员备案（董事、监事、经理等）",
+          "ChangeDate": "2012-06-19",
+          "BeforeList": [
+            "无"
+          ],
+          "AfterList": [
+            "三会"
+          ],
+          "ChangeSubject": "董事、监事、高级管理人员备案"
+        },
+        {
+          "ProjectName": "实收资本变更",
+          "ChangeDate": "2012-03-28",
+          "BeforeList": [
+            "1000.000000万元"
+          ],
+          "AfterList": [
+            "2200.000000万元（+1200万元）"
+          ],
+          "ChangeSubject": "实收资本变更"
+        },
+        {
+          "ProjectName": "其他事项备案",
+          "ChangeDate": "2012-03-28",
+          "BeforeList": [
+            "无"
+          ],
+          "AfterList": [
+            "验资报告"
+          ],
+          "ChangeSubject": "其他变更"
+        }
+      ],
+      "TagList": [
+        {
+          "Type": "99",
+          "Name": "曾用名"
+        },
+        {
+          "Type": "505",
+          "Name": "小微企业"
+        },
+        {
+          "Type": "622",
+          "Name": "县(区)属国企"
+        },
+        {
+          "Type": "171",
+          "Name": "发债"
+        }
+      ],
+      "Parent": null,
+      "BeneficiaryList": [
+        {
+          "KeyNo": "pjepsysb9p55kbmjs59r3bpmjkv9kjvvbl",
+          "Name": "廖昌鸿",
+          "FinalBenefitPercent": "",
+          "Reason": "受政府控制的企事业单位，将其法定代表人视同为受益所有人"
+        }
+      ],
+      "ActualControllerList": [
+        {
+          "KeyNo": "gvmaay3airivesij3sjvljkbvle9eel5pm",
+          "Name": "彭水苗族土家族自治县财政局（彭水苗族土家族自治县国有资产监督管理办公室）",
+          "FinalBenefitPercent": "100%",
+          "ControlPercent": "",
+          "IsActual": "1"
+        }
+      ],
+      "EmergingIndustyList": [],
+      "GroupInfo": {
+        "GroupId": "mkp59ylaj9km39rjrlsmiejjim35v5ar3r",
+        "Name": "重庆九黎旅游集团",
+        "Logo": "https://image.qcc.com/group_logo/m0cdc97cb37f866863c859ed432d0bbf.jpg"
+      },
+      "InvestmentList": [
+        {
+          "KeyNo": "45elryeibei3i5rjaralikhebhihijlkrm",
+          "Name": "彭水县摩围山旅游开发有限公司",
+          "StartDate": "2017-06-29",
+          "Status": "存续",
+          "FundedRatio": "100%",
+          "ShouldCapi": "50000万元",
+          "SubscribedCapital": "50000",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "L",
+            "Industry": "租赁和商务服务业",
+            "SubIndustryCode": "72",
+            "SubIndustry": "商务服务业",
+            "MiddleCategoryCode": "729",
+            "MiddleCategory": "其他商务服务业",
+            "SmallCategoryCode": "7291",
+            "SmallCategory": "旅行社及相关服务"
+          },
+          "Area": {
+            "Province": "重庆市",
+            "City": "重庆市",
+            "County": "彭水苗族土家族自治县"
+          }
+        },
+        {
+          "KeyNo": "ehireym3eemehr3jik9lbblhp33vmh5i33",
+          "Name": "重庆中业投资集团股份有限公司",
+          "StartDate": "2006-02-20",
+          "Status": "存续",
+          "FundedRatio": "90%",
+          "ShouldCapi": "45000万元",
+          "SubscribedCapital": "45000",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "J",
+            "Industry": "金融业",
+            "SubIndustryCode": "67",
+            "SubIndustry": "资本市场服务",
+            "MiddleCategoryCode": "676",
+            "MiddleCategory": "资本投资服务",
+            "SmallCategoryCode": "6760",
+            "SmallCategory": "资本投资服务"
+          },
+          "Area": {
+            "Province": "重庆市",
+            "City": "重庆市",
+            "County": "彭水苗族土家族自治县"
+          }
+        },
+        {
+          "KeyNo": "dhrprym99mppkvhj3jihbslmpa995i3spj",
+          "Name": "彭水县盐丹文化旅游开发有限公司",
+          "StartDate": "2017-05-12",
+          "Status": "存续",
+          "FundedRatio": "100%",
+          "ShouldCapi": "30000万元",
+          "SubscribedCapital": "30000",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "L",
+            "Industry": "租赁和商务服务业",
+            "SubIndustryCode": "72",
+            "SubIndustry": "商务服务业",
+            "MiddleCategoryCode": "729",
+            "MiddleCategory": "其他商务服务业",
+            "SmallCategoryCode": "7291",
+            "SmallCategory": "旅行社及相关服务"
+          },
+          "Area": {
+            "Province": "重庆市",
+            "City": "重庆市",
+            "County": "彭水苗族土家族自治县"
+          }
+        },
+        {
+          "KeyNo": "6kr3ky3kkhpibpkj3hp5js5aaeki5seepk",
+          "Name": "重庆润蓉锐锦企业管理合伙企业（有限合伙）",
+          "StartDate": "2021-12-16",
+          "Status": "存续",
+          "FundedRatio": "34.3693%",
+          "ShouldCapi": "21000万元",
+          "SubscribedCapital": "21000",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "L",
+            "Industry": "租赁和商务服务业",
+            "SubIndustryCode": "72",
+            "SubIndustry": "商务服务业",
+            "MiddleCategoryCode": "722",
+            "MiddleCategory": "综合管理服务",
+            "SmallCategoryCode": "7229",
+            "SmallCategory": "其他综合管理服务"
+          },
+          "Area": {
+            "Province": "重庆市",
+            "City": "重庆市",
+            "County": "合川区"
+          }
+        },
+        {
+          "KeyNo": "0iaklymhvhj9jlrj3lpilsp5mj3rhbm5ee",
+          "Name": "重庆江汇建设工程有限责任公司",
+          "StartDate": "2011-12-27",
+          "Status": "存续",
+          "FundedRatio": "100%",
+          "ShouldCapi": "20000万元",
+          "SubscribedCapital": "20000",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "E",
+            "Industry": "建筑业",
+            "SubIndustryCode": "50",
+            "SubIndustry": "建筑装饰、装修和其他建筑业",
+            "MiddleCategoryCode": "509",
+            "MiddleCategory": "其他未列明建筑业",
+            "SmallCategoryCode": "5090",
+            "SmallCategory": "其他未列明建筑业"
+          },
+          "Area": {
+            "Province": "重庆市",
+            "City": "重庆市",
+            "County": "彭水苗族土家族自治县"
+          }
+        },
+        {
+          "KeyNo": "dsjpsylhamslbbaj3k5jp9pkhavkraprpv",
+          "Name": "彭水县九黎农业发展股份有限公司",
+          "StartDate": "2021-11-18",
+          "Status": "存续",
+          "FundedRatio": "90%",
+          "ShouldCapi": "4500万元",
+          "SubscribedCapital": "4500",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "A",
+            "Industry": "农、林、牧、渔业",
+            "SubIndustryCode": "01",
+            "SubIndustry": "农业",
+            "MiddleCategoryCode": "014",
+            "MiddleCategory": "蔬菜、食用菌及园艺作物种植",
+            "SmallCategoryCode": "0141",
+            "SmallCategory": "蔬菜种植"
+          },
+          "Area": {
+            "Province": "重庆市",
+            "City": "重庆市",
+            "County": "彭水苗族土家族自治县"
+          }
+        },
+        {
+          "KeyNo": "8rarryms5arkiaajsjm5leji5vibkavp5p",
+          "Name": "彭水九黎文化旅游投资有限公司",
+          "StartDate": "2012-06-13",
+          "Status": "存续",
+          "FundedRatio": "100%",
+          "ShouldCapi": "10000万元",
+          "SubscribedCapital": "10000",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "L",
+            "Industry": "租赁和商务服务业",
+            "SubIndustryCode": "72",
+            "SubIndustry": "商务服务业",
+            "MiddleCategoryCode": "729",
+            "MiddleCategory": "其他商务服务业",
+            "SmallCategoryCode": "7291",
+            "SmallCategory": "旅行社及相关服务"
+          },
+          "Area": {
+            "Province": "重庆市",
+            "City": "重庆市",
+            "County": "彭水苗族土家族自治县"
+          }
+        },
+        {
+          "KeyNo": "dlrk5yaslekbkv5jahbvm3s35pse5lhbia",
+          "Name": "华润新能源（彭水）有限公司",
+          "StartDate": "2023-03-16",
+          "Status": "存续",
+          "FundedRatio": "35%",
+          "ShouldCapi": "7507.5万元",
+          "SubscribedCapital": "7507.5",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "D",
+            "Industry": "电力、热力、燃气及水生产和供应业",
+            "SubIndustryCode": "44",
+            "SubIndustry": "电力、热力生产和供应业",
+            "MiddleCategoryCode": "441",
+            "MiddleCategory": "电力生产",
+            "SmallCategoryCode": "4415",
+            "SmallCategory": "风力发电"
+          },
+          "Area": {
+            "Province": "重庆市",
+            "City": "重庆市",
+            "County": "彭水苗族土家族自治县"
+          }
+        },
+        {
+          "KeyNo": "45l5vy3rmahjehsjbpbljbvkpbbjlhvhsm",
+          "Name": "重庆九黎旅游股份有限公司",
+          "StartDate": "2017-12-12",
+          "Status": "注销",
+          "FundedRatio": "11.1111%",
+          "ShouldCapi": "1000万元",
+          "SubscribedCapital": "1000",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "L",
+            "Industry": "租赁和商务服务业",
+            "SubIndustryCode": "72",
+            "SubIndustry": "商务服务业",
+            "MiddleCategoryCode": "729",
+            "MiddleCategory": "其他商务服务业",
+            "SmallCategoryCode": "7291",
+            "SmallCategory": "旅行社及相关服务"
+          },
+          "Area": {
+            "Province": "重庆市",
+            "City": "重庆市",
+            "County": "彭水苗族土家族自治县"
+          }
+        },
+        {
+          "KeyNo": "03bs9ylavhkhm5ijvbr39pe3jev3bmsmhi",
+          "Name": "彭水县黄帝峡巴渝民宿经营有限公司",
+          "StartDate": "2016-10-17",
+          "Status": "注销",
+          "FundedRatio": "80%",
+          "ShouldCapi": "200万元",
+          "SubscribedCapital": "200",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "L",
+            "Industry": "租赁和商务服务业",
+            "SubIndustryCode": "72",
+            "SubIndustry": "商务服务业",
+            "MiddleCategoryCode": "729",
+            "MiddleCategory": "其他商务服务业",
+            "SmallCategoryCode": "7299",
+            "SmallCategory": "其他未列明商务服务业"
+          },
+          "Area": {
+            "Province": "重庆市",
+            "City": "重庆市",
+            "County": "彭水苗族土家族自治县"
+          }
+        },
+        {
+          "KeyNo": "d9lsry9rahhi3bajp9irvihjm3m5jsp3av",
+          "Name": "彭水县廖家盖巴渝民宿经营有限公司",
+          "StartDate": "2016-06-29",
+          "Status": "注销",
+          "FundedRatio": "80%",
+          "ShouldCapi": "104万元",
+          "SubscribedCapital": "104",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "N",
+            "Industry": "水利、环境和公共设施管理业",
+            "SubIndustryCode": "78",
+            "SubIndustry": "公共设施管理业",
+            "MiddleCategoryCode": "786",
+            "MiddleCategory": "游览景区管理",
+            "SmallCategoryCode": "7869",
+            "SmallCategory": "其他游览景区管理"
+          },
+          "Area": {
+            "Province": "重庆市",
+            "City": "重庆市",
+            "County": "彭水苗族土家族自治县"
+          }
+        },
+        {
+          "KeyNo": "5bmrjyapssvkairjemiv5slhrhrsv5mek5",
+          "Name": "重庆娇阿依民族艺术团有限责任公司",
+          "StartDate": "2012-01-05",
+          "Status": "注销",
+          "FundedRatio": "100%",
+          "ShouldCapi": "100万元",
+          "SubscribedCapital": "100",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "R",
+            "Industry": "文化、体育和娱乐业",
+            "SubIndustryCode": "88",
+            "SubIndustry": "文化艺术业",
+            "MiddleCategoryCode": "881",
+            "MiddleCategory": "文艺创作与表演",
+            "SmallCategoryCode": "8810",
+            "SmallCategory": "文艺创作与表演"
+          },
+          "Area": {
+            "Province": "重庆市",
+            "City": "重庆市",
+            "County": "彭水苗族土家族自治县"
+          }
+        },
+        {
+          "KeyNo": "4abaiy9aeipasv9jmjmejm5mhemmmepji9",
+          "Name": "彭水县大厂坝巴渝民宿经营有限公司",
+          "StartDate": "2016-10-08",
+          "Status": "注销",
+          "FundedRatio": "80%",
+          "ShouldCapi": "88万元",
+          "SubscribedCapital": "88",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "Industry": {
+            "IndustryCode": "L",
+            "Industry": "租赁和商务服务业",
+            "SubIndustryCode": "72",
+            "SubIndustry": "商务服务业",
+            "MiddleCategoryCode": "729",
+            "MiddleCategory": "其他商务服务业",
+            "SmallCategoryCode": "7299",
+            "SmallCategory": "其他未列明商务服务业"
+          },
+          "Area": {
+            "Province": "重庆市",
+            "City": "重庆市",
+            "County": "彭水苗族土家族自治县"
+          }
+        }
+      ],
+      "ProductList": null,
+      "AdminLicenseList": [
+        {
+          "LicensDocNo": "LX5002432026042802",
+          "LicensDocName": "土地复垦方案审查",
+          "ValidityFrom": "2026-04-28",
+          "ValidityTo": "2031-04-28",
+          "LicensOffice": "重庆市彭水县规划和自然资源局",
+          "LicensContent": "重庆九黎旅游控股集团有限公司的大梁子至包家湾公路及安全提升工程临时用地土地复垦方案项目已通过土地复垦方案审查，复垦责任范围面积:2（公顷）",
+          "Source": "重庆市规划和自然资源局"
+        },
+        {
+          "LicensDocNo": "LX5002432025042801",
+          "LicensDocName": "土地复垦方案审查",
+          "ValidityFrom": "2025-04-28",
+          "ValidityTo": "2030-04-28",
+          "LicensOffice": "重庆市彭水县规划和自然资源局",
+          "LicensContent": "重庆九黎旅游控股集团有限公司的野鹅池至川洞槽公路及安全提升工程临时用地土地复垦方案项目已通过土地复垦方案审查，复垦责任范围面积:2（公顷）",
+          "Source": "重庆市规划和自然资源局"
+        },
+        {
+          "LicensDocNo": "渝ICP备2023010561号",
+          "LicensDocName": "关于重庆九黎旅游控股集团有限公司非经营性互联网信息服务备案核准",
+          "ValidityFrom": "2025-04-14",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "市通信管理局",
+          "LicensContent": "备案",
+          "Source": "市通信管理局"
+        },
+        {
+          "LicensDocNo": "彭水交〔2024〕000334",
+          "LicensDocName": "关于重庆九黎旅游控股集团有限公司涉路施工许可",
+          "ValidityFrom": "2024-06-06",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "重庆市彭水苗族土家族自治县交通运输委员会",
+          "LicensContent": "许可 - 设置非公路标志审批",
+          "Source": "重庆市彭水苗族土家族自治县交通运输委员会"
+        },
+        {
+          "LicensDocNo": "彭水规资核〔2024〕0011号",
+          "LicensDocName": "建设工程规划核验（验收）",
+          "ValidityFrom": "2024-05-11",
+          "ValidityTo": "",
+          "LicensOffice": "重庆市彭水县规划和自然资源局",
+          "LicensContent": "彭水蚩尤九黎城蚩尤九黎文化区建设项目工程位于彭水县九黎城片区,规划核实总建筑面积19723平方米",
+          "Source": "重庆市规划和自然资源局"
+        },
+        {
+          "LicensDocNo": "渝ICP备2023010561号-1",
+          "LicensDocName": "关于重庆九黎旅游控股集团有限公司非经营性互联网信息服务备案核准",
+          "ValidityFrom": "2023-09-25",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "市通信管理局",
+          "LicensContent": "备案",
+          "Source": "市通信管理局"
+        },
+        {
+          "LicensDocNo": "彭交路许可〔2023〕24号",
+          "LicensDocName": "重庆市公路路政管理许可证",
+          "ValidityFrom": "2023-05-24",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "彭水苗族土家族自治县交通局",
+          "LicensContent": "跨越、穿越公路及在公路用地范围内架设、埋设管线、电缆等设施，或者利用公路桥梁、公路隧道、涵洞铺设电缆等设施许可",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "渝林许可地(2023073号)",
+          "LicensDocName": "使用林地许可（永久）",
+          "ValidityFrom": "2023-03-30",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "彭水苗族土家族自治县林业局",
+          "LicensContent": "关于彭水县九黎城苗寨风情展示区建设项目使用林地审批",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "渝抗核202235号",
+          "LicensDocName": "超限高层建筑抗震设防专项审查核准通知书",
+          "ValidityFrom": "2022-12-15",
+          "ValidityTo": "",
+          "LicensOffice": "市住房城乡建委",
+          "LicensContent": "超限高层建筑抗震设防专项审查核准",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "LX5002432022121201",
+          "LicensDocName": "土地复垦方案审查",
+          "ValidityFrom": "2022-12-13",
+          "ValidityTo": "2027-12-13",
+          "LicensOffice": "重庆市彭水县规划和自然资源局",
+          "LicensContent": "重庆九黎旅游控股集团有限公司的摩围山新建公路及配套工程设施建设二期临时用地土地复垦项目已通过土地复垦方案审查，复垦责任范围面积:1（公顷）",
+          "Source": "重庆市规划和自然资源局"
+        },
+        {
+          "LicensDocNo": "LX5002432022090801",
+          "LicensDocName": "土地复垦方案审查",
+          "ValidityFrom": "2022-09-08",
+          "ValidityTo": "2026-09-08",
+          "LicensOffice": "重庆市彭水县规划和自然资源局",
+          "LicensContent": "重庆九黎旅游控股集团有限公司的彭水县摩围山森林旅游基地建设施工便道临时用地土地复垦项目已通过土地复垦方案审查，复垦责任范围面积:2（公顷）",
+          "Source": "重庆市规划和自然资源局"
+        },
+        {
+          "LicensDocNo": "渝建彭消审字(2022)第12号",
+          "LicensDocName": "工程建设项目消防设计审查确认书",
+          "ValidityFrom": "2022-09-05",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "彭水苗族土家族自治县住房城乡建委",
+          "LicensContent": "彭水县摩围山日月星辰森林康养中心1＃楼消防设计审查确认",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "",
+          "LicensDocName": "关于彭水县蚩尤九黎城文化区A区配套设施提档升级项目立项的批复",
+          "ValidityFrom": "2022-02-22",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "彭水苗族土家族自治县发展改革委",
+          "LicensContent": "立项许可",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "渝抗核〔2022〕2号",
+          "LicensDocName": "超限高层建筑工程抗震设防专项审查核准通知书",
+          "ValidityFrom": "2022-01-24",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "市住房城乡建委",
+          "LicensContent": "超限核准",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "BGB-202201",
+          "LicensDocName": "彭水县摩围山日月星辰森林康养中心——————生产建设项目水土保持",
+          "ValidityFrom": "2022-01-11",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "彭水苗族土家族自治县水利局",
+          "LicensContent": "同意彭水县摩围山日月星辰森林康养中心——————生产建设项目水土保持方案审批（报告表）内容",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "彭水发改发〔2021〕79号",
+          "LicensDocName": "关于郁山盐丹文化博物馆及配套工程立项的批复",
+          "ValidityFrom": "2021-04-14",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "彭水苗族土家族自治县发展改革委",
+          "LicensContent": "一、项目名称：郁山盐丹文化博物馆及配套工程。 二、项目代码：2101-500243-04-01-612258。 三、项目业主：重庆九黎旅游控股集团有限公司。 四、项目建设地点：郁山古镇。 五、项目建设内容及规模： 该项目主要建设游客服务设施、旅游交通设施、旅游停车场、旅游厕所等内容。其中：建设游客服务设施2300平方米,含盐丹文化博物馆2000平方米、其他配套服务设施300平方米；旅游交通设施设置标识标牌300套；建设旅游厕所360平方米。 六、总投资及资金筹措方案：该项目计划总投资约1590万元。资金来源：业主自筹。 七、建设工期：24个月",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "彭水发改发〔2021〕80号",
+          "LicensDocName": "关于九黎文化区一期配套设施工程立项的批复",
+          "ValidityFrom": "2021-04-14",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "彭水苗族土家族自治县发展改革委",
+          "LicensContent": "一、项目名称：九黎文化区一期配套设施工程。 二、项目代码：2101-500243-04-05-616449。 三、项目业主：重庆九黎旅游控股集团有限公司。 四、项目建设地点：彭水县蚩尤九黎城。 五、项目建设内容及规模： 该项目建设智慧管理设施，包括智能监控1套和安防消防1套、应急救援设施1套；游客服务设施，包括游客服务设施智能化改造1套，观景平台3个，分布式浏览休憩设施12个；旅游交通设施，包括完善景区内标志标识系统1套；旅游停车场，包括原有配套停车场智能化改造1套、加装汽车充电设施7个。 六、总投资及资金筹措方案：该项目计划总投资约4020万元。资金来源：业主自筹。 七、建设工期：24个月",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "彭水发改发〔2021〕81号",
+          "LicensDocName": "关于摩围山景区生态保护及服务工程立项的批复",
+          "ValidityFrom": "2021-04-12",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "彭水苗族土家族自治县发展改革委",
+          "LicensContent": "一、项目名称：摩围山景区生态保护及服务工程。 二、项目代码：2101-500243-04-01-339628。 三、项目业主：重庆九黎旅游控股集团有限公司。 四、项目建设地点：彭水县摩围山。 五、项目建设内容及规模： 该项目主要建设保护管理设施、生态服务设施两方面内容。拟建的保护管理设施包括：界碑50块、界桩300个、围栏15公里、标识标牌300套、应急救援设施1套、防灾减灾设施1套、卫生救援设施1套。拟建的生态服务设施：步行道5公里、垃圾污水中转收集设施1项、供水供电设施1项、生态厕所360平方米、停车场3500平方米。 六、总投资及资金筹措方案：该项目计划总投资约1566万元。资金来源：业主自筹。 七、建设工期：24个月",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "渝地(2020)划拨(彭)12号",
+          "LicensDocName": "国有建设用地使用权划拨审查",
+          "ValidityFrom": "2020-10-09",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "重庆市彭水县规划和自然资源局",
+          "LicensContent": "经审查,同意彭水县摩围山云顶寺片区基础设施建设项目的国有建设用地使用权划拨申请",
+          "Source": "重庆市规划和自然资源局"
+        },
+        {
+          "LicensDocNo": "0088956",
+          "LicensDocName": "彭水苗族土家族自治县发展和改革委员会关于重庆九黎旅游控股集团有限",
+          "ValidityFrom": "2019-11-01",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "彭水苗族土家族自治县发展和改革委员会",
+          "LicensContent": "项目主要建设内容为彭水县摩围山云顶寺片区基础设施建设项目、云顶接待设施工程、休闲娱乐项目、景区配套基础设施、景观干道、景区智慧旅游提档等，具体建设内容如下：彭水县摩围山云顶寺片区基础设施建设项目包括：修缮游客休息院，新建配套用房（食堂、管理用房、景区办公室、厕所、水泵房、游客服务中心、游客服务中心），景观牌坊，景观步道，放生池，配套基础设施（室内室外给排水、电气安装、消防系统、停车场、生化池、挡墙、栏杆、绿化景观、雕塑等）开发建设。云顶接待设施：云顶酒店、儿童游客设施（亲子农庄、亲子乐园等）、室外大人设施（民族风情表演等）。休闲娱乐项目主要建设内容包括：新增火车酒店、露营地、小木屋、绿地、运动场、飞跃丛林、观景平台、游步道的建设，并且就现有娱乐设施进行翻新改建；配套基础设施主要建设内容包括：景区内标示标牌、景区大门、生态停车场、景区厕所、林相改造（主要引进种植景观树种，培育多彩观赏林，对景区林下进行花草种植，道路的修缮、游玩设施的建设）、绿化、景点连接道路、雕塑、文化墙的建设，购置景区交通配套设施（大巴车、电瓶车、小火车）；景观干道；智慧旅游信息系统的建设",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "0088961",
+          "LicensDocName": "重庆市企业投资项目备案证",
+          "ValidityFrom": "2019-11-01",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "彭水苗族土家族自治县发展和改革委员会",
+          "LicensContent": "项目主要建设内容为彭水县摩围山云顶寺片区基础设施建设项目、云顶接待设施工程、休闲娱乐项目、景区配套基础设施、景观干道、景区智慧旅游提档等，具体建设内容如下：彭水县摩围山云顶寺片区基础设施建设项目包括：修缮游客休息院，新建配套用房（食堂、管理用房、景区办公室、厕所、水泵房、游客服务中心、游客服务中心），景观牌坊，景观步道，放生池，配套基础设施（室内室外给排水、电气安装、消防系统、停车场、生化池、挡墙、栏杆、绿化景观、雕塑等）开发建设。云顶接待设施：云顶酒店、儿童游客设施（亲子农庄、亲子乐园等）、室外大人设施（民族风情表演等）。休闲娱乐项目主要建设内容包括：新增火车酒店、露营地、小木屋、绿地、运动场、飞跃丛林、观景平台、游步道的建设，并且就现有娱乐设施进行翻新改建；配套基础设施主要建设内容包括：景区内标示标牌、景区大门、生态停车场、景区厕所、林相改造（主要引进种植景观树种，培育多彩观赏林，对景区林下进行花草种植，道路的修缮、游玩设施的建设）、绿化、景点连接道路、雕塑、文化墙的建设，购置景区交通配套设施（大巴车、电瓶车、小火车）；景观干道；智慧旅游信息系统的建设",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "0089042",
+          "LicensDocName": "重庆市企业投资项目备案证",
+          "ValidityFrom": "2019-11-01",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "彭水苗族土家族自治县发展和改革委员会",
+          "LicensContent": "彭水苗族土家族自治县发展和改革委员会",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "0096308",
+          "LicensDocName": "重庆市企业投资项目备案证",
+          "ValidityFrom": "2019-10-31",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "彭水苗族土家族自治县发展和改革委员会",
+          "LicensContent": "项目主要建设内容为彭水县摩围山云顶寺片区基础设施建设项目、云顶接待设施工程、休闲娱乐项目、景区配套基础设施、景观干道、景区智慧旅游提档等，具体建设内容如下：彭水县摩围山云顶寺片区基础设施建设项目包括：修缮游客休息院，新建配套用房（食堂、管理用房、景区办公室、厕所、水泵房、游客服务中心、游客服务中心），景观牌坊，景观步道，放生池，配套基础设施（室内室外给排水、电气安装、消防系统、停车场、生化池、挡墙、栏杆、绿化景观、雕塑等）开发建设。云顶接待设施：云顶酒店、儿童游客设施（亲子农庄、亲子乐园等）、室外大人设施（民族风情表演等）。休闲娱乐项目主要建设内容包括：新增火车酒店、露营地、小木屋、绿地、运动场、飞跃丛林、观景平台、游步道的建设，并且就现有娱乐设施进行翻新改建；配套基础设施主要建设内容包括：景区内标示标牌、景区大门、生态停车场、景区厕所、林相改造（主要引进种植景观树种，培育多彩观赏林，对景区林下进行花草种植，道路的修缮、游玩设施的建设）、绿化、景点连接道路、雕塑、文化墙的建设，购置景区交通配套设施（大巴车、电瓶车、小火车）；景观干道；智慧旅游信息系统的建设",
+          "Source": "电子政务办"
+        },
+        {
+          "LicensDocNo": "渝施工图备〔彭水2019-6〕",
+          "LicensDocName": "重庆市建设工程施工图设计文件审查备案凭证",
+          "ValidityFrom": "2019-05-05",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "彭水苗族土家族自治县住房和城乡建设委员会",
+          "LicensContent": "重庆市彭水县独立矿区摩围山旅游区基础设施建设项目（景观公路）施工图审查备案",
+          "Source": "彭水苗族土家族自治县-县发展改革委"
+        },
+        {
+          "LicensDocNo": "彭水水务[2017]250号",
+          "LicensDocName": "",
+          "ValidityFrom": "2018-06-08",
+          "ValidityTo": "",
+          "LicensOffice": "彭水苗族土家族自治县水务局、发改委",
+          "LicensContent": "生产建设项目水土保持方案审批",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "渝规彭水核〔2018〕0011号",
+          "LicensDocName": "",
+          "ValidityFrom": "2018-06-01",
+          "ValidityTo": "",
+          "LicensOffice": "彭水苗族土家族自治县规划局",
+          "LicensContent": "重庆市少数民族传统体育训练中心工程位于彭水县润溪乡樱桃井村1组,规划核实总建筑面积10904平方米",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "地字第500243201800012号",
+          "LicensDocName": "",
+          "ValidityFrom": "2018-05-28",
+          "ValidityTo": "",
+          "LicensOffice": "彭水县苗族土家族自治县规划局",
+          "LicensContent": "彭水县摩围山云顶寺片区基础设施建设项目",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "地字第500243201800011号",
+          "LicensDocName": "",
+          "ValidityFrom": "2018-05-08",
+          "ValidityTo": "",
+          "LicensOffice": "彭水县苗族土家族自治县规划局",
+          "LicensContent": "摩围山景区A地块接待设施建设项目",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "地字第市政500243201800002号",
+          "LicensDocName": "",
+          "ValidityFrom": "2018-05-08",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "彭水苗族土家族自治县规划局",
+          "LicensContent": "重庆市彭水县独立工矿区摩围山旅游区基础设施建设项目项目位于彭水县摩围山旅游度假区,建设用地总面积151460平方米",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "彭水发改发〔2018〕103号",
+          "LicensDocName": "",
+          "ValidityFrom": "2018-04-03",
+          "ValidityTo": "",
+          "LicensOffice": "彭水苗族土家族自治县发展和改革委员会",
+          "LicensContent": "关于摩围山景区A地块接待设施建设项目立项的批复（2018-500243-50-01-022575）政府投资建设的固定资产投资项目审批",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "500243E17",
+          "LicensDocName": "",
+          "ValidityFrom": "2018-02-09",
+          "ValidityTo": "",
+          "LicensOffice": "彭水县城乡建委委员会",
+          "LicensContent": "建设工程施工许可",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "彭水发改发〔2018〕27号",
+          "LicensDocName": "",
+          "ValidityFrom": "2018-01-31",
+          "ValidityTo": "",
+          "LicensOffice": "彭水苗族土家族自治县发展和改革委员会",
+          "LicensContent": "关于旅游产业运行监测与应急指挥平台项目可行性研究报告的批复（2017-500243-50-01-013176）政府投资建设的固定资产投资项目审批",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "渝（彭）环准[2017]29号",
+          "LicensDocName": "",
+          "ValidityFrom": "2017-12-28",
+          "ValidityTo": "",
+          "LicensOffice": "彭水县环保局",
+          "LicensContent": "重庆市建设项目环境保护批准书",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "渝（彭）环准[2017]24号",
+          "LicensDocName": "",
+          "ValidityFrom": "2017-12-11",
+          "ValidityTo": "",
+          "LicensOffice": "彭水县环保局",
+          "LicensContent": "重庆市建设项目环境保护批准书",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "彭水发改发〔2017〕561号",
+          "LicensDocName": "",
+          "ValidityFrom": "2017-12-08",
+          "ValidityTo": "",
+          "LicensOffice": "彭水苗族土家族自治县发展和改革委员会",
+          "LicensContent": "关于彭水县旅游产业运行监测与应急指挥平台建设项目立项的批复（2017-500243-50-01-013176）政府投资建设的固定资产投资项目审批",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "彭水发改发〔2017〕545号",
+          "LicensDocName": "",
+          "ValidityFrom": "2017-11-29",
+          "ValidityTo": "",
+          "LicensOffice": "彭水苗族土家族自治县发展和改革委员会",
+          "LicensContent": "关于彭水蚩尤九黎城苗寨风情展示区建设项目可行性研究报告的批复（2015-500243-50-01-000590）政府投资建设的固定资产投资项目审批",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "彭水发改发〔2017〕417号",
+          "LicensDocName": "",
+          "ValidityFrom": "2017-08-28",
+          "ValidityTo": "",
+          "LicensOffice": "彭水苗族土家族自治县发展和改革委员会",
+          "LicensContent": "关于彭水县郁山镇中业福禄居农民集中住房建设项目可行性研究报告的批复（2015-500243-50-01-000623）政府投资建设的固定资产投资项目审批",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "地字第500243201700015号",
+          "LicensDocName": "",
+          "ValidityFrom": "2017-08-09",
+          "ValidityTo": "",
+          "LicensOffice": "彭水县苗族土家族自治县规划局",
+          "LicensContent": "彭水县独立工矿区摩围山旅游区（游客接待中心）基础设施建设项目",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "彭水发改发〔2017〕348号",
+          "LicensDocName": "",
+          "ValidityFrom": "2017-07-31",
+          "ValidityTo": "",
+          "LicensOffice": "彭水苗族土家族自治县发展和改革委员会",
+          "LicensContent": "关于禹王宫、善堂、万寿宫文物迁建工程立项的批复（2017-500243-50-01-007960）政府投资建设的固定资产投资项目审批",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "彭水发改发〔2017〕328号",
+          "LicensDocName": "",
+          "ValidityFrom": "2017-07-07",
+          "ValidityTo": "",
+          "LicensOffice": "彭水苗族土家族自治县发展和改革委员会",
+          "LicensContent": "关于撤消彭水摩围山森林防火隔离公路工程立项有关事宜的批复/政府投资建设的固定资产投资项目审批",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "彭水发改发〔2017〕315号",
+          "LicensDocName": "",
+          "ValidityFrom": "2017-07-07",
+          "ValidityTo": "",
+          "LicensOffice": "彭水苗族土家族自治县发展和改革委员会",
+          "LicensContent": "关于彭水蚩尤九黎城蚩尤九黎文化区建设项目可行性研究报告的批复（2015-500243-50-01-000589）政府投资建设的固定资产投资项目审批",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "彭水发改发〔2017〕241号",
+          "LicensDocName": "",
+          "ValidityFrom": "2017-06-07",
+          "ValidityTo": "",
+          "LicensOffice": "彭水苗族土家族自治县发展和改革委员会",
+          "LicensContent": "关于彭水县郁山镇中业福禄居农民集中住房建设项目业主变更的批复（2015-500243-50-01-000879）政府投资建设的固定资产投资项目审批",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "彭水发改发〔2017〕104号",
+          "LicensDocName": "",
+          "ValidityFrom": "2017-03-30",
+          "ValidityTo": "",
+          "LicensOffice": "彭水苗族土家族自治县发展和改革委员会",
+          "LicensContent": "关于彭水县摩围山国家森林公园旅游休闲度假区一期工程立项的批复（2017-500243-50-01-002203）政府投资建设的固定资产投资项目审批",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "(彭工商)登记内变字[2017]第015953号",
+          "LicensDocName": "准予变更登记通知书",
+          "ValidityFrom": "2017-03-01",
+          "ValidityTo": "",
+          "LicensOffice": "重庆市彭水苗族土家族自治县工商行政管理局",
+          "LicensContent": "名称变更（原名称：彭水中业实业发展有限公司，变更后名称：重庆九黎旅游控股集团有限公司）、经营范围变更",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "彭水发改发〔2017〕31号",
+          "LicensDocName": "",
+          "ValidityFrom": "2017-02-06",
+          "ValidityTo": "",
+          "LicensOffice": "彭水苗族土家族自治县发展和改革委员会",
+          "LicensContent": "关于彭水县下塘片区宜居乡村改造工程可行性研究报告的批复（2017-500243-47-01-000563）政府投资建设的固定资产投资项目审批",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "",
+          "LicensDocName": "",
+          "ValidityFrom": "2016-08-11",
+          "ValidityTo": "2099-12-31",
+          "LicensOffice": "彭水苗族土家族自治县质量技术监督局",
+          "LicensContent": "电梯使用登记",
+          "Source": ""
+        },
+        {
+          "LicensDocNo": "(彭工商)登记内变字[2016]第001794号",
+          "LicensDocName": "准予变更登记通知书",
+          "ValidityFrom": "2016-01-08",
+          "ValidityTo": "",
+          "LicensOffice": "重庆市彭水苗族土家族自治县工商行政管理局",
+          "LicensContent": "注册资本（资金数额）变更、股东变更",
+          "Source": ""
+        }
+      ],
+      "ApproveSiteList": [
+        {
+          "Name": "",
+          "WebAddress": "",
+          "DomainName": "cqjljt.com",
+          "LesenceNo": "渝ICP备2023010561号-1",
+          "AuditDate": "2025-04-09"
+        }
+      ],
+      "SpotCheckList": null,
+      "TaxCreditList": null,
+      "FinancialInformation": {
+        "AccountTitle": "营业收入",
+        "Amount": "6.85亿元",
+        "Year": "2024"
+      },
+      "IndustryChainList": [
+        {
+          "IndustryChainName": "食品饮料",
+          "NodeList": [
+            {
+              "NodeName": "农业种植",
+              "RelevanceLevel": "中"
+            },
+            {
+              "NodeName": "餐饮服务",
+              "RelevanceLevel": "弱"
+            }
+          ]
+        },
+        {
+          "IndustryChainName": "中药",
+          "NodeList": [
+            {
+              "NodeName": "药材作物",
+              "RelevanceLevel": "中"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

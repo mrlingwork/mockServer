@@ -1,0 +1,22 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "C740YS",
+        "Liandate": "2026-07-18 00:00:00",
+        "Anno": "(2026)浙0603执8899号",
+        "Executegov": "浙江省绍兴市柯桥区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-07-20",
+        "Amount": "420000"
+      }
+    ]
+  }
+}

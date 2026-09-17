@@ -1,0 +1,22 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "C74001",
+        "Liandate": "2025-06-12 00:00:00",
+        "Anno": "(2025)渝08执2468-20250612号",
+        "Executegov": "河东区区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2025-06-12",
+        "Amount": "11000"
+      }
+    ]
+  }
+}

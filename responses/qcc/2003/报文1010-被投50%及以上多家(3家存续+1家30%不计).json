@@ -1,0 +1,71 @@
+{
+  "Status": "200",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "ChangeList": [],
+      "RegistCapi": "5000万元",
+      "RealCapi": "5000万元",
+      "StartDate": "2011-09-01",
+      "TaxCreditList": [],
+      "PubPartnerList": [],
+      "InvestmentList": [
+        {
+          "FundedRatio": "51%",
+          "Status": "存续",
+          "Name": "重庆某某制造子公司有限公司"
+        },
+        {
+          "FundedRatio": "55%",
+          "Status": "存续",
+          "Name": "四川某某销售子公司有限公司"
+        },
+        {
+          "FundedRatio": "80%",
+          "Status": "存续",
+          "Name": "云南某某贸易子公司有限公司"
+        },
+        {
+          "FundedRatio": "30%",
+          "Status": "存续",
+          "Name": "重庆某某参股贸易有限公司"
+        }
+      ],
+      "CompanyType": "5",
+      "TagList": [
+        {
+          "Name": "民营企业"
+        }
+      ],
+      "StockInfo": {},
+      "SmallCategoryCode": "9999",
+      "AreaCode": "500000",
+      "PartnerList": [
+        {
+          "StockType": "企业法人",
+          "StockPercent": "60%",
+          "StockName": "重庆某某实业集团有限公司",
+          "ShouldCapi": "3000万元"
+        },
+        {
+          "StockType": "自然人股东",
+          "StockPercent": "40%",
+          "StockName": "张三",
+          "ShouldCapi": "2000万元"
+        }
+      ],
+      "EmployeeList": [
+        {
+          "Name": "张三"
+        }
+      ],
+      "ActualControllerList": [
+        {
+          "IsActual": "1",
+          "Name": "张三",
+          "FinalBenefitPercent": "40%"
+        }
+      ]
+    }
+  }
+}

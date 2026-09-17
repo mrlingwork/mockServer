@@ -1,114 +1,163 @@
-# Render 免费层部署指南（当前推荐方案）
+# Render 部署与运维手册（本项目唯一部署方式）
 
-> 背景：Hugging Face Spaces 自 2026 年起创建 Docker/Gradio Space 需要 PRO 付费订阅，
-> 免费仅剩 Static Spaces（只能托管静态页面，无法运行 Python 服务），故放弃 HF 方案。
-> 改用 **Render.com 免费层**：免信用卡、支持 Docker、自动 HTTPS、送 `*.onrender.com` 固定域名。
+> 更新：2026-09-17 · 状态：**已上线运行**
+> 早期尝试过的「Cloudflare Tunnel / localhost.run 内网穿透 + 鉴权网关」路线已**整体作废并清理**，
+> 见文末「已废弃方案」。当前统一走 Render。
 
-## 一、Render 免费层关键事实（2026-09 核实）
+---
+
+## 一、线上实例现状
+
+| 项目 | 值 |
+|---|---|
+| **访问地址** | `https://qcc-mock-server.onrender.com` |
+| serviceId | `srv-daljtr6k1f9s738gota0` |
+| 控制台 | https://dashboard.render.com/web/srv-daljtr6k1f9s738gota0 |
+| 代码源 | `https://github.com/mrlingwork/mockServer`（**公开仓库**）@ 分支 `master` |
+| 运行时 | `docker`（自动识别根目录 `Dockerfile`） |
+| 区域 / 套餐 | `singapore` / `free` |
+| 健康检查路径 | `/admin/health` |
+| 自动部署 | ❌ **关闭**（`autoDeploy = no`），改代码后需手动触发，见第四节 |
+| 环境变量 | `QCCMOCK_ADMIN_USER` = `admin`、`QCCMOCK_ADMIN_PASSWORD` = 强口令 |
+
+> 后台口令**不进仓库**，只存在 Render 环境变量与本机 `~/.qccmock_render_admin`（权限 600）。
+> 它覆盖了仓库 `config/server.json` 里的默认弱口令 `123456`。
+
+## 二、为什么是 Render（平台事实，2026-09 实测）
 
 | 项目 | 说明 |
 |---|---|
-| 信用卡 | **不需要**（GitHub/Google/邮箱注册即可） |
-| 费用 | 免费 Web Service，750 实例小时/月（够 1 个服务全天运行） |
-| 配置 | 0.1 CPU / 512 MB 内存（本 Mock 服务足够） |
-| **休眠策略** | **15 分钟无请求自动休眠，下次请求冷启动约 50~60 秒** |
-| 域名 | `https://<服务名>.onrender.com` 固定不变，自动 HTTPS |
-| 持久化 | 文件系统**临时**（重启/重新部署后运行时改动丢失，以仓库内报文为准） |
-| 部署方式 | ① 连 GitHub/GitLab/Bitbucket 账号（可读私有仓库、push 自动部署）；② **Public Git Repository** 填公开仓库 URL（无需绑定账号，**但不支持自动部署**）；③ 预构建 Docker 镜像 |
+| 信用卡 | **不需要**（免费层实测未触发绑卡） |
+| 费用 | 免费 Web Service，750 实例小时/月 |
+| 配置 | 0.1 CPU / 512 MB（本 Mock 服务足够） |
+| **休眠** | **15 分钟无请求休眠，下次请求冷启动约 50~60 秒** |
+| 域名 | `https://<服务名>.onrender.com` **固定不变**，自动 HTTPS |
+| 持久化 | 文件系统**临时**。运行时改动的报文/配置在重启或重新部署后丢失，**以仓库内文件为准** |
 
-## 二、部署步骤（约 10 分钟）
+### 两条实测硬约束（很重要）
 
-### 1. 代码放到 Git 仓库
-本项目代码已托管在 **Gitee**：`https://gitee.com/linglei/mock-server.git`（默认分支 `master`），无需重建仓库。若需在别处另建：
+1. **Render 拉不到 Gitee。** 经 API 实测，`repo` 字段只接受 `github.com` / `gitlab.com` /
+   `bitbucket.org` / `cursor.com` 四种地址，传 Gitee 返回
+   `HTTP 400 passed in repository URL is invalid or unfetchable`。
+   用格式合法但**不存在**的 GitHub 地址会被**同样**拒绝 → 说明 Render 是**真的去 clone**，
+   不是纯域名白名单。**结论：Gitee 不能作为部署源，必须用 GitHub。**
+   本仓库的 Gitee 地址 `https://gitee.com/linglei/mock-server.git` 现仅作国内备份保留。
+2. **公开仓库无需任何 Git 授权即可部署。** 实测通过 API 用公开 GitHub 仓库建服务成功，
+   不必连接 Git Provider，反之**私有仓库必须连接 Git Provider 授权**。
+
+## 三、日常改代码后的发布流程
+
+> 因服务是「公开仓库 URL」方式创建，**没有 push 自动部署**。
 
 ```bash
-git remote add origin <你的仓库地址>
-git push -u origin master
+# 1) 改完代码，提交并推送到 GitHub
+cd /Users/lingl/AIDir/企查查mock服务/qcc-mock-server
+git add -A && git commit -m "feat: 新增 XX 接口报文"
+git push github master        # 见下方「远端配置」说明
+
+# 2) 触发 Render 重新部署（脚本在 ~/.qccmock_render/）
+python3 ~/.qccmock_render/redeploy.py                 # 部署 master 最新提交
+python3 ~/.qccmock_render/redeploy.py --clear-cache   # 构建异常时清缓存重来
+
+# 3) 端到端验证（7 项断言）
+python3 ~/.qccmock_render/render_test.py
 ```
 
-**Render 拉代码的三条路径**（对应上面「部署方式」①②③，按你的仓库平台选）：
+**远端配置说明**：本地仓库 `origin` 当前指向 Gitee。要让 `git push github` 可用，需新增
+GitHub 远端（首次 push 会用 GitHub 用户名 + Personal Access Token 认证）：
 
-| 路径 | 适用 | 自动部署 |
-|---|---|---|
-| Git Provider 账号连接 | GitHub / GitLab / Bitbucket（公开或私有） | ✅ push 即自动重新部署 |
-| **Public Git Repository** | 任何**公开**仓库，填 URL 即可。Gitee 走这条 | ❌ 需在面板手动 **Manual Deploy** |
-| Existing Image | 已构建好镜像 | — |
+```bash
+git remote add github https://github.com/mrlingwork/mockServer.git
+git remote -v          # 确认 origin=gitee, github=GitHub（两个都保留，互为备份）
+```
 
-> Gitee 用户注意：Render 的 Git Provider 授权**只支持 GitHub/GitLab/Bitbucket**，所以
-> ① Gitee 公开仓库 → 用 **Public Git Repository** 填 `https://gitee.com/linglei/mock-server.git`；
-> ② Gitee 私有仓库目前无法直连（Render 不持有 Gitee 凭据，Public URL 方式也读不到私有库）——
-> 这也是本仓库当前保持公开的原因之一。若希望「私有仓库 + 自动部署」，需把代码镜像一份到 GitHub。
+> 也可在面板 Settings → **Deploy Hook** 生成一个 URL，之后 `curl -X POST <hook>` 即可触发部署；
+> 效果与 `redeploy.py` 相同，二者按需选用。
 
-> 分支名以仓库实际默认分支为准：本项目当前为 `master`（Gitee 仓库默认分支）。若你的仓库默认是 `main`，把上面最后一行换成 `git push -u origin main`，并在 Render 创建服务时把 **Branch** 选成对应分支。
+## 四、运维脚本（`~/.qccmock_render/`，权限 600）
 
-`.gitignore` 已排除 `.workbuddy/`、`*.bak`、`logs/`、`certs/` 等敏感/缓存文件，可直接推。
+| 脚本 | 用途 |
+|---|---|
+| `deploy_render.py` | **首次创建**服务（已执行过，勿重复运行，否则会多建一个服务） |
+| `redeploy.py` | 触发一次部署并轮询到终态（失败返回码 2） |
+| `watch_deploy.py` | 只轮询当前部署状态，不触发 |
+| `render_test.py` | 线上端到端验证（8 项断言）：健康检查 / 鉴权正反例 / 业务接口 / 信封字段 / 分页切片。**口令失配时自愈** |
 
-### 2. Render 创建 Web Service
-1. 注册/登录 [render.com](https://render.com)（可用 GitHub/Google/邮箱注册，**不需要信用卡**）。
-2. Dashboard → **New +** → **Web Service**。
-3. 选择代码来源：
-   - 用 **Public Git Repository** → 填 `https://gitee.com/linglei/mock-server.git` → Connect；
-   - 或先用 **Git Provider** 连接 GitHub 账号再选仓库（支持自动部署）。
-   注意把 **Branch** 选为 `master`。
-4. 配置：
-   - **Name**：`qcc-mock-server`（决定公网域名）
-   - **Region**：Singapore（离国内最近，延迟最低）
-   - **Runtime**：会自动检测到 `Dockerfile`，保持即可
-   - **Instance Type**：**Free**
-   - **Environment Variables**（建议添加，见下方安全项）：
-     | Key | Value | 说明 |
-     |---|---|---|
-     | `QCCMOCK_ADMIN_PASSWORD` | 你的强密码 | 覆盖默认 `123456`（管理后台登录密码） |
-     | `QCCMOCK_ADMIN_USER` | 你的用户名 | 可选，默认 `admin` |
-     | `QCCMOCK_SECRET_KEY` | 真实 secretKey | 可选，避免凭据写进仓库 |
-5. 点 **Create Web Service**，等待构建（约 2~5 分钟）。
+前置凭据（**均已在位，勿提交进任何仓库**）：
 
-### 3. 验证
-构建完成后访问：
-- `https://<服务名>.onrender.com/` → 302 跳转 `/admin/ui`，浏览器弹出登录框（用上面设置的用户名/密码）
-- `https://<服务名>.onrender.com/admin/health` → 返回 JSON（免登录，可直接用于探活）
-- 命令行带凭据访问后台接口：
-  `curl -u admin:<你的密码> https://<服务名>.onrender.com/admin/api/sources`
-- 业务接口示例（若 auth 为 none）：
-  `https://<服务名>.onrender.com/CustomerDueDiligence/KYC?searchKey=9150022574287927X3`
+- `~/.render_key` — Render API Key（`rnd_` 开头 32 字符）。面板：Account Settings → API Keys
+- `~/.qccmock_render_admin` — 管理后台口令
+- `~/.qccmock_render_service.json` — 服务信息（含 serviceId，脚本依赖）
 
-端口说明：Render 会注入 `PORT` 环境变量（默认 10000），Dockerfile 的启动命令已通过
-`QCCMOCK_PORT=${PORT:-8087}` 自动跟随，**无需任何手工配置**。
+## 五、验证基线（2026-09-17 全绿）
 
-## 三、⚠️ 发布前安全清单
+| 检查项 | 预期 |
+|---|---|
+| `/admin/health` | 200 免鉴权。报文 `Result` 含 `port` / `pid` / `uptimeSeconds` / `startedAt`，其中 `Result.registry.apiCount` = 169 |
+| `/admin/ui`、`/admin/api/apis`、`/admin/calls` 无凭据 | **401** |
+| 错口令 | **401** |
+| 正确凭据 | **200** |
+| 业务接口 `/ECIV4/GetBasicDetailsByName?keyword=北京小桔科技` | 200，返回信封 `{Status, Message, OrderNumber, Result}` |
+| 分页 `/ECIEmployee/GetList?searchKey=企查查&pageIndex=1&pageSize=2` | `Result` 切为 2 条，`Paging={"PageSize":2,"PageIndex":1,"TotalRecords":6}`（**`Paging` 在顶层**） |
+| 未命中场景 | 走 `_default.json`，返回 `Status=201` |
 
-公网服务任何人可访问，务必检查：
+> 一条命令跑完全部断言：`python3 ~/.qccmock_render/render_test.py`（2026-09-17 实测 **8/8 通过**）
 
-1. **管理后台**：后台与 `/admin/*` 接口**默认已开启 HTTP Basic 登录保护**（默认 `admin` / `123456`），公网部署**必须修改默认密码**——在 Render 面板设置环境变量：
-   | Key | Value |
-   |---|---|
-   | `QCCMOCK_ADMIN_USER` | 你的用户名 |
-   | `QCCMOCK_ADMIN_PASSWORD` | 你的强密码 |
-   密码只存在 Render 环境变量里，不进仓库。若完全不需要 Web 后台，可改用 `QCCMOCK_ADMIN_ENABLED=false` 关闭全部 `/admin/*` 路由（更彻底）。
-   注：`/admin/health` 默认豁免认证，便于探活/保活。
-2. **认证**：`config/sources/qcc.json` 的 `auth.type` 若为 `none`，业务接口完全裸奔（联调方便但有滥用风险）。建议：
-   - 恢复 `"type": "qcc"` 并更换默认 secretKey；或
-   - 用环境变量 `QCCMOCK_SECRET_KEY` / `QCCMOCK_APP_KEY` 在 Render 面板注入真实凭据（配置文件保持占位值，**凭据不进仓库**）。
-3. **仓库可见性**：用 **Public Git Repository** 方式部署的前提就是**仓库公开**（这正是 Render 无需凭据即可拉取的代价）——任何人都能看到仓库内容，包括 `responses/` 下全部报文。若报文含真实企业/个人信息，请改为「GitHub 私有仓库 + Git Provider」方式，或先脱敏再公开。Render 服务本身不公开代码。
-4. **改动代码后的重新部署**：Public Git Repository 方式**没有自动部署**，push 完需回 Render 面板点 **Manual Deploy → Deploy latest commit**；只有 Git Provider 方式才能 push 即自动部署。
-5. **HTTPS**：Render 自动提供 HTTPS，Basic 凭据以密文传输；请勿在纯 HTTP 环境使用 Basic 认证。
+健康检查实测 `"port": 10000` → 证明 Render 注入的 `PORT` 已被正确接管
+（`Dockerfile` 的 `CMD` 用 `QCCMOCK_PORT=${PORT:-8087}` 映射，**不要**手动设 `QCCMOCK_PORT`，
+会和平台注入的 `PORT` 打架）。
 
-## 四、冷启动说明与应对
+## 六、安全要点
 
-免费实例 15 分钟无请求会休眠，**下一个请求需等约 1 分钟**（浏览器会看到 Render 加载页）。
-联调场景应对：
+1. **管理后台鉴权已真正生效**（Render 侧）。注意：内网 `192.168.6.225:8087` 那台实例
+   跑的是服务器本地旧配置，`adminAuth.enabled=false` **未启用鉴权**，且该配置不参与热重载，
+   需重启才生效 —— 它只在公司内网可达，不影响公网。
+2. **仓库公开 = 报文公开**。`responses/` 下全部报文任何人可见。已确认仓库内
+   **无** `certs/` 私钥、`logs/`、`.cache/`、`*.bak`（GitHub 递归核对 232 个文件，命中 0）。
+   若后续放入真实企业/个人信息，需先脱敏，或改「私有仓库 + Git Provider」方式。
+3. **业务接口鉴权**：`config/sources/qcc.json` 的 `auth.type = none`，业务接口不校验签名，
+   联调方便但公网裸奔。如需收紧，用 `QCCMOCK_SECRET_KEY` / `QCCMOCK_APP_KEY` 注入真实凭据
+   并把配置改成 `"type": "qcc"`。
+4. `config/sources/sfyjy.json` 的 `test` / `12qw90op` **不可脱敏**：`HeaderSigner.verify()`
+   会真校验该请求头，改了会破坏签名；且它是司法研究院官方文档的公开样例账号，本身不私密。
 
-- **可接受**：联调前先打一次 `/admin/health` 预热，之后 15 分钟内都是热请求。
-- **保活（可选）**：用免费监控服务（如 [UptimeRobot](https://uptimerobot.com)，5 分钟间隔）对
-  `/admin/health` 发 HEAD 请求保持唤醒。注意：7×24 保活每月消耗约 720 实例小时，
-  会占满 750 小时/月额度（单服务够用，但不能再部署第二个免费 Web Service）。
-- **要彻底无冷启动**：升级 paid 实例（$7/月起），或改走 Cloudflare Tunnel 方案
-  （保留内网 192.168.6.225 常驻机器，零信用卡、不休眠、配置不出内网）。
+## 七、冷启动与保活
 
-## 五、本地 Docker 验证（可选）
+免费实例 15 分钟无请求休眠，下一个请求需等约 1 分钟。
+
+- **联调前预热**：先打一次 `/admin/health`，之后 15 分钟内均为热请求。
+- **保活（可选）**：用 [UptimeRobot](https://uptimerobot.com) 以 5 分钟间隔探 `/admin/health`。
+  注意 7×24 保活约消耗 720 实例小时/月，占满 750 小时额度（单服务够用，不能再开第二个免费服务）。
+- **要彻底无冷启动**：升级付费实例（$7/月起）。
+
+## 八、本地 Docker 验证（可选）
 
 ```bash
 docker build -t qcc-mock-server .
-docker run --rm -p 8087:8087 qcc-mock-server          # 本地默认端口
-docker run --rm -p 10000:10000 -e PORT=10000 qcc-mock-server  # 模拟 Render 注入 PORT
+docker run --rm -p 8087:8087 qcc-mock-server                      # 本地默认端口
+docker run --rm -p 10000:10000 -e PORT=10000 qcc-mock-server      # 模拟 Render 注入 PORT
 ```
+
+本机当前**未安装 Docker**；无 Docker 时可直接用 Python 模拟 Render 运行时：
+
+```bash
+PORT=10000 QCCMOCK_PORT=10000 python3 run.py --check              # 配置预检
+PORT=10000 sh -c 'QCCMOCK_PORT=${PORT:-8087} exec python3 run.py'  # 按 Dockerfile 的 CMD 启动
+```
+
+---
+
+## 已废弃方案（历史留存，勿再使用）
+
+2026-09-16 为「不注册 GitHub 也要拿到公网地址」尝试过的两条路，**均已放弃并清理**：
+
+| 方案 | 废弃原因 |
+|---|---|
+| **Cloudflare 快速隧道**（cloudflared） | 公司 DNS（`10.251.1.1`，aTrust 推送）**不解析 `_v2-origintunneld._tcp.argotunnel.com` SRV 记录**，隧道无法建立 |
+| **localhost.run SSH 隧道 + 自建鉴权网关** | ① **地址每次重连都漂移**（过夜实测：15 小时内分配 74 个地址、断线 30 次），上游配好的 base URL 平均十几分钟就失效；② 依赖本机常开 + aTrust 常连；③ 进程绑在会话上 |
+
+随之清理的产物：`~/.qccmock_tunnel/`（`gate.py` 鉴权网关、`tunnel_daemon.py` 隧道守护、
+`start_tunnel.sh` / `stop_tunnel.sh`、日志与地址记录）、`~/.qccmock_gate_pass`。
+清理前已整目录打包至 `/tmp/qccmock_tunnel_backup_20260917_094229.tar.gz`，废纸篓内亦有副本。
+
+> `~/.local/bin/cloudflared`（38 MB，通用工具）**保留未删**，如需彻底清理可自行移除。

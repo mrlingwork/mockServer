@@ -1,0 +1,257 @@
+{
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 35
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2026-08-07",
+        "Anno": "（2021）京0105执2026-08-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-08-07",
+        "Executeno": "（2020）京0105民初2026-08-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2026-07-07",
+        "Anno": "（2021）京0105执2026-07-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-07-07",
+        "Executeno": "（2020）京0105民初2026-07-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2026-06-07",
+        "Anno": "（2021）京0105执2026-06-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-06-07",
+        "Executeno": "（2020）京0105民初2026-06-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2026-05-07",
+        "Anno": "（2021）京0105执2026-05-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-05-07",
+        "Executeno": "（2020）京0105民初2026-05-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2026-04-07",
+        "Anno": "（2021）京0105执2026-04-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-04-07",
+        "Executeno": "（2020）京0105民初2026-04-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2026-03-07",
+        "Anno": "（2021）京0105执2026-03-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-03-07",
+        "Executeno": "（2020）京0105民初2026-03-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2026-02-07",
+        "Anno": "（2021）京0105执2026-02-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-02-07",
+        "Executeno": "（2020）京0105民初2026-02-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2026-01-07",
+        "Anno": "（2021）京0105执2026-01-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-01-07",
+        "Executeno": "（2020）京0105民初2026-01-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2025-12-07",
+        "Anno": "（2021）京0105执2025-12-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2025-12-07",
+        "Executeno": "（2020）京0105民初2025-12-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2025-01-07",
+        "Anno": "（2021）京0105执2025-01-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2025-01-07",
+        "Executeno": "（2020）京0105民初2025-01-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2024-12-07",
+        "Anno": "（2021）京0105执2024-12-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2024-12-07",
+        "Executeno": "（2020）京0105民初2024-12-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2024-12-08",
+        "Anno": "（2021）京0105执2024-12-08号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2024-12-08",
+        "Executeno": "（2020）京0105民初2024-12-08号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2024-12-09",
+        "Anno": "（2021）京0105执2024-12-09号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2024-12-09",
+        "Executeno": "（2020）京0105民初2024-12-09号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2024-01-07",
+        "Anno": "（2021）京0105执2024-01-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2024-01-07",
+        "Executeno": "（2020）京0105民初2024-01-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2023-12-07",
+        "Anno": "（2021）京0105执2023-12-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2023-12-07",
+        "Executeno": "（2020）京0105民初2023-12-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2023-01-07",
+        "Anno": "（2021）京0105执2023-01-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2023-01-07",
+        "Executeno": "（2020）京0105民初2023-01-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2022-01-07",
+        "Anno": "（2021）京0105执2022-01-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2022-01-07",
+        "Executeno": "（2020）京0105民初2022-01-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2022-01-07",
+        "Anno": "（2021）京0105执2022-01-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2022-01-07",
+        "Executeno": "（2020）京0105民初2022-01-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2022-01-07",
+        "Anno": "（2021）京0105执2022-01-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2022-01-07",
+        "Executeno": "（2020）京0105民初2022-01-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2022-01-07",
+        "Anno": "（2021）京0105执2022-01-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2022-01-07",
+        "Executeno": "（2020）京0105民初2022-01-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2022-01-07",
+        "Anno": "（2021）京0105执2022-01-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2022-01-07",
+        "Executeno": "（2020）京0105民初2022-01-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      },
+      {
+        "Id": "c2edc410f8ceed3ed256055baa8df1432",
+        "Liandate": "2022-01-07",
+        "Anno": "（2021）京0105执2022-01-07号",
+        "Executegov": "北京市朝阳区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2022-01-07",
+        "Executeno": "（2020）京0105民初2022-01-07号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "1098000"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "SHIXINCHECK2022022815011713633136"
+}

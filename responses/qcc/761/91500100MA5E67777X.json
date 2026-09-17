@@ -1,0 +1,18 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "C761YS",
+        "CaseNo": "(2026)浙0603破申9号",
+        "PublicDate": "2026-05-16"
+      }
+    ]
+  }
+}

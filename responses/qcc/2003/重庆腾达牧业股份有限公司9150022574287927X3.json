@@ -176,6 +176,21 @@
           "CreditCode": "91500225MA5UCM6A9B",
           "Area": "",
           "SubscribedList": []
+        },
+        {
+          "KeyNo": "eih3eyb9hmasa5ejm9lkrklm5isl3prbpl",
+          "StockName": "张三（腾达牧业股东）",
+          "StockType": "自然人股东",
+          "StockPercent": "61.00%",
+          "ShouldCapi": "46.23",
+          "SubscribedCapital": "46.23",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "ShoudDate": "2021-12-31",
+          "StakeDate": "2022-03-09",
+          "CreditCode": "91500225MA5UCM6A9B",
+          "Area": "",
+          "SubscribedList": []
         }
       ],
       "PubPartnerList": null,
@@ -1030,7 +1045,7 @@
         },
         {
           "Type": "622",
-          "Name": "国有企业"
+          "Name": "国有控股企业"
         },
         {
           "Type": "108",
@@ -1307,4 +1322,3 @@
     }
   }
 }
-

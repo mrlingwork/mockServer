@@ -1,0 +1,20 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 2,
+    "TotalRecords": 2
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "1023002",
+        "Title": "欠税公告(2026)第004号",
+        "Amount": "200000",
+        "PublishDate": "2026-05-01 00:00:00",
+        "IssuedBy": "国家税务总局重庆市渝北区税务局"
+      }
+    ]
+  }
+}

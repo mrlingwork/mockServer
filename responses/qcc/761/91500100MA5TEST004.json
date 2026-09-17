@@ -1,0 +1,35 @@
+{
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "TESTID761",
+        "CaseNo": "(2026)渝01破申88号",
+        "PublicDate": "2026-01-01",
+        "ApplicantList": [
+          {
+            "Name": "某银行股份有限公司",
+            "KeyNo": "TESTKEY001"
+          }
+        ],
+        "RespondentList": [
+          {
+            "Name": "测试企业有限公司",
+            "KeyNo": "TESTKEY002"
+          }
+        ],
+        "CompanyName": "测试企业",
+        "FilingDate": "2026-01-01",
+        "Court": "某法院"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "QUERY20260910184441"
+}

@@ -1,0 +1,54 @@
+{
+  "Status": "200",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "RegistCapi": "10000万元",
+      "RealCapi": "10000万元",
+      "StartDate": "2016-01-01",
+      "TaxCreditList": [
+        {
+          "Year": "2025",
+          "Level": "A"
+        }
+      ],
+      "AreaCode": "500105",
+      "CompanyType": "5",
+      "TagList": [
+        {
+          "Name": "民营企业"
+        }
+      ],
+      "StockInfo": {
+        "StockNumber": "300777"
+      },
+      "PartnerList": [
+        {
+          "StockType": "企业法人",
+          "StockPercent": "60%",
+          "StockName": "重庆渝泰控股有限公司",
+          "ShouldCapi": "6000万元",
+          "CreditCode": "91500100MA5E71111X"
+        },
+        {
+          "StockType": "自然人股东",
+          "StockPercent": "40%",
+          "StockName": "王芳",
+          "ShouldCapi": "4000万元"
+        }
+      ],
+      "EmployeeList": [
+        {
+          "Name": "王芳"
+        }
+      ],
+      "ActualControllerList": [
+        {
+          "IsActual": "1",
+          "Name": "重庆渝泰控股有限公司",
+          "FinalBenefitPercent": "60.0000%"
+        }
+      ]
+    }
+  }
+}

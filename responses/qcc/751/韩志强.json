@@ -1,0 +1,22 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "C751HZ",
+        "RegistNo": "(2026)渝股权出质设字第086号",
+        "PledgorName": "韩志强",
+        "PledgeeName": "重庆当地农商银行股份有限公司",
+        "RegDate": "2026-04-02",
+        "Status": "有效",
+        "PledgedAmount": "4000 万股"
+      }
+    ]
+  }
+}

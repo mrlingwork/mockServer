@@ -1,0 +1,31 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 2
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "C75101",
+        "RegistNo": "(2026)川08股权出质设字第001号",
+        "PledgorName": "重庆渝辰控股集团有限公司",
+        "PledgeeName": "当地农商银行股份有限公司",
+        "RegDate": "2026-03-06",
+        "Status": "有效",
+        "PledgedAmount": "5200 万股"
+      },
+      {
+        "Id": "C75102",
+        "RegistNo": "(2026)川08股权出质设字第002号",
+        "PledgorName": "陈小北",
+        "PledgeeName": "当地农商银行股份有限公司",
+        "RegDate": "2026-03-07",
+        "Status": "有效",
+        "PledgedAmount": "3800 万股"
+      }
+    ]
+  }
+}

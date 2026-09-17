@@ -1,0 +1,22 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 2
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "1033001",
+        "RegistNo": "(2026)渝0103股权出质设字第010号",
+        "PledgorName": "重庆某某实业集团有限公司",
+        "PledgeeName": "某某银行股份有限公司",
+        "RegDate": "2026-04-10",
+        "Status": "有效",
+        "PledgedAmount": "2000万股"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "Status": "200",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "ChangeList": [
+        {
+          "ChangeDate": "2026-08-21 00:00:00",
+          "ProjectName": "法定代表人变更",
+          "BeforeList": [
+            "张三"
+          ],
+          "AfterList": [
+            "李四"
+          ]
+        },
+        {
+          "ChangeDate": "2026-08-11 00:00:00",
+          "ProjectName": "注册资本变更",
+          "BeforeList": [
+            "1000万元"
+          ],
+          "AfterList": [
+            "800万元"
+          ]
+        },
+        {
+          "ChangeDate": "2026-08-01 00:00:00",
+          "ProjectName": "经营范围变更",
+          "BeforeList": [
+            "批发零售"
+          ],
+          "AfterList": [
+            "批发零售、企业管理"
+          ]
+        },
+        {
+          "ChangeDate": "2026-05-23 00:00:00",
+          "ProjectName": "经营范围变更",
+          "BeforeList": [
+            "旧"
+          ],
+          "AfterList": [
+            "更旧"
+          ]
+        }
+      ],
+      "RegistCapi": "1000万元",
+      "RealCapi": "600万元",
+      "StartDate": "2015-06-01",
+      "RevokeInfo": {
+        "CancelDate": "2026-02-12 00:00:00",
+        "CancelReason": "无"
+      },
+      "TaxCreditList": [
+        {
+          "Year": "2024",
+          "Level": "B"
+        },
+        {
+          "Year": "2025",
+          "Level": "A"
+        }
+      ],
+      "PubPartnerList": [
+        {
+          "StockPercent": "25%",
+          "StockName": "重庆某某投资有限公司",
+          "CreditCode": "91500100MA5ABC12345"
+        }
+      ],
+      "InvestmentList": [
+        {
+          "FundedRatio": "60%",
+          "Status": "存续",
+          "Name": "重庆某某实业子公司有限公司"
+        },
+        {
+          "FundedRatio": "30%",
+          "Status": "存续",
+          "Name": "重庆某某参股贸易有限公司"
+        },
+        {
+          "FundedRatio": "55%",
+          "Status": "注销",
+          "Name": "重庆某某已注销有限公司"
+        }
+      ],
+      "CompanyType": "5",
+      "TagList": [
+        {
+          "Name": "民营企业"
+        }
+      ],
+      "StockInfo": {
+        "StockNumber": "600000"
+      },
+      "SmallCategoryCode": "3731",
+      "AreaCode": "500000",
+      "PartnerList": [
+        {
+          "StockType": "企业法人",
+          "StockPercent": "60%",
+          "StockName": "重庆某某实业集团有限公司",
+          "ShouldCapi": "600万元"
+        },
+        {
+          "StockType": "自然人股东",
+          "StockPercent": "40%",
+          "StockName": "张三",
+          "ShouldCapi": "400万元"
+        }
+      ],
+      "EmployeeList": [
+        {
+          "Name": "张三"
+        }
+      ],
+      "ActualControllerList": [
+        {
+          "IsActual": "1",
+          "Name": "张三",
+          "FinalBenefitPercent": "77.8022%"
+        }
+      ]
+    }
+  }
+}

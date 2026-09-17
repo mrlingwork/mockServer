@@ -1,0 +1,46 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 3
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "1045001",
+        "Liandate": "2026-07-01 00:00:00",
+        "Anno": "(2026)渝01执777号",
+        "Executegov": "重庆市第一中级人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-07-05",
+        "Executeno": "(2026)渝01民初888号",
+        "ActionRemark": "有履行能力而拒不履行",
+        "Amount": "3000000"
+      },
+      {
+        "Id": "1045002",
+        "Liandate": "2024-01-01 00:00:00",
+        "Anno": "(2024)渝0105执999号",
+        "Executegov": "重庆市江北区人民法院",
+        "Executestatus": "部分未履行",
+        "Publicdate": "2024-01-10",
+        "Executeno": "(2024)渝0105民初111号",
+        "ActionRemark": "违反财产报告制度",
+        "Amount": "1200000"
+      },
+      {
+        "Id": "1045003",
+        "Liandate": "2022-06-01 00:00:00",
+        "Anno": "(2022)渝0103执222号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "已履行",
+        "Publicdate": "2022-06-10",
+        "Executeno": "(2022)渝0103民初333号",
+        "ActionRemark": "其他规避执行",
+        "Amount": "300000"
+      }
+    ]
+  }
+}

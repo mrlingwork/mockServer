@@ -1,0 +1,22 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "2006001",
+        "Liandate": "2026-08-01 00:00:00",
+        "Anno": "(2026)渝01执001号",
+        "Executegov": "重庆市第一中级人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-08-05",
+        "Amount": "3000000"
+      }
+    ]
+  }
+}

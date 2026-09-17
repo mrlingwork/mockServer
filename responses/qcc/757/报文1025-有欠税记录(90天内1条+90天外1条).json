@@ -1,0 +1,27 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 2
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "1021001",
+        "Title": "欠税公告(2026)第001号",
+        "Amount": "￥1,234,567.89",
+        "PublishDate": "2026-08-15 00:00:00",
+        "IssuedBy": "国家税务总局重庆市税务局"
+      },
+      {
+        "Id": "1021002",
+        "Title": "欠税公告(2025)第020号",
+        "Amount": "500000",
+        "PublishDate": "2025-04-10 00:00:00",
+        "IssuedBy": "国家税务总局重庆市渝中区税务局"
+      }
+    ]
+  }
+}

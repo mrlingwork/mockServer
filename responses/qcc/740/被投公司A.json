@@ -1,0 +1,27 @@
+{
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "TESTID740",
+        "Liandate": "2026-02-01",
+        "Anno": "(2026)渝01执123号",
+        "Executegov": "重庆市第一中级人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-03-05",
+        "Executeno": "(2025)渝01民初456号",
+        "ActionRemark": "有履行能力而拒不履行生效法律文书确定义务",
+        "Amount": "3000000",
+        "CaseCode": "(2026)渝02执456号"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "QUERY20260910184441"
+}

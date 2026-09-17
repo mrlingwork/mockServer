@@ -1,0 +1,27 @@
+{
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "TESTID926",
+        "CaseNo": "(2025)渝01执789号",
+        "ExecuteGov": "重庆市第一中级人民法院",
+        "ExecuteNo": "(2024)渝01民初123号",
+        "ExecuteStatus": "全部未履行",
+        "ActionRemark": "违反财产报告制度",
+        "Amount": "500000",
+        "LiAnDate": "2024-05-01",
+        "PublicDate": "2024-08-01",
+        "Anno": "历史失信"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "QUERY20260910184441"
+}

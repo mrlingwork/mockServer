@@ -1,0 +1,193 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 2,
+    "TotalRecords": 20
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "101001",
+        "Liandate": "2026-08-01 00:00:00",
+        "Anno": "(2026)渝0001执001号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-08-01",
+        "Amount": "110000"
+      },
+      {
+        "Id": "101002",
+        "Liandate": "2026-07-01 00:00:00",
+        "Anno": "(2026)渝0002执002号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-07-01",
+        "Amount": "120000"
+      },
+      {
+        "Id": "101003",
+        "Liandate": "2026-06-01 00:00:00",
+        "Anno": "(2026)渝0003执003号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-06-01",
+        "Amount": "130000"
+      },
+      {
+        "Id": "101004",
+        "Liandate": "2026-05-01 00:00:00",
+        "Anno": "(2026)渝0004执004号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-05-01",
+        "Amount": "140000"
+      },
+      {
+        "Id": "101005",
+        "Liandate": "2026-04-01 00:00:00",
+        "Anno": "(2026)渝0005执005号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-04-01",
+        "Amount": "150000"
+      },
+      {
+        "Id": "101006",
+        "Liandate": "2026-03-01 00:00:00",
+        "Anno": "(2026)渝0006执006号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-03-01",
+        "Amount": "160000"
+      },
+      {
+        "Id": "101007",
+        "Liandate": "2026-02-01 00:00:00",
+        "Anno": "(2026)渝0007执007号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-02-01",
+        "Amount": "170000"
+      },
+      {
+        "Id": "101008",
+        "Liandate": "2026-01-01 00:00:00",
+        "Anno": "(2026)渝0008执008号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-01-01",
+        "Amount": "180000"
+      },
+      {
+        "Id": "101009",
+        "Liandate": "2025-12-01 00:00:00",
+        "Anno": "(2026)渝0009执009号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2025-12-01",
+        "Amount": "190000"
+      },
+      {
+        "Id": "101010",
+        "Liandate": "2025-11-01 00:00:00",
+        "Anno": "(2026)渝0010执010号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2025-11-01",
+        "Amount": "200000"
+      },
+      {
+        "Id": "101011",
+        "Liandate": "2025-10-01 00:00:00",
+        "Anno": "(2026)渝0011执011号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2025-10-01",
+        "Amount": "210000"
+      },
+      {
+        "Id": "101012",
+        "Liandate": "2025-09-01 00:00:00",
+        "Anno": "(2026)渝0012执012号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2025-09-01",
+        "Amount": "220000"
+      },
+      {
+        "Id": "101013",
+        "Liandate": "2025-08-01 00:00:00",
+        "Anno": "(2026)渝0013执013号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2025-08-01",
+        "Amount": "230000"
+      },
+      {
+        "Id": "101014",
+        "Liandate": "2025-07-01 00:00:00",
+        "Anno": "(2026)渝0014执014号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2025-07-01",
+        "Amount": "240000"
+      },
+      {
+        "Id": "101015",
+        "Liandate": "2025-06-01 00:00:00",
+        "Anno": "(2026)渝0015执015号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2025-06-01",
+        "Amount": "250000"
+      },
+      {
+        "Id": "101016",
+        "Liandate": "2025-05-01 00:00:00",
+        "Anno": "(2026)渝0016执016号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2025-05-01",
+        "Amount": "260000"
+      },
+      {
+        "Id": "101017",
+        "Liandate": "2025-04-01 00:00:00",
+        "Anno": "(2026)渝0017执017号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2025-04-01",
+        "Amount": "270000"
+      },
+      {
+        "Id": "101018",
+        "Liandate": "2025-03-01 00:00:00",
+        "Anno": "(2026)渝0018执018号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2025-03-01",
+        "Amount": "280000"
+      },
+      {
+        "Id": "101019",
+        "Liandate": "2025-02-01 00:00:00",
+        "Anno": "(2026)渝0019执019号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2025-02-01",
+        "Amount": "290000"
+      },
+      {
+        "Id": "101020",
+        "Liandate": "2025-01-01 00:00:00",
+        "Anno": "(2026)渝0020执020号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2025-01-01",
+        "Amount": "300000"
+      }
+    ]
+  }
+}

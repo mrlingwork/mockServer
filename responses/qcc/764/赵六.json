@@ -1,0 +1,22 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "C764Z6",
+        "Liandate": "2026-08-18 00:00:00",
+        "Anno": "(2026)渝05执7788号",
+        "Executegov": "重庆市第五中级人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-08-20",
+        "Amount": "880000"
+      }
+    ]
+  }
+}

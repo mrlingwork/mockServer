@@ -1,0 +1,61 @@
+{
+  "Status": "200",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "RegistCapi": "10000万元",
+      "RealCapi": "10000万元",
+      "StartDate": "2016-01-01",
+      "TaxCreditList": [
+        {
+          "Year": "2025",
+          "Level": "A"
+        }
+      ],
+      "AreaCode": "510100",
+      "CompanyType": "5",
+      "TagList": [
+        {
+          "Name": "民营企业"
+        }
+      ],
+      "StockInfo": {
+        "StockNumber": "300987"
+      },
+      "PartnerList": [
+        {
+          "StockType": "自然人股东",
+          "StockPercent": "51%",
+          "StockName": "赵六",
+          "ShouldCapi": "5100万元"
+        },
+        {
+          "StockType": "企业法人",
+          "StockPercent": "30%",
+          "StockName": "成都渝西产业投资有限公司",
+          "ShouldCapi": "3000万元",
+          "CreditCode": "91510100MA5CC11111"
+        },
+        {
+          "StockType": "企业法人",
+          "StockPercent": "19%",
+          "StockName": "四川渝西发展基金（有限合伙）",
+          "ShouldCapi": "1900万元",
+          "CreditCode": "91510100MA5DD22222"
+        }
+      ],
+      "EmployeeList": [
+        {
+          "Name": "赵六"
+        }
+      ],
+      "ActualControllerList": [
+        {
+          "IsActual": "1",
+          "Name": "赵六",
+          "FinalBenefitPercent": "51.0000%"
+        }
+      ]
+    }
+  }
+}

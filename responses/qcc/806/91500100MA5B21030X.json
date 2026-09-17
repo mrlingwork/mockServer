@@ -1,0 +1,25 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "C806X6",
+        "Liandate": "2026-08-10 00:00:00",
+        "Anno": "(2026)渝05执7766号",
+        "Executegov": "重庆市第五中级人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-08-12",
+        "Executeno": "(2026)渝05民初3322号",
+        "ActionRemark": "有履行能力而拒不履行",
+        "Amount": "660000",
+        "PersonName": "赵六"
+      }
+    ]
+  }
+}

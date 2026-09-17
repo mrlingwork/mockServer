@@ -1,0 +1,169 @@
+{
+  "Status": "200",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "ChangeList": [
+        {
+          "ChangeDate": "2026-08-28 00:00:00",
+          "ProjectName": "法定代表人变更",
+          "BeforeList": [
+            "张三"
+          ],
+          "AfterList": [
+            "李四"
+          ]
+        },
+        {
+          "ChangeDate": "2026-08-23 00:00:00",
+          "ProjectName": "投资人变更（股权转让）",
+          "BeforeList": [
+            "张三"
+          ],
+          "AfterList": [
+            "王五"
+          ]
+        },
+        {
+          "ChangeDate": "2026-08-19 00:00:00",
+          "ProjectName": "出资比例变更",
+          "BeforeList": [
+            "60%"
+          ],
+          "AfterList": [
+            "50%"
+          ]
+        },
+        {
+          "ChangeDate": "2026-08-11 00:00:00",
+          "ProjectName": "经营范围变更",
+          "BeforeList": [
+            "旧范围"
+          ],
+          "AfterList": [
+            "新范围"
+          ]
+        },
+        {
+          "ChangeDate": "2026-08-06 00:00:00",
+          "ProjectName": "注册资本变更",
+          "BeforeList": [
+            "2000万元"
+          ],
+          "AfterList": [
+            "1500万元"
+          ]
+        },
+        {
+          "ChangeDate": "2026-07-27 00:00:00",
+          "ProjectName": "注册资本变更",
+          "BeforeList": [
+            "1500万元"
+          ],
+          "AfterList": [
+            "1800万元"
+          ]
+        },
+        {
+          "ChangeDate": "2026-02-12 00:00:00",
+          "ProjectName": "注册资本变更",
+          "BeforeList": [
+            "800万元"
+          ],
+          "AfterList": [
+            "2000万元"
+          ]
+        }
+      ],
+      "RegistCapi": "1800万元",
+      "RealCapi": "1800万元",
+      "StartDate": "2012-11-11",
+      "RevokeInfo": [
+        {
+          "RevokeDate": "2026-07-22 00:00:00",
+          "RevokeReason": "被吊销"
+        },
+        {
+          "CancelDate": "2025-11-04 00:00:00",
+          "CancelReason": "历史记录"
+        }
+      ],
+      "TaxCreditList": [
+        {
+          "Year": "2023",
+          "Level": "C"
+        },
+        {
+          "Year": "2024",
+          "Level": "B"
+        },
+        {
+          "Year": "2025",
+          "Level": "A"
+        }
+      ],
+      "PubPartnerList": [
+        {
+          "StockPercent": "25%",
+          "StockName": "某某资本管理有限公司",
+          "CreditCode": "91350000MA2ABCDE34"
+        },
+        {
+          "StockPercent": "30%",
+          "StockName": "某某控股集团有限公司",
+          "CreditCode": "110108000123456789"
+        }
+      ],
+      "InvestmentList": [
+        {
+          "FundedRatio": "55%",
+          "Status": "存续",
+          "Name": "某某重工有限公司"
+        },
+        {
+          "FundedRatio": "21%",
+          "Status": "存续",
+          "Name": "某某贸易公司"
+        }
+      ],
+      "CompanyType": "6",
+      "TagList": [
+        {
+          "Name": "民营企业"
+        },
+        {
+          "Name": "高新技术企业"
+        }
+      ],
+      "StockInfo": {},
+      "SmallCategoryCode": "3499",
+      "AreaCode": "350200",
+      "PartnerList": [
+        {
+          "StockType": "企业法人",
+          "StockPercent": "50%",
+          "StockName": "某某资本管理有限公司",
+          "ShouldCapi": "900万元"
+        },
+        {
+          "StockType": "自然人股东",
+          "StockPercent": "50%",
+          "StockName": "张三",
+          "ShouldCapi": "900万元"
+        }
+      ],
+      "EmployeeList": [
+        {
+          "Name": "张三"
+        }
+      ],
+      "ActualControllerList": [
+        {
+          "IsActual": "1",
+          "Name": "张三",
+          "FinalBenefitPercent": "50%"
+        }
+      ]
+    }
+  }
+}

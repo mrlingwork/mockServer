@@ -1,0 +1,22 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "C751YTH",
+        "RegistNo": "(2026)渝股权出质设字第013号",
+        "PledgorName": "重庆渝泰控股有限公司",
+        "PledgeeName": "重庆当地银行股份有限公司",
+        "RegDate": "2026-01-20",
+        "Status": "有效",
+        "PledgedAmount": "5000 万股"
+      }
+    ]
+  }
+}

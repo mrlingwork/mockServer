@@ -1,0 +1,27 @@
+{
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "TESTID806",
+        "Liandate": "2024-08-01",
+        "Anno": "自然人历史失信",
+        "Executegov": "重庆市第三中级人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2024-12-14",
+        "Executeno": "(2023)渝03民初100号",
+        "ActionRemark": "违反财产报告制度",
+        "Amount": "682066",
+        "LiAnDate": "2024-08-01"
+      }
+    ]
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "QUERY20260910184441"
+}

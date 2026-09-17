@@ -1,0 +1,22 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 2,
+    "TotalRecords": 2
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "1017002",
+        "Liandate": "2026-05-01 00:00:00",
+        "Anno": "(2026)渝0112执666号",
+        "Executegov": "重庆市渝北区人民法院",
+        "Executestatus": "部分未履行",
+        "Publicdate": "2026-05-05",
+        "Amount": "1200000"
+      }
+    ]
+  }
+}

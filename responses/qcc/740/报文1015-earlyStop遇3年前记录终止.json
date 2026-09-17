@@ -1,0 +1,40 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 3
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "1012001",
+        "Liandate": "2026-07-01 00:00:00",
+        "Anno": "(2026)渝01执100号",
+        "Executegov": "重庆市第一中级人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-07-05",
+        "Amount": "3000000"
+      },
+      {
+        "Id": "1012002",
+        "Liandate": "2025-03-01 00:00:00",
+        "Anno": "(2025)渝0105执200号",
+        "Executegov": "重庆市江北区人民法院",
+        "Executestatus": "部分未履行",
+        "Publicdate": "2025-03-10",
+        "Amount": "1500000"
+      },
+      {
+        "Id": "1012003",
+        "Liandate": "2023-01-01 00:00:00",
+        "Anno": "(2023)渝0103执300号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "已履行",
+        "Publicdate": "2023-01-15",
+        "Amount": "200000"
+      }
+    ]
+  }
+}

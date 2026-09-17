@@ -1,0 +1,79 @@
+{
+  "Status": "200",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "ChangeList": [
+        {
+          "ChangeDate": "2026-03-20 00:00:00",
+          "ProjectName": "注册资本变更",
+          "BeforeList": [
+            "12000万元"
+          ],
+          "AfterList": [
+            "10000万元"
+          ]
+        }
+      ],
+      "RegistCapi": "10000万元",
+      "RealCapi": "10000万元",
+      "StartDate": "2015-06-01",
+      "TaxCreditList": [
+        {
+          "Year": "2024",
+          "Level": "B"
+        },
+        {
+          "Year": "2025",
+          "Level": "A"
+        }
+      ],
+      "InvestmentList": [
+        {
+          "FundedRatio": "60%",
+          "Status": "存续",
+          "Name": "重庆渝江置业有限公司"
+        },
+        {
+          "FundedRatio": "30%",
+          "Status": "存续",
+          "Name": "重庆渝江商贸有限公司"
+        }
+      ],
+      "CompanyType": "5",
+      "TagList": [
+        {
+          "Name": "民营企业"
+        }
+      ],
+      "AreaCode": "500105",
+      "PartnerList": [
+        {
+          "StockType": "企业法人",
+          "StockPercent": "60%",
+          "StockName": "重庆渝江实业集团有限公司",
+          "ShouldCapi": "6000万元",
+          "CreditCode": "91500100MA5YZ89012"
+        },
+        {
+          "StockType": "自然人股东",
+          "StockPercent": "40%",
+          "StockName": "王五",
+          "ShouldCapi": "4000万元"
+        }
+      ],
+      "EmployeeList": [
+        {
+          "Name": "王五"
+        }
+      ],
+      "ActualControllerList": [
+        {
+          "IsActual": "1",
+          "Name": "王五",
+          "FinalBenefitPercent": "68.0000%"
+        }
+      ]
+    }
+  }
+}

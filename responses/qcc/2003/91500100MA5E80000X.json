@@ -1,0 +1,54 @@
+{
+  "Status": "200",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "RegistCapi": "10000万元",
+      "RealCapi": "10000万元",
+      "StartDate": "2016-01-01",
+      "TaxCreditList": [
+        {
+          "Year": "2025",
+          "Level": "A"
+        }
+      ],
+      "AreaCode": "500105",
+      "CompanyType": "5",
+      "TagList": [
+        {
+          "Name": "民营企业"
+        }
+      ],
+      "StockInfo": {
+        "StockNumber": "300666"
+      },
+      "PartnerList": [
+        {
+          "StockType": "企业法人",
+          "StockPercent": "55%",
+          "StockName": "重庆渝安控股集团有限公司",
+          "ShouldCapi": "5500万元",
+          "CreditCode": "91500100MA5E81111X"
+        },
+        {
+          "StockType": "自然人股东",
+          "StockPercent": "45%",
+          "StockName": "韩志强",
+          "ShouldCapi": "4500万元"
+        }
+      ],
+      "EmployeeList": [
+        {
+          "Name": "韩志强"
+        }
+      ],
+      "ActualControllerList": [
+        {
+          "IsActual": "1",
+          "Name": "韩志强",
+          "FinalBenefitPercent": "45.0000%"
+        }
+      ]
+    }
+  }
+}

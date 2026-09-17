@@ -1,0 +1,14 @@
+{
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 0
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": []
+  },
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "QUERY20260910184441"
+}

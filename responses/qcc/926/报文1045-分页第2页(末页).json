@@ -1,0 +1,24 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 2,
+    "TotalRecords": 2
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "1038002",
+        "CaseNo": "(2025)渝05执555号",
+        "ExecuteGov": "重庆市第五中级人民法院",
+        "ExecuteNo": "(2025)渝05民初666号",
+        "ExecuteStatus": "部分未履行",
+        "ActionRemark": "违反财产报告制度",
+        "LiAnDate": "2025-06-01 00:00:00",
+        "Amount": "1500000",
+        "PublicDate": "2025-06-05"
+      }
+    ]
+  }
+}

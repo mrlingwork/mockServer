@@ -1,0 +1,24 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 1
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "C926YS",
+        "CaseNo": "(2025)浙0603执5566号",
+        "ExecuteGov": "浙江省绍兴市柯桥区人民法院",
+        "ExecuteNo": "(2025)浙0603民初1122号",
+        "ExecuteStatus": "全部未履行",
+        "ActionRemark": "有履行能力而拒不履行",
+        "LiAnDate": "2025-11-20 00:00:00",
+        "Amount": "680000",
+        "PublicDate": "2025-11-22"
+      }
+    ]
+  }
+}

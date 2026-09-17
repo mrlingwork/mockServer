@@ -1,0 +1,44 @@
+{
+  "Status": "200",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "ChangeList": [],
+      "RegistCapi": "10万元",
+      "RealCapi": "10万元",
+      "StartDate": "2026-05-23",
+      "TaxCreditList": [],
+      "PubPartnerList": [],
+      "InvestmentList": [],
+      "CompanyType": "8",
+      "TagList": [
+        {
+          "Name": "小微企业"
+        }
+      ],
+      "StockInfo": {},
+      "SmallCategoryCode": "0000",
+      "AreaCode": "510000",
+      "PartnerList": [
+        {
+          "StockType": "自然人股东",
+          "StockPercent": "40%",
+          "StockName": "张三",
+          "ShouldCapi": "4万元"
+        },
+        {
+          "StockType": "企业法人",
+          "StockPercent": "45%",
+          "StockName": "某某合伙企业（有限合伙）",
+          "ShouldCapi": "4.5万元"
+        }
+      ],
+      "EmployeeList": [
+        {
+          "Name": "张三"
+        }
+      ],
+      "ActualControllerList": []
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 2
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "C751YT1",
+        "RegistNo": "(2026)渝股权出质设字第011号",
+        "PledgorName": "重庆渝泰科技股份有限公司",
+        "PledgeeName": "重庆当地银行股份有限公司",
+        "RegDate": "2026-02-10",
+        "Status": "有效",
+        "PledgedAmount": "1500 万股"
+      },
+      {
+        "Id": "C751YT2",
+        "RegistNo": "(2026)渝股权出质设字第012号",
+        "PledgorName": "王芳",
+        "PledgeeName": "重庆当地银行股份有限公司",
+        "RegDate": "2026-02-11",
+        "Status": "有效",
+        "PledgedAmount": "1500 万股"
+      }
+    ]
+  }
+}

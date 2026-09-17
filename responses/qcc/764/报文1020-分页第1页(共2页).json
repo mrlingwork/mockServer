@@ -1,0 +1,22 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 1,
+    "PageIndex": 1,
+    "TotalRecords": 2
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "1017001",
+        "Liandate": "2026-08-01 00:00:00",
+        "Anno": "(2026)渝0103执888号",
+        "Executegov": "重庆市渝中区人民法院",
+        "Executestatus": "全部未履行",
+        "Publicdate": "2026-08-03",
+        "Amount": "800000"
+      }
+    ]
+  }
+}

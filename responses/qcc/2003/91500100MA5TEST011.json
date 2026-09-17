@@ -1,0 +1,77 @@
+{
+  "Status": "200",
+  "Message": "【有效请求】查询成功",
+  "OrderNumber": "ENTERPRISEINFO20260910184441",
+  "Result": {
+    "VerifyResult": 1,
+    "Data": {
+      "KeyNo": "TESTKEYNO001",
+      "Name": "测试企业有限公司",
+      "CreditCode": "91500100MA5TEST011",
+      "OperName": "张三",
+      "Status": "存续（在营、开业、在册）",
+      "StartDate": "2015-01-01",
+      "RegistCapi": "100万元",
+      "RealCapi": "60万元",
+      "EconKind": "有限责任公司（自然人投资或控股）",
+      "CompanyType": "1",
+      "AreaCode": "500000",
+      "Area": {
+        "Province": "重庆市",
+        "City": "重庆市",
+        "County": "渝中区"
+      },
+      "Scope": "一般项目：技术服务",
+      "StockInfo": {},
+      "PartnerList": [
+        {
+          "KeyNo": "8h3aiyvmsklrabvjapp5vplah5mevielje",
+          "StockName": "91500100MA5TEST003公司",
+          "StockType": "企业法人",
+          "StockPercent": "99.00%",
+          "ShouldCapi": "4576.77",
+          "SubscribedCapital": "4576.77",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "ShoudDate": "2021-12-31",
+          "StakeDate": "",
+          "CreditCode": "91500100MA5TEST003",
+          "Area": "",
+          "SubscribedList": []
+        },
+        {
+          "KeyNo": "eih3eyb9hmasa5ejm9lkrklm5isl3prbpl",
+          "StockName": "张三（腾达牧业股东）",
+          "StockType": "自然人股东",
+          "StockPercent": "61.00%",
+          "ShouldCapi": "46.23",
+          "SubscribedCapital": "46.23",
+          "SubscribedCapitalUnit": "万",
+          "SubscribedCapitalCCY": "CNY",
+          "ShoudDate": "2021-12-31",
+          "StakeDate": "2022-03-09",
+          "CreditCode": "91500225MA5UCM6A9B",
+          "Area": "",
+          "SubscribedList": []
+        }
+      ],
+      "EmployeeList": [],
+      "ActualControllerList": [],
+      "ChangeList": [],
+      "RevokeInfo": {},
+      "TaxCreditList": [],
+      "PubPartnerList": [],
+      "InvestmentList": [],
+      "Industry": {},
+      "SmallCategoryCode": "0000",
+      "TagList": [
+        {
+          "Name": "国有企业"
+        },
+        {
+          "Name": "国有控股企业"
+        }
+      ]
+    }
+  }
+}

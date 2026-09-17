@@ -1,0 +1,31 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 2
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "1032001",
+        "RegistNo": "(2024)渝0103股权出质设字第005号",
+        "PledgorName": "重庆某某实业集团有限公司",
+        "PledgeeName": "某某银行重庆分行",
+        "RegDate": "2024-09-10",
+        "Status": "已注销",
+        "PledgedAmount": "3000万股"
+      },
+      {
+        "Id": "1032002",
+        "RegistNo": "(2025)渝0112股权出质设字第003号",
+        "PledgorName": "重庆某某实业集团有限公司",
+        "PledgeeName": "某某融资担保有限公司",
+        "RegDate": "2025-04-01",
+        "Status": "失效",
+        "PledgedAmount": "1000 万股"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "Status": "200",
+  "Paging": {
+    "PageSize": 10,
+    "PageIndex": 1,
+    "TotalRecords": 3
+  },
+  "Result": {
+    "VerifyResult": 1,
+    "Data": [
+      {
+        "Id": "C75101",
+        "RegistNo": "(2026)川08股权出质设字第001号",
+        "PledgorName": "郑启明",
+        "PledgeeName": "当地农商银行股份有限公司",
+        "RegDate": "2026-03-06",
+        "Status": "有效",
+        "PledgedAmount": "5200 万股"
+      },
+      {
+        "Id": "C75102",
+        "RegistNo": "(2026)川08股权出质设字第002号",
+        "PledgorName": "重庆渝启产业投资有限公司",
+        "PledgeeName": "当地农商银行股份有限公司",
+        "RegDate": "2026-03-07",
+        "Status": "有效",
+        "PledgedAmount": "2000 万股"
+      },
+      {
+        "Id": "C75103",
+        "RegistNo": "(2026)川08股权出质设字第003号",
+        "PledgorName": "方小雨",
+        "PledgeeName": "当地农商银行股份有限公司",
+        "RegDate": "2026-03-08",
+        "Status": "有效",
+        "PledgedAmount": "1200 万股"
+      }
+    ]
+  }
+}
