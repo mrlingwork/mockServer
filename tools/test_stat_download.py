@@ -37,7 +37,9 @@ AUTH = base64.b64encode(("%s:%s" % (USER, PWD)).encode("utf-8")).decode("ascii")
 
 SOURCE = "qcc"          # 用于测试的数据源
 API_CODE = "2003"       # 用于测试的接口（报文较多，便于验证打包）
-TIMEOUT = 30
+# 打包是逐文件读取，某些环境（沙箱 / 安全软件实时扫描）下单个 open 可达数十毫秒，
+# 500 个报文就可能数十秒，因此超时给得宽松，避免误报为失败。
+TIMEOUT = int(os.environ.get("QCCMOCK_TEST_TIMEOUT") or 300)
 
 # 本机可能设置了 HTTP_PROXY 指向沙箱代理，访问 127.0.0.1 必须绕开，否则请求会挂起
 for _k in ("HTTP_PROXY", "HTTPS_PROXY", "http_proxy", "https_proxy", "ALL_PROXY", "all_proxy"):

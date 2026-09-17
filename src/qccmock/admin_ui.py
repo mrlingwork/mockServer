@@ -159,6 +159,17 @@ INDEX_HTML = r'''<!DOCTYPE html>
     .ctx-menu div.disabled { color: var(--text-muted); cursor: not-allowed; opacity: .55; }
     .ctx-menu div.disabled:hover { background: transparent; }
     .ctx-menu hr { border: 0; border-top: 1px solid var(--border); margin: 4px 0; }
+    .ctx-menu.wide { min-width: 300px; }
+    .ctx-menu div .dl-sub {
+      margin-left: auto; font-size: 11px; color: var(--text-muted);
+      max-width: 175px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    }
+    .ctx-menu div.disabled .dl-sub { color: var(--text-muted); }
+    .ctx-menu .dl-tip {
+      font-size: 11px; color: var(--text-muted); padding: 5px 14px 7px;
+      border-top: 1px solid var(--border); margin-top: 4px; cursor: default;
+    }
+    .ctx-menu .dl-tip:hover { background: transparent; }
     .editor-panel { flex: 1; display: flex; flex-direction: column; padding: 16px; overflow: hidden; }
     .editor-info { margin-bottom: 10px; font-size: 13px; color: var(--text-muted); }
     .editor-info code { background: #f0f0f0; padding: 2px 6px; border-radius: 4px; }
@@ -317,6 +328,7 @@ INDEX_HTML = r'''<!DOCTYPE html>
         <button class="btn" id="btnToken" title="查看联调密钥/Token">🔑 Token</button>
         <button class="btn" id="btnCalls" title="查看调用记录">📊 调用记录</button>
         <button class="btn" id="btnBatch" title="从本地文件夹批量上传/覆盖报文">⬆ 批量导入</button>
+        <button class="btn" id="btnPack" title="打包下载报文：当前接口 / 当前数据源 / 全部数据源">⬇ 打包下载 ▾</button>
         <button class="btn btn-success" id="btnReload" title="重新加载配置">🔄 重载</button>
       </div>
       <div class="workspace" id="workspace">
@@ -1012,6 +1024,7 @@ INDEX_HTML = r'''<!DOCTYPE html>
     $('btnStat').onclick = () => { if (state.currentFile) showStatDialog(state.currentFile); };
     $('btnDownload').onclick = () => { if (state.currentFile) downloadFile(state.currentFile); };
     $('btnPackApi').onclick = () => downloadZip('api');
+    $('btnPack').onclick = (e) => showPackMenu(e, $('btnPack'));
     $('btnReload').onclick = reloadConfig;
     $('btnConfig').onclick = openConfig;
     $('btnToken').onclick = openToken;
@@ -1256,6 +1269,63 @@ INDEX_HTML = r'''<!DOCTYPE html>
         toast('打包异常：' + e.message, 'error');
         setStatus('打包失败');
       }
+    }
+
+    // 打包下载面板：三档粒度（当前接口 / 当前数据源 / 全部数据源）
+    function packMenuItems() {
+      const src = state.source || '';
+      const api = state.currentApi || '';
+      const nSrc = (state.sources || []).length;
+      const nApi = (state.apis || []).length;
+      const nFile = (state.currentFiles || []).length;
+      return [
+        {
+          scope: 'api', enabled: !!(src && api),
+          label: '⬇ 当前接口',
+          sub: (src && api) ? (src + '/' + api + ' · ' + nFile + ' 个文件') : '请先选择接口'
+        },
+        {
+          scope: 'source', enabled: !!src,
+          label: '⬇ 当前数据源',
+          sub: src ? (src + ' · ' + nApi + ' 个接口') : '请先选择数据源'
+        },
+        {
+          scope: 'all', enabled: true,
+          label: '⬇ 全部数据源',
+          sub: nSrc ? ('responses 全量 · ' + nSrc + ' 个数据源') : 'responses 全量'
+        }
+      ];
+    }
+
+    function showPackMenu(e, btn) {
+      closeCtxMenu();
+      const menu = document.createElement('div');
+      menu.className = 'ctx-menu wide';
+      menu.innerHTML = packMenuItems().map(it =>
+        `<div class="${it.enabled ? '' : 'disabled'}" data-scope="${it.scope}">`
+        + `<span>${escapeHtml(it.label)}</span>`
+        + `<span class="dl-sub">${escapeHtml(it.sub)}</span></div>`
+      ).join('') + '<div class="dl-tip">包内结构：&lt;数据源&gt;/&lt;接口&gt;/&lt;文件&gt;.json</div>';
+      const r = btn.getBoundingClientRect();
+      menu.style.left = (r.left + window.scrollX) + 'px';
+      menu.style.top = (r.bottom + window.scrollY + 4) + 'px';
+      document.body.appendChild(menu);
+      const mr = menu.getBoundingClientRect();
+      if (mr.right > window.innerWidth - 6) {
+        menu.style.left = Math.max(6, window.innerWidth - mr.width - 6 + window.scrollX) + 'px';
+      }
+      if (mr.bottom > window.innerHeight - 6) {
+        menu.style.top = (r.top + window.scrollY - mr.height - 4) + 'px';
+      }
+      menu.querySelectorAll('div[data-scope]').forEach(item => {
+        item.onclick = () => {
+          if (item.classList.contains('disabled')) return;
+          const scope = item.dataset.scope;
+          closeCtxMenu();
+          downloadZip(scope);
+        };
+      });
+      e.stopPropagation();
     }
 
     // -------------------------------------------------------- 报文批量导入
