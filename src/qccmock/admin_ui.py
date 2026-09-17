@@ -9,12 +9,14 @@ Web 管理后台：对 responses/<api>/<场景>.json 进行可视化 CRUD。
 
 from __future__ import unicode_literals
 
+import io
 import json
 import os
 import re
 import shutil
 import time
 import uuid
+import zipfile
 
 from . import auth as auth_mod
 from . import confloader
@@ -251,9 +253,39 @@ INDEX_HTML = r'''<!DOCTYPE html>
     .b-badge.skip { background: #fdecea; color: #b3261e; }
     .b-badge.warn { background: #fffbe6; color: #8a6d00; }
     .batch-log {
-      font-family: monospace; font-size: 11.5px; line-height: 1.6; white-space: pre-wrap;
-      background: #1f2430; color: #dfe6f3; padding: 10px 12px; border-radius: var(--radius);
-      max-height: 220px; overflow: auto;
+      font-family: monospace; font-size: 12.5px; line-height: 1.75; white-space: pre-wrap;
+      background: #1f2430; color: #dfe6f3; padding: 12px 14px; border-radius: var(--radius);
+      min-height: 64px; max-height: 300px; overflow: auto;
+    }
+    .batch-banner {
+      display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+      padding: 12px 14px; border-radius: var(--radius); margin-bottom: 12px; font-size: 13px;
+    }
+    .batch-banner.ok { background: #f0f9eb; border: 1px solid #c2e7b0; color: #3f6b28; }
+    .batch-banner.warn { background: #fdf6ec; border: 1px solid #f5dab1; color: #96601a; }
+    .batch-banner.err { background: #fef0f0; border: 1px solid #fbc4c4; color: #b23c3c; }
+    .batch-banner .bb-title { font-size: 15px; font-weight: bold; }
+    .batch-banner .bb-stat { font-size: 13px; }
+    .batch-banner .bb-backup {
+      font-family: monospace; font-size: 12.5px; background: rgba(255,255,255,.8);
+      padding: 3px 8px; border-radius: 4px; border: 1px solid rgba(0,0,0,.08);
+    }
+    .batch-banner .bb-sub { font-size: 11.5px; opacity: .85; width: 100%; }
+    .pick-info { font-size: 11.5px; margin-top: 10px; line-height: 1.75; text-align: left; }
+    .pick-info .pi-path {
+      font-family: monospace; background: #f5f7fa; padding: 2px 6px;
+      border-radius: 4px; word-break: break-all; border: 1px solid var(--border);
+    }
+    .pick-info .pi-ok { color: #3f6b28; font-weight: bold; }
+    .dropzone.has-files { border-color: #7ec050; border-style: solid; background: #f7fdf2; }
+    .stat-grid { display: grid; grid-template-columns: 104px 1fr; gap: 9px 12px; font-size: 12.5px; align-items: start; }
+    .stat-grid .sk { color: var(--text-muted); }
+    .stat-grid .sv { word-break: break-all; line-height: 1.6; }
+    .stat-grid .sv code { background: #f5f7fa; padding: 2px 6px; border-radius: 4px; font-size: 12px; }
+    .badge-num {
+      display: inline-block; min-width: 16px; padding: 0 5px; margin-left: 5px;
+      background: var(--primary); color: #fff; border-radius: 9px;
+      font-size: 10.5px; line-height: 16px; text-align: center; vertical-align: 1px;
     }
   </style>
 </head>
@@ -289,7 +321,7 @@ INDEX_HTML = r'''<!DOCTYPE html>
       </div>
       <div class="workspace" id="workspace">
         <div class="file-panel">
-          <h4>报文文件</h4>
+          <h4 style="display:flex; align-items:center; gap:8px;">报文文件<span style="flex:1;"></span><button class="btn" id="btnPackApi" disabled style="padding:3px 8px; font-size:11px; font-weight:normal;" title="把当前接口的全部报文打包为 zip 下载">⬇ 打包下载本接口</button></h4>
           <div class="file-search">
             <input id="fileSearch" type="search" placeholder="搜索文件名…" autocomplete="off">
           </div>
@@ -311,6 +343,8 @@ INDEX_HTML = r'''<!DOCTYPE html>
               <button class="btn" id="btnFormat" title="格式化 JSON">🔧 格式化</button>
               <button class="btn" id="btnPreview" disabled title="预览引擎组装后的完整响应">👁 预览</button>
               <button class="btn" id="btnCopyCurl" disabled title="复制可直接执行的 curl 命令">📋 curl</button>
+              <button class="btn" id="btnStat" disabled title="查看当前报文的文件属性（大小 / 时间 / 数据结构）">ℹ️ 属性</button>
+              <button class="btn" id="btnDownload" disabled title="下载当前报文文件">⬇ 下载</button>
             </div>
           </div>
         </div>
@@ -362,6 +396,8 @@ INDEX_HTML = r'''<!DOCTYPE html>
           <strong style="font-size:15px;">⬆ 报文批量导入</strong>
           <span style="font-size:12px; color:var(--text-muted);">本地文件夹 → 服务器 responses 目录（先预演，确认后再执行）</span>
           <span style="flex:1;"></span>
+          <button class="btn" id="batchBackupsTop" title="查看历史导入备份，可回滚任意一次">🕘 历史备份<span class="badge-num" id="batchBackupBadge" style="display:none;">0</span></button>
+          <button class="btn" id="batchRollbackTop" title="回滚最近一次导入">↩ 回滚上次导入</button>
           <button class="btn" id="batchBack">← 返回报文管理</button>
         </div>
 
@@ -392,6 +428,7 @@ INDEX_HTML = r'''<!DOCTYPE html>
                 <button class="btn" id="batchPickFiles">选择文件</button>
               </div>
               <div style="font-size:11px; color:var(--text-muted); margin-top:8px;">自动跳过 ._* / .DS_Store / 非 .json</div>
+              <div class="pick-info" id="batchPicked"><span style="color:var(--text-muted);">尚未选择文件</span></div>
             </div>
             <div style="flex:1; min-width:250px;">
               <div class="batch-card-title" style="margin-bottom:8px;">覆盖策略</div>
@@ -399,13 +436,16 @@ INDEX_HTML = r'''<!DOCTYPE html>
               <label class="radio-row"><input type="radio" name="batchPolicy" value="addonly">仅新增（已存在的跳过）</label>
               <label class="radio-row"><input type="radio" name="batchPolicy" value="mirror">镜像同步（删除本地没有的）<span style="color:var(--danger); font-size:11px;">危险</span></label>
               <div style="font-size:11px; color:var(--text-muted); margin-top:6px;">_default.json 永不删除</div>
-              <div id="batchPicked" style="font-size:12px; margin-top:10px; color:var(--text-muted);">尚未选择文件</div>
-              <button class="btn btn-primary" id="batchPlan" style="margin-top:8px;" disabled>🔍 开始预演</button>
+              <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-top:12px;">
+                <button class="btn btn-primary" id="batchPlan" disabled>🔍 开始预演</button>
+                <button class="btn" id="batchClear" disabled title="清空已选文件，重新选择">✕ 清空选择</button>
+              </div>
             </div>
           </div>
         </div>
 
         <div class="batch-card" id="batchResultCard" style="display:none;">
+          <div id="batchBanner" class="batch-banner ok" style="display:none;"></div>
           <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:10px;">
             <div class="batch-card-title" style="margin:0;">3. 预演结果</div>
             <span id="batchSummary" style="font-size:12px; color:var(--text-muted);"></span>
@@ -417,8 +457,7 @@ INDEX_HTML = r'''<!DOCTYPE html>
           <div class="batch-rows" id="batchRows"></div>
           <div id="batchIssues" style="font-size:11.5px; color:var(--text-muted); margin-top:8px;"></div>
           <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:12px; padding-top:12px; border-top:1px solid var(--border);">
-            <button class="btn" id="batchBackups">🕘 历史备份</button>
-            <button class="btn" id="batchRollback">↩ 回滚上次导入</button>
+            <span style="font-size:11.5px; color:var(--text-muted);">历史备份与回滚在右上角，随时可用</span>
             <span style="flex:1;"></span>
             <button class="btn" id="batchReplan">重新预演</button>
             <button class="btn btn-danger" id="batchApply">执行导入</button>
@@ -575,6 +614,7 @@ INDEX_HTML = r'''<!DOCTYPE html>
       if (!r.ok) { box.innerHTML = '<div class="empty">加载失败</div>'; return; }
       state.currentFiles = r.data.Result || [];
       renderFiles();
+      $('btnPackApi').disabled = !state.currentFiles.length;
       setStatus(`接口 ${code} 共 ${state.currentFiles.length} 个报文文件`);
     }
 
@@ -625,6 +665,8 @@ INDEX_HTML = r'''<!DOCTYPE html>
       menu.innerHTML = `
         <div class="${isDefault ? 'disabled' : ''}" data-act="rename">✏️ 重命名</div>
         <div data-act="clone">📄 复制文件</div>
+        <div data-act="stat">ℹ️ 查看属性</div>
+        <div data-act="download">⬇ 下载此文件</div>
         <hr>
         <div class="${isDefault ? 'disabled' : 'danger'}" data-act="delete">🗑 删除</div>`;
       menu.style.left = e.pageX + 'px';
@@ -640,6 +682,8 @@ INDEX_HTML = r'''<!DOCTYPE html>
           closeCtxMenu();
           if (act === 'rename') startInlineEdit(el, 'rename');
           else if (act === 'clone') startInlineEdit(el, 'clone');
+          else if (act === 'stat') showStatDialog(name);
+          else if (act === 'download') downloadFile(name);
           else if (act === 'delete') deleteFileByName(name);
         };
       });
@@ -738,6 +782,8 @@ INDEX_HTML = r'''<!DOCTYPE html>
         $('editor').value = '';
         $('btnPreview').disabled = true;
         $('btnCopyCurl').disabled = true;
+        $('btnStat').disabled = true;
+        $('btnDownload').disabled = true;
         $('editorInfo').innerHTML = '';
         setStatus('文件已删除');
       }
@@ -753,6 +799,8 @@ INDEX_HTML = r'''<!DOCTYPE html>
       $('editor').value = r.data.Result || '';
       $('btnPreview').disabled = false;
       $('btnCopyCurl').disabled = false;
+      $('btnStat').disabled = false;
+      $('btnDownload').disabled = false;
       renderFileList();
       updateEditorInfo();
       setStatus(`已加载 ${name}`);
@@ -961,6 +1009,9 @@ INDEX_HTML = r'''<!DOCTYPE html>
     $('btnDelete').onclick = deleteFile;
     $('btnPreview').onclick = previewResponse;
     $('btnCopyCurl').onclick = copyCurl;
+    $('btnStat').onclick = () => { if (state.currentFile) showStatDialog(state.currentFile); };
+    $('btnDownload').onclick = () => { if (state.currentFile) downloadFile(state.currentFile); };
+    $('btnPackApi').onclick = () => downloadZip('api');
     $('btnReload').onclick = reloadConfig;
     $('btnConfig').onclick = openConfig;
     $('btnToken').onclick = openToken;
@@ -980,6 +1031,8 @@ INDEX_HTML = r'''<!DOCTYPE html>
       $('currentTitle').textContent = '请选择接口';
       $('editor').value = ''; $('editorInfo').innerHTML = '';
       $('btnPreview').disabled = true; $('btnCopyCurl').disabled = true;
+      $('btnStat').disabled = true; $('btnDownload').disabled = true;
+      $('btnPackApi').disabled = true;
       hideCalls();
       hideBatch();
       await loadApis();
@@ -1089,8 +1142,124 @@ INDEX_HTML = r'''<!DOCTYPE html>
       setInterval(tick, 1000);
     })();
 
+    // ------------------------------------------------------ 文件属性 & 下载
+    function fmtTime(sec) {
+      if (!sec) return '—';
+      const d = new Date(sec * 1000);
+      const p = (n) => String(n).padStart(2, '0');
+      return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate())
+        + ' ' + p(d.getHours()) + ':' + p(d.getMinutes()) + ':' + p(d.getSeconds());
+    }
+
+    async function showStatDialog(name) {
+      if (!state.currentApi || !name) return;
+      setStatus('正在读取文件属性…');
+      const r = await fetchJSON('/admin/api/stat?source=' + encodeURIComponent(state.source)
+        + '&api=' + encodeURIComponent(state.currentApi) + '&name=' + encodeURIComponent(name));
+      if (!r.ok) {
+        toast((r.data && r.data.Message) || '读取属性失败', 'error');
+        setStatus('就绪');
+        return;
+      }
+      const d = r.data.Result || {};
+      const row = (k, v) => `<div class="sk">${k}</div><div class="sv">${v}</div>`;
+      const bornLabel = d.birthtimeReal ? '创建时间' : '创建/变更时间';
+      const bornNote = d.birthtimeReal ? ''
+        : ' <span style="color:var(--text-muted);">（本平台无独立创建时间，此处为 inode 变更时间）</span>';
+      const recNote = (d.records === null || d.records === undefined) ? '' : `（${d.records} 个顶层键/条）`;
+      $('modalTitle').textContent = 'ℹ️ 报文文件属性';
+      $('modalBody').innerHTML = '<div class="stat-grid">'
+        + row('文件名', '<b>' + escapeHtml(d.name || '') + '</b>')
+        + row('所在接口', `<code>${escapeHtml(d.apiCode || '')}</code> ${escapeHtml(d.apiName || '')}`)
+        + row('完整路径', `<code>${escapeHtml(d.relPath || '')}</code>`)
+        + row('大小', `<b>${escapeHtml(d.sizeText || '—')}</b>（${d.size || 0} 字节）`)
+        + row('修改时间', fmtTime(d.mtime))
+        + row(bornLabel, fmtTime(d.btime) + bornNote)
+        + row('JSON 状态', d.validJson
+          ? '<span style="color:#3f6b28;">✅ 合法</span>'
+          : '<span style="color:var(--danger);">❌ ' + escapeHtml(d.jsonError || '非法 JSON') + '</span>')
+        + row('数据结构', escapeHtml(d.shape || '—') + recNote)
+        + row('匹配关键词', d.isDefault
+          ? '<span style="color:var(--text-muted);">兜底文件，不参与关键词匹配</span>'
+          : `<code>${escapeHtml(d.keyword || '')}</code>（请求参数 ${escapeHtml(d.matchParam || '?')} 包含该值即命中，不区分大小写）`)
+        + row('开放平台路径', `<code>${escapeHtml(d.path || '')}</code>`)
+        + row('分页配置', d.pagingLabel
+          ? escapeHtml(d.pagingLabel)
+          : '<span style="color:var(--text-muted);">无（不分页）</span>')
+        + '</div>'
+        + '<div style="margin-top:14px; display:flex; gap:8px; flex-wrap:wrap;">'
+        + '<button class="btn btn-primary" id="statDownload">⬇ 下载此文件</button>'
+        + '<button class="btn" id="statCopyPath">📋 复制路径</button>'
+        + '</div>';
+      $('statDownload').onclick = () => downloadFile(d.name);
+      $('statCopyPath').onclick = () => copyText(d.relPath || '', '已复制完整路径');
+      showModal('modalMask');
+      setStatus('就绪');
+    }
+
+    function saveBlob(blob, filename) {
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 4000);
+    }
+
+    async function readError(res) {
+      try {
+        const j = await res.json();
+        if (j && j.Message) return j.Message;
+      } catch (e) { /* 非 JSON 响应 */ }
+      return 'HTTP ' + res.status;
+    }
+
+    async function downloadFile(name) {
+      if (!state.currentApi || !name) { toast('请先选择一个报文文件', 'error'); return; }
+      setStatus('正在下载 ' + name + ' …');
+      try {
+        const qs = 'scope=file&source=' + encodeURIComponent(state.source)
+          + '&api=' + encodeURIComponent(state.currentApi) + '&name=' + encodeURIComponent(name);
+        const res = await fetch('/admin/api/download?' + qs);
+        if (!res.ok) { toast(await readError(res), 'error'); setStatus('下载失败'); return; }
+        saveBlob(await res.blob(), name);
+        toast('已开始下载 ' + name);
+        setStatus('下载完成');
+      } catch (e) {
+        toast('下载异常：' + e.message, 'error');
+        setStatus('下载失败');
+      }
+    }
+
+    async function downloadZip(scope) {
+      if (scope !== 'all' && !state.source) { toast('请先选择数据源', 'error'); return; }
+      if (scope === 'api' && !state.currentApi) { toast('请先选择接口', 'error'); return; }
+      const label = scope === 'api' ? (state.source + '/' + state.currentApi)
+        : scope === 'source' ? state.source : '全部数据源';
+      setStatus('正在打包 ' + label + ' …');
+      try {
+        const qs = 'scope=' + encodeURIComponent(scope)
+          + '&source=' + encodeURIComponent(state.source || '')
+          + '&api=' + encodeURIComponent(state.currentApi || '');
+        const res = await fetch('/admin/api/download?' + qs);
+        if (!res.ok) { toast(await readError(res), 'error'); setStatus('打包失败'); return; }
+        const cd = res.headers.get('Content-Disposition') || '';
+        const m = /filename\*=UTF-8''([^;]+)/i.exec(cd);
+        const filename = m ? decodeURIComponent(m[1]) : (scope + '.zip');
+        const blob = await res.blob();
+        saveBlob(blob, filename);
+        toast('已开始下载 ' + filename + '（' + fmtSize(blob.size) + '）');
+        setStatus('打包完成');
+      } catch (e) {
+        toast('打包异常：' + e.message, 'error');
+        setStatus('打包失败');
+      }
+    }
+
     // -------------------------------------------------------- 报文批量导入
-    state.batch = { scope: 'api', files: [], plan: null, lastBackup: '' };
+    state.batch = { scope: 'api', files: [], plan: null, lastBackup: '', pickRoot: '' };
 
     function batchPolicy() {
       const el = document.querySelector('input[name="batchPolicy"]:checked');
@@ -1144,6 +1313,7 @@ INDEX_HTML = r'''<!DOCTYPE html>
         `<option value="${escapeHtml(s.code)}">${escapeHtml(s.name)}（${escapeHtml(s.code)}）</option>`).join('');
       sel.value = state.source || (state.sources[0] ? state.sources[0].code : '');
       refreshBatchApis();
+      refreshBackupBadge();
       setStatus('批量导入：先选范围与本地文件夹，预演不影响任何文件');
     }
 
@@ -1201,6 +1371,51 @@ INDEX_HTML = r'''<!DOCTYPE html>
       return { files: out.filter(Boolean), skipped: skipped };
     }
 
+    function renderBatchPicked(skippedCount) {
+      const el = $('batchPicked');
+      const dz = $('batchDrop');
+      const files = state.batch.files || [];
+      if (!files.length) {
+        el.innerHTML = '<span style="color:var(--text-muted);">尚未选择文件</span>';
+        dz.classList.remove('has-files');
+        $('batchPlan').disabled = true;
+        $('batchClear').disabled = true;
+        return;
+      }
+      const totalBytes = files.reduce((a, f) => a + (f.size || 0), 0);
+      const roots = Array.from(new Set(files.map(f => {
+        const parts = String(f.path || '').split('/');
+        return parts.length > 1 ? parts[0] : '';
+      }).filter(Boolean)));
+      const relSample = files[0].path || '';
+      const names = files.slice(0, 3).map(f => escapeHtml(String(f.path || '').split('/').pop()));
+      const more = files.length > 3 ? ` 等 ${files.length} 个文件` : '';
+      el.innerHTML = [
+        '<div style="margin-top:4px;"><span class="pi-ok">✅ 已选中</span> ',
+        roots.length === 1 ? `文件夹 <span class="pi-path">${escapeHtml(roots[0])}</span>` : '本地文件',
+        ` &nbsp;·&nbsp; <b>${files.length}</b> 个 .json &nbsp;·&nbsp; 合计 ${fmtSize(totalBytes)}</div>`,
+        '<div style="color:var(--text-muted);">相对路径示例：<span class="pi-path">' + escapeHtml(relSample) + '</span></div>',
+        '<div style="color:var(--text-muted);">包含：' + names.join('、') + more + '</div>',
+        skippedCount ? `<div style="color:#a5732a;">已自动过滤 ${skippedCount} 个（隐藏文件 / 非 .json / 读取失败）</div>` : '',
+        '<div style="color:var(--text-muted); font-size:11px;">浏览器安全限制：无法获取绝对路径，此处显示相对目录名</div>',
+      ].join('');
+      dz.classList.add('has-files');
+      $('batchPlan').disabled = false;
+      $('batchClear').disabled = false;
+    }
+
+    function clearBatchPick() {
+      state.batch.files = [];
+      state.batch.plan = null;
+      $('batchResultCard').style.display = 'none';
+      $('batchLog').style.display = 'none';
+      $('batchBanner').style.display = 'none';
+      $('batchPickerDir').value = '';
+      $('batchPickerFiles').value = '';
+      renderBatchPicked(0);
+      setStatus('已清空本地选择，可重新选择文件夹');
+    }
+
     async function acceptBatchFiles(list) {
       if (!list || !list.length) { toast('没有取到文件', 'error'); return; }
       setStatus('正在读取本地文件…');
@@ -1209,11 +1424,9 @@ INDEX_HTML = r'''<!DOCTYPE html>
       state.batch.plan = null;
       $('batchResultCard').style.display = 'none';
       $('batchLog').style.display = 'none';
+      $('batchBanner').style.display = 'none';
+      renderBatchPicked(res.skipped.length);
       const total = res.files.length;
-      $('batchPicked').innerHTML = total
-        ? '已选择 <b>' + total + '</b> 个 .json 文件' + (res.skipped.length ? '，过滤 ' + res.skipped.length + ' 个' : '')
-        : '未识别到可导入的 .json 文件';
-      $('batchPlan').disabled = !total;
       setStatus(total ? '已读取 ' + total + ' 个文件，点「开始预演」' : '未读取到可导入文件');
       if (res.skipped.length) toast('已过滤 ' + res.skipped.length + ' 个文件（隐藏文件 / 非 .json）', 'error');
     }
@@ -1244,6 +1457,57 @@ INDEX_HTML = r'''<!DOCTYPE html>
       el.style.display = 'block';
       el.textContent += text + '\n';
       el.scrollTop = el.scrollHeight;
+    }
+
+    function renderBatchBanner(res, message) {
+      const el = $('batchBanner');
+      const written = res.written || 0;
+      const deleted = res.deleted || 0;
+      const failed = (res.failed || []).length;
+      const warns = (res.warnings || []).length;
+      el.className = 'batch-banner ' + (failed ? 'err' : (warns ? 'warn' : 'ok'));
+      const parts = [];
+      if (written) parts.push('写入 ' + written);
+      if (deleted) parts.push('删除 ' + deleted);
+      if (failed) parts.push('失败 ' + failed);
+      if (warns) parts.push('警告 ' + warns);
+      const bits = [
+        '<span class="bb-title">' + (failed ? '⚠️' : '✅') + ' ' + escapeHtml(message || '导入完成') + '</span>',
+        '<span class="bb-stat">' + (parts.join(' · ') || '无变更') + '</span>',
+      ];
+      if (res.backupId) {
+        bits.push('<span class="bb-backup" title="点击复制备份编号">备份 ' + escapeHtml(res.backupId) + '</span>');
+        bits.push('<button class="btn" id="bannerRollback">↩ 回滚这次导入</button>');
+      }
+      bits.push('<span class="bb-sub">服务端已自动热重载，报文即刻生效'
+        + (res.backupId ? '。如需撤销，点「回滚这次导入」，或随时用右上角「历史备份」找回更早的版本。' : '。')
+        + '</span>');
+      el.innerHTML = bits.join('');
+      el.style.display = 'flex';
+      const roll = $('bannerRollback');
+      if (roll) {
+        roll.onclick = async () => {
+          state.batch.lastBackup = res.backupId || '';
+          await rollbackBatch();
+        };
+      }
+      const bk = el.querySelector('.bb-backup');
+      if (bk) bk.onclick = () => copyText(res.backupId || '', '已复制备份编号');
+    }
+
+    async function refreshBackupBadge() {
+      const r = await fetchJSON('/admin/api/batch/backups');
+      const list = (r.ok && r.data.Result) || [];
+      const usable = list.filter(b => !b.rolledBack);
+      const badge = $('batchBackupBadge');
+      if (usable.length) {
+        badge.textContent = usable.length;
+        badge.style.display = 'inline-block';
+      } else {
+        badge.style.display = 'none';
+      }
+      $('batchRollbackTop').disabled = !usable.length;
+      return usable;
     }
 
     async function runBatchPlan() {
@@ -1335,21 +1599,31 @@ INDEX_HTML = r'''<!DOCTYPE html>
       if (!r.ok) {
         const msg = (r.data && r.data.Message) || '导入失败';
         batchLogLine('✕ ' + msg);
+        const bn = $('batchBanner');
+        bn.className = 'batch-banner err';
+        bn.innerHTML = '<span class="bb-title">⚠️ 导入失败</span>'
+          + '<span class="bb-stat">' + escapeHtml(msg) + '</span>'
+          + '<span class="bb-sub">没有任何文件被修改。请检查上方预演结果与下方日志后重试。</span>';
+        bn.style.display = 'flex';
+        $('batchResultCard').style.display = 'block';
         toast(msg, 'error');
         setStatus('导入失败');
         return;
       }
       const res = r.data.Result || {};
       state.batch.lastBackup = res.backupId || '';
+      const applied = (res.written || 0) + (res.deleted || 0);
       batchLogLine('✓ 写入 ' + (res.written || 0) + ' 个，删除 ' + (res.deleted || 0) + ' 个');
       if (res.backupId) batchLogLine('备份编号：' + res.backupId + '（可一键回滚）');
       (res.failed || []).forEach(f => batchLogLine('✕ ' + f.rel + '：' + f.error));
       (res.warnings || []).forEach(w => batchLogLine('⚠ ' + w.path + '：' + w.reason));
       (res.skipped || []).forEach(w => batchLogLine('- 跳过 ' + w.path + '：' + w.reason));
       batchLogLine('服务端已自动热重载，报文即刻生效。');
+      renderBatchBanner(res, applied ? '导入完成' : '导入完成（无实际变更）');
       toast((r.data && r.data.Message) || '导入完成');
       setStatus('导入完成');
       if (state.currentApi) await loadFiles(state.currentApi);
+      await refreshBackupBadge();
       await runBatchPlan();
     }
 
@@ -1371,10 +1645,18 @@ INDEX_HTML = r'''<!DOCTYPE html>
       }
       const res = r.data.Result || {};
       batchLogLine('↩ 回滚 ' + id + '：还原 ' + (res.restored || 0) + ' 个，移除 ' + (res.removed || 0) + ' 个');
+      const bn = $('batchBanner');
+      bn.className = 'batch-banner warn';
+      bn.innerHTML = '<span class="bb-title">↩ 回滚完成</span>'
+        + '<span class="bb-stat">还原 ' + (res.restored || 0) + ' · 移除 ' + (res.removed || 0) + '</span>'
+        + '<span class="bb-sub">备份 ' + escapeHtml(id) + ' 已回滚，同一份备份不能重复回滚；更早的版本可在右上角「历史备份」里找回。</span>';
+      bn.style.display = 'flex';
+      $('batchResultCard').style.display = 'block';
       toast((r.data && r.data.Message) || '回滚完成');
       setStatus('回滚完成');
       state.batch.lastBackup = '';
       if (state.currentApi) await loadFiles(state.currentApi);
+      await refreshBackupBadge();
       await runBatchPlan();
     }
 
@@ -1424,8 +1706,9 @@ INDEX_HTML = r'''<!DOCTYPE html>
     $('batchReplan').onclick = runBatchPlan;
     $('batchApply').onclick = applyBatch;
     $('batchOnlyChange').onchange = renderBatchPlan;
-    $('batchRollback').onclick = rollbackBatch;
-    $('batchBackups').onclick = showBatchBackups;
+    $('batchClear').onclick = clearBatchPick;
+    $('batchRollbackTop').onclick = rollbackBatch;
+    $('batchBackupsTop').onclick = showBatchBackups;
     document.querySelectorAll('input[name="batchPolicy"]').forEach(el => {
       el.onchange = () => { if (state.batch.plan) renderBatchPlan(); };
     });
@@ -1520,6 +1803,63 @@ def _safe_segment(seg):
     return seg
 
 
+# --------------------------------------------------------------- 下载 / 属性
+EXPORT_MAX_FILES = 5000                             # 单次打包最多文件数
+EXPORT_MAX_BYTES = 300 * 1024 * 1024                # 单次打包最大原始体积 300MB
+EXPORT_SCOPES = ("file", "api", "source", "all")
+
+
+def _birthtime(st):
+    """取「创建时间」（秒）。
+
+    macOS 有 st_birthtime（真正的创建时间）；Linux 无该字段，回退 st_ctime
+    （inode 变更时间，语义不同，前端会据平台标注）。
+    """
+    bt = getattr(st, "st_birthtime", None)
+    if bt:
+        return bt
+    return st.st_ctime
+
+
+def _has_birthtime():
+    """当前平台是否提供真正的创建时间。"""
+    try:
+        return hasattr(os.stat("."), "st_birthtime")
+    except Exception:
+        return False
+
+
+def _paging_label(paging):
+    """把接口的 paging 配置转成中文说明，无配置返回空串。"""
+    if not paging or not isinstance(paging, dict):
+        return ""
+    if paging.get("fixedSize"):
+        return "固定每页 %s 条" % paging.get("fixedSize")
+    parts = []
+    if paging.get("defaultPageSize"):
+        parts.append("默认每页 %s" % paging.get("defaultPageSize"))
+    if paging.get("maxPageSize"):
+        parts.append("上限 %s" % paging.get("maxPageSize"))
+    if paging.get("listKey"):
+        parts.append("取列表字段 %s" % paging.get("listKey"))
+    return "，".join(parts)
+
+
+def _human_size(n):
+    """把字节数格式化为易读文本。"""
+    try:
+        n = float(n)
+    except Exception:
+        return "-"
+    for unit in ("B", "KB", "MB", "GB"):
+        if n < 1024 or unit == "GB":
+            if unit == "B":
+                return "%d B" % int(n)
+            return "%.1f %s" % (n, unit)
+        n /= 1024.0
+    return "-"
+
+
 class AdminUIHandler(object):
     """管理后台请求处理器（不含 HTTP 传输层）。"""
 
@@ -1611,13 +1951,210 @@ class AdminUIHandler(object):
             for name in sorted(os.listdir(api_dir)):
                 if not name.endswith(".json"):
                     continue
+                path = os.path.join(api_dir, name)
+                try:
+                    st = os.stat(path)
+                except OSError:
+                    continue
                 files.append({
                     "name": name,
                     "isDefault": name == "_default.json",
-                    "size": os.path.getsize(os.path.join(api_dir, name)),
-                    "mtime": os.path.getmtime(os.path.join(api_dir, name)),
+                    "size": st.st_size,
+                    "mtime": st.st_mtime,
+                    "btime": _birthtime(st),
                 })
         return self._ok(files)
+
+    def stat_file(self, source, api_code, name):
+        """返回单个报文的详细属性，供管理后台「属性」弹窗展示。"""
+        api = self._find_api(source, api_code)
+        if api is None:
+            return self._error("接口 %s 不存在" % api_code, "404")
+        safe_name = _safe_name(name)
+        if safe_name is None:
+            return self._error("非法文件名: %s" % name)
+        path = self._file_path(source, api_code, safe_name)
+        if not os.path.isfile(path):
+            return self._error("文件不存在: %s" % safe_name, "404")
+        try:
+            st = os.stat(path)
+        except OSError as exc:
+            return self._error("读取文件属性失败: %s" % exc, "500")
+
+        # api 是 rules.ApiDef 对象，必须按属性访问（不是 dict）
+        paging = None
+        if getattr(api, "paging_enabled", False):
+            accept_size = getattr(api, "accept_page_size", True)
+            paging = {
+                "fixedSize": None if accept_size else api.default_page_size,
+                "defaultPageSize": api.default_page_size,
+                "maxPageSize": api.max_page_size,
+                "listKey": api.list_key or None,
+            }
+        info = {
+            "name": safe_name,
+            "source": source,
+            "apiCode": api.api_code,
+            "apiName": api.name or "",
+            "relPath": "responses/%s/%s/%s" % (source, api_code, safe_name),
+            "side": "服务器 responses 目录",
+            "size": st.st_size,
+            "sizeText": _human_size(st.st_size),
+            "mtime": st.st_mtime,
+            "btime": _birthtime(st),
+            "birthtimeReal": _has_birthtime(),
+            "isDefault": safe_name == "_default.json",
+            "keyword": "" if safe_name == "_default.json" else os.path.splitext(safe_name)[0],
+            "matchParam": api.match or "",
+            "minMatchLength": getattr(api, "min_match_length", 0),
+            "path": api.path or "",
+            "paging": paging,
+            "pagingLabel": _paging_label(paging),
+            "validJson": True,
+            "shape": "",
+            "records": None,
+            "jsonError": "",
+        }
+        try:
+            with open(path, "r", encoding="utf-8") as fp:
+                text = fp.read()
+            data = json.loads(text)
+            if isinstance(data, list):
+                info["shape"] = "数组（引擎按 paging 切片后放入 Result）"
+                info["records"] = len(data)
+            elif isinstance(data, dict):
+                info["shape"] = "对象（原样作为 Result，不产生 Paging）"
+                info["records"] = len(data)
+            else:
+                info["shape"] = "标量值"
+        except ValueError as exc:
+            info["validJson"] = False
+            info["shape"] = "非法 JSON"
+            info["jsonError"] = str(exc)
+        except Exception as exc:
+            info["validJson"] = False
+            info["shape"] = "读取失败"
+            info["jsonError"] = str(exc)
+        return self._ok(info)
+
+    def export_payload(self, scope, source, api_code, name):
+        """生成下载载荷，返回 dict：
+
+        {'Status': '200', 'Result': {'filename', 'contentType', 'data'(bytes), 'count', 'size'}}
+        或 {'Status': '4xx'/'5xx', 'Message': ...}
+
+        scope=file   单文件，返回原始 JSON
+        scope=api    整个接口目录，打包 zip
+        scope=source 整个数据源，打包 zip
+        scope=all    全部 responses，打包 zip
+        """
+        if scope not in EXPORT_SCOPES:
+            return self._error("非法 scope: %s（可选 %s）" % (scope, "/".join(EXPORT_SCOPES)))
+
+        if scope == "file":
+            if not source or not api_code:
+                return self._error("下载单文件需要指定 source 与 api")
+            safe_name = _safe_name(name)
+            if safe_name is None:
+                return self._error("非法文件名: %s" % name)
+            path = self._file_path(source, api_code, safe_name)
+            if not os.path.isfile(path):
+                return self._error("文件不存在: %s" % safe_name, "404")
+            try:
+                with open(path, "rb") as fp:
+                    data = fp.read()
+            except Exception as exc:
+                return self._error("读取文件失败: %s" % exc, "500")
+            return self._ok({
+                "filename": safe_name,
+                "contentType": "application/json;charset=UTF-8",
+                "data": data,
+                "count": 1,
+                "size": len(data),
+            })
+
+        entries, stem = self._collect_export_entries(scope, source, api_code)
+        if entries is None:
+            return stem  # 已是 error dict
+        if not entries:
+            return self._error("没有可下载的报文文件", "404")
+        if len(entries) > EXPORT_MAX_FILES:
+            return self._error("文件数 %d 超过上限 %d，请缩小范围" % (len(entries), EXPORT_MAX_FILES))
+        total = 0
+        for _arc, ap in entries:
+            try:
+                total += os.path.getsize(ap)
+            except OSError:
+                pass
+        if total > EXPORT_MAX_BYTES:
+            return self._error("原始体积 %s 超过上限 %s，请缩小范围"
+                               % (_human_size(total), _human_size(EXPORT_MAX_BYTES)))
+        try:
+            buf = io.BytesIO()
+            with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as zf:
+                for arc, ap in entries:
+                    zf.write(ap, arc)
+            data = buf.getvalue()
+        except Exception as exc:
+            logger.exception("打包失败: %s", stem)
+            return self._error("打包失败: %s" % exc, "500")
+        return self._ok({
+            "filename": "%s.zip" % stem,
+            "contentType": "application/zip",
+            "data": data,
+            "count": len(entries),
+            "size": len(data),
+        })
+
+    def _collect_export_entries(self, scope, source, api_code):
+        """收集待打包文件，返回 ([(arcname, abs_path)], stem)。
+
+        出错时返回 (None, error_dict)。
+        """
+        root = self.responses_dir
+        entries = []
+        if scope == "api":
+            src = _safe_segment(source)
+            api = _safe_segment(api_code)
+            if not src or not api:
+                return None, self._error("非法的数据源或接口编号")
+            api_dir = os.path.join(root, src, api)
+            if not os.path.isdir(api_dir):
+                return None, self._error("目录不存在: responses/%s/%s" % (src, api), "404")
+            for fn in sorted(os.listdir(api_dir)):
+                if fn.endswith(".json") and os.path.isfile(os.path.join(api_dir, fn)):
+                    entries.append(("%s/%s" % (api, fn), os.path.join(api_dir, fn)))
+            return entries, "%s_%s" % (src, api)
+        if scope == "source":
+            src = _safe_segment(source)
+            if not src:
+                return None, self._error("非法的数据源编号")
+            src_dir = os.path.join(root, src)
+            if not os.path.isdir(src_dir):
+                return None, self._error("目录不存在: responses/%s" % src, "404")
+            for api in sorted(os.listdir(src_dir)):
+                api_dir = os.path.join(src_dir, api)
+                if not os.path.isdir(api_dir):
+                    continue
+                for fn in sorted(os.listdir(api_dir)):
+                    if fn.endswith(".json") and os.path.isfile(os.path.join(api_dir, fn)):
+                        entries.append(("%s/%s/%s" % (src, api, fn), os.path.join(api_dir, fn)))
+            return entries, "%s_responses" % src
+        # scope == all
+        if not os.path.isdir(root):
+            return None, self._error("responses 目录不存在", "404")
+        for src in sorted(os.listdir(root)):
+            src_dir = os.path.join(root, src)
+            if not os.path.isdir(src_dir):
+                continue
+            for api in sorted(os.listdir(src_dir)):
+                api_dir = os.path.join(src_dir, api)
+                if not os.path.isdir(api_dir):
+                    continue
+                for fn in sorted(os.listdir(api_dir)):
+                    if fn.endswith(".json") and os.path.isfile(os.path.join(api_dir, fn)):
+                        entries.append(("%s/%s/%s" % (src, api, fn), os.path.join(api_dir, fn)))
+        return entries, "responses_all"
 
     def read_file(self, source, api_code, name):
         api = self._find_api(source, api_code)

@@ -21,7 +21,7 @@ import time
 import uuid
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from socketserver import ThreadingMixIn
-from urllib.parse import parse_qs, unquote, urlparse
+from urllib.parse import parse_qs, quote, unquote, urlparse
 
 from . import admin_ui
 from . import auth as auth_mod
@@ -177,6 +177,25 @@ class MockHTTPRequestHandler(BaseHTTPRequestHandler):
         except (BrokenPipeError, ConnectionResetError):
             logger.debug("客户端提前断开连接")
         return body.decode("utf-8")
+
+    def _send_binary(self, http_status, filename, content_type, data):
+        """发送二进制附件（用于报文下载）。文件名按 RFC 5987 编码以兼容中文。"""
+        ascii_name = "".join(ch if 32 <= ord(ch) < 127 and ch not in '"\\' else "_" for ch in filename) or "download"
+        self.send_response(http_status)
+        self.send_header("Content-Type", content_type)
+        self.send_header("Content-Length", str(len(data)))
+        self.send_header(
+            "Content-Disposition",
+            "attachment; filename=\"%s\"; filename*=UTF-8''%s" % (ascii_name, quote(filename)),
+        )
+        self.send_header("Access-Control-Allow-Origin", "*")
+        self.send_header("Access-Control-Expose-Headers", "Content-Disposition")
+        self.end_headers()
+        try:
+            self.wfile.write(data)
+        except (BrokenPipeError, ConnectionResetError):
+            logger.debug("客户端提前断开下载连接")
+        return filename
 
     def _send_redirect(self, location, permanent=False, with_body=True):
         """302/301 跳转。with_body=False 用于 HEAD 请求（不写响应体）。"""
@@ -416,6 +435,35 @@ class MockHTTPRequestHandler(BaseHTTPRequestHandler):
                 counts["%s/%s" % (src.code, api_code)] = n
         return counts
 
+    def _handle_download(self, params):
+        """报文下载：单文件直接返回 JSON，接口/数据源/全量打包 zip。"""
+        if self.command.upper() != "GET":
+            self._send_json(405, {"Status": "405", "Message": "方法不允许，请用 GET"})
+            return
+        result = self.admin_ui.export_payload(
+            params.get("scope") or "file",
+            params.get("source") or "",
+            params.get("api") or "",
+            params.get("name") or "",
+        )
+        status = str(result.get("Status") or "")
+        if status != "200":
+            try:
+                http_status = int(status)
+            except ValueError:
+                http_status = 400
+            if not 400 <= http_status <= 599:
+                http_status = 400
+            self._send_json(http_status, {"Status": status, "Message": result.get("Message") or "下载失败"})
+            return
+        payload = result.get("Result") or {}
+        self._send_binary(
+            200,
+            payload.get("filename") or "download.json",
+            payload.get("contentType") or "application/octet-stream",
+            payload.get("data") or b"",
+        )
+
     def _handle_admin(self, sub_path, params, request_id, body_text=""):
         sub_path = sub_path.rstrip("/") or "/"
         if sub_path == "/ui":
@@ -507,6 +555,14 @@ class MockHTTPRequestHandler(BaseHTTPRequestHandler):
             return
         if sub_path == "/api/batch/backups":
             self._send_json(200, self.admin_ui.list_backups())
+            return
+        if sub_path == "/api/stat":
+            self._send_json(200, self.admin_ui.stat_file(
+                params.get("source", ""), params.get("api", ""),
+                params.get("name", "")), pretty=True)
+            return
+        if sub_path == "/api/download":
+            self._handle_download(params)
             return
         if sub_path == "/api/preview":
             source = params.get("source", "")
