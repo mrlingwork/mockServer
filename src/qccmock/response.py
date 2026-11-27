@@ -64,9 +64,16 @@ def make_paging(page_index, page_size, total):
     return paging
 
 
-def slice_page(items, page_index, page_size):
-    """对列表结果做分页切片。"""
+def slice_page(items, page_index, page_size, declared_total=None):
+    """对列表结果做分页切片。
+
+    declared_total：报文里显式声明的总数（Paging.TotalRecords）。零配置自动识别——
+    大于数组实际长度时以它为准，便于表达「本页只放几条、总数 N」的联调场景；
+    小于数组长度时忽略，避免报文写小了导致前端翻到空页。
+    """
     total = len(items)
+    if declared_total is not None and declared_total > total:
+        total = declared_total
     if page_size <= 0:
         return items, make_paging(page_index, total, total)
     start = max(0, (page_index - 1) * page_size)

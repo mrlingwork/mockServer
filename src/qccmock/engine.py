@@ -111,13 +111,13 @@ class MockEngine(object):
         if isinstance(content, list):
             return {"result": content}
         if isinstance(content, dict):
-            # 透传字段：错误/特殊报文可携带 delayMs / httpStatus / orderNumber / paging
-            passthrough = {
-                "delayMs": content.get("delayMs"),
-                "httpStatus": content.get("httpStatus"),
-                "orderNumber": content.get("orderNumber"),
-                "paging": content.get("paging"),
-            }
+            # 透传字段：错误/特殊报文可携带 delayMs / httpStatus / orderNumber / paging。
+            # 只透传「报文里真的写了」的键：小写 paging 缺省为 None 时不能覆盖下面完整
+            # 报文自带的大写 Paging，否则分页段会被抹成 null；显式 paging:false 仍保留。
+            passthrough = {}
+            for key in ("delayMs", "httpStatus", "orderNumber", "paging"):
+                if content.get(key) is not None:
+                    passthrough[key] = content.get(key)
             if "Result" in content:
                 # 显式完整报文
                 return {
@@ -178,14 +178,16 @@ class MockEngine(object):
 
         # 3) 给出 Result，由引擎补齐 Status/Message/Paging
         paging = None
+        declared_total = self._declared_total(outcome.get("paging"))
         if api.paging_enabled and outcome.get("paging") is not False:
             page_index, page_size = self._resolve_paging(api, params)
             if isinstance(result, list):
                 # Result 直接为数组（企查查多数分页接口的官方结构），直接切片
-                result, paging = resp.slice_page(result, page_index, page_size)
+                result, paging = resp.slice_page(result, page_index, page_size, declared_total)
             elif isinstance(result, dict) and api.list_key:
                 # 数组藏在 Result 内部，listKey 支持 "Data" 或 "Data.CompanyList" 点路径
-                result, paging = self._slice_nested(result, api, page_index, page_size)
+                result, paging = self._slice_nested(result, api, page_index, page_size,
+                                                    declared_total)
         elif isinstance(outcome.get("paging"), dict):
             paging = outcome.get("paging")
 
@@ -196,7 +198,24 @@ class MockEngine(object):
                              paging=paging)
         return http_status, payload, delay_ms
 
-    def _slice_nested(self, result, api, page_index, page_size):
+    def _declared_total(self, paging):
+        """从报文的 Paging.TotalRecords 取声明总数（零配置自动识别）。
+
+        只接受非负整数；返回 None 表示报文没写、写的是非数字或不合法，
+        此时维持原有行为：总数按数组实际长度计算。
+        """
+        if not isinstance(paging, dict):
+            return None
+        raw = paging.get("TotalRecords")
+        if isinstance(raw, bool):
+            return None
+        try:
+            total = int(raw)
+        except (TypeError, ValueError):
+            return None
+        return total if total >= 0 else None
+
+    def _slice_nested(self, result, api, page_index, page_size, declared_total=None):
         """对 Result 内部（可嵌套）的数组字段做分页切片。
 
         listKey 形如 "Data" 或 "Data.CompanyList"；命中不了则原样返回、不产生 Paging。
@@ -221,10 +240,10 @@ class MockEngine(object):
         target = cloned
         for key in keys[:-1]:
             target = target.get(key)
-        sliced, paging = resp.slice_page(inner, page_index, page_size)
+        sliced, paging = resp.slice_page(inner, page_index, page_size, declared_total)
         target[leaf] = sliced
         if api.total_count_key in target:
-            target[api.total_count_key] = len(inner)
+            target[api.total_count_key] = paging.get("TotalRecords", len(inner))
         return cloned, paging
 
     def _message_of(self, status):
