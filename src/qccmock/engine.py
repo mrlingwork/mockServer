@@ -58,16 +58,36 @@ class MockEngine(object):
         except (TypeError, ValueError):
             return default
 
+    def _pick_match_field(self, api, params):
+        """按 matchFields 顺序取第一个有值的字段，作为本次匹配依据。
+
+        董监高类接口同时接收 personName 与 searchKey：searchKey 只用于定位企业，
+        personName 才用于定位自然人。因此 personName 有值时**只按它匹配**，
+        未命中就走 _default，不会回退 searchKey 串到其他人的报文上。
+        matchFields 为空时退化为 [match]，与旧配置行为完全一致。
+        """
+        fields = list(getattr(api, "match_fields", None) or [])
+        if not fields:
+            fields = [api.match]
+        for field in fields:
+            raw = params.get(field)
+            if raw is None:
+                continue
+            text = str(raw).strip()
+            if text:
+                return field, text
+        return (api.match or fields[0]), ""
+
     def _extract_match_value(self, api, params):
         """取出用于匹配文件名的「关键词」。
 
-        - 默认直接取 api.match 参数值；
-        - 当 api.matchJsonPath 存在（如 SFYJ 的 query.name），先把 api.match
-          参数按 JSON 解析，再按点路径取内部字段。
+        - 先按 matchFields 优先级选出字段（默认即 api.match）；
+        - 当该字段就是 api.match 且存在 matchJsonPath（如 SFYJ 的 query.name）时，
+          先把参数按 JSON 解析，再按点路径取内部字段。
         """
-        raw = params.get(api.match, "")
-        if not api.match_json_path:
-            return raw if raw is not None else ""
+        field, raw = self._pick_match_field(api, params)
+        if field != api.match or not api.match_json_path:
+            return raw
         try:
             obj = json.loads(raw) if isinstance(raw, str) else raw
         except Exception:
@@ -80,14 +100,22 @@ class MockEngine(object):
                 return ""
         return node if node is not None else ""
 
+    def _match_info(self, api, params):
+        """返回 (实际匹配字段名, 最终匹配值)，已应用 matchJsonPath。"""
+        field, _raw = self._pick_match_field(api, params)
+        return field, self._extract_match_value(api, params)
+
     # ----------------------------------------------------- 参数校验(极简)
     def _validate_match(self, api, params):
         if not api.min_match_length:
             return True, None, None
-        raw = params.get(api.match)
-        text = "" if raw is None else str(raw).strip()
+        # 校验「实际用于匹配的那个字段」，而不是固定的 api.match：
+        # personName 优先时，长度约束应作用在 personName 上。
+        field, value = self._pick_match_field(api, params)
+        text = "" if value is None else str(value).strip()
         if 0 < len(text) < int(api.min_match_length):
-            return False, "paramTooShort", "参数 %s 长度需不小于 %s" % (api.match, api.min_match_length)
+            return False, "paramTooShort", "参数 %s 长度需不小于 %s" % (field or api.match,
+                                                                         api.min_match_length)
         return True, None, None
 
     # --------------------------------------------------------- 分页解析
@@ -294,7 +322,7 @@ class MockEngine(object):
                               auth_summary=auth_summary, source_code=source_code,
                               api_code=api.api_code)
 
-        match_value = self._extract_match_value(api, params)
+        match_field, match_value = self._match_info(api, params)
         content, scenario = source.response_store.resolve(api.api_code, match_value)
         delay = 0
         if content is None:
@@ -304,9 +332,9 @@ class MockEngine(object):
             outcome = self._file_to_outcome(content)
             _http, payload, delay = self._build_from_outcome(api, outcome, params)
             if scenario == "_default":
-                hit = "未命中场景 -> 返回默认报文(_default)"
+                hit = "未命中场景(%s=%s) -> 返回默认报文(_default)" % (match_field, match_value)
             else:
-                hit = "命中报文文件「%s」(%s)" % (scenario, api.match)
+                hit = "命中报文文件「%s」(%s=%s)" % (scenario, match_field, match_value)
 
         global_delay = self._to_int((self.config.get("server") or {}).get("responseDelayMs"), 0)
         delay = max(delay, global_delay)
@@ -330,7 +358,7 @@ class MockEngine(object):
                               "参数校验失败", api_desc, auth_summary=auth_result.summary(),
                               source_code=source_code, api_code=api.api_code, auth_ok=True)
 
-        match_value = self._extract_match_value(api, params)
+        match_field, match_value = self._match_info(api, params)
         content, scenario = api.source.response_store.resolve(api.api_code, match_value)
         if content is None:
             return MockResult(404, {"success": False, "code": "NOT_FOUND",
@@ -338,8 +366,9 @@ class MockEngine(object):
                               "无匹配报文", api_desc, auth_summary=auth_result.summary(),
                               source_code=source_code, api_code=api.api_code,
                               matched_value=match_value, auth_ok=True)
-        hit = "命中报文文件「%s」(%s)" % (scenario, api.match) if scenario != "_default" \
-            else "未命中场景 -> 返回默认报文(_default)"
+        hit = "命中报文文件「%s」(%s=%s)" % (scenario, match_field, match_value) \
+            if scenario != "_default" \
+            else "未命中场景(%s=%s) -> 返回默认报文(_default)" % (match_field, match_value)
         return MockResult(200, content, hit, api_desc, 0, auth_summary=auth_result.summary(),
                           source_code=source_code, api_code=api.api_code,
                           matched_value=match_value, auth_ok=True)

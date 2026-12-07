@@ -63,6 +63,9 @@ class ApiDef(object):
         self.envelope = (raw.get("envelope") or (source.envelope if source else "qcc")).lower()
         # 匹配字段路径：当 match 指向一个 JSON 字符串参数时，用点路径取内部字段
         self.match_json_path = raw.get("matchJsonPath") or ""
+        # 匹配字段优先级：一个接口有多个定位入参时（如董监高接口的 personName + searchKey），
+        # 按此顺序取「第一个有值的字段」作为本次匹配依据；为空则退化为 [match]，兼容旧配置。
+        self.match_fields = [str(f) for f in (raw.get("matchFields") or []) if f]
 
         # 分页配置：false / 数字固定 / 字典
         pg = raw.get("paging", False)

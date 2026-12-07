@@ -2003,6 +2003,7 @@ class AdminUIHandler(object):
                 "name": api.name,
                 "path": api.path,
                 "match": api.match,
+                "matchFields": api.match_fields,
                 "matchJsonPath": api.match_json_path,
                 "paging": api.paging_enabled,
                 "listKey": api.list_key,
