@@ -19,11 +19,12 @@ from . import sources as sources_mod
 
 class MockResult(object):
     __slots__ = ("http_status", "payload", "rule_hit", "api_desc", "delay_ms",
-                 "auth_summary", "source_code", "api_code", "matched_value", "auth_ok")
+                 "auth_summary", "source_code", "api_code", "matched_value", "auth_ok",
+                 "matched_file")
 
     def __init__(self, http_status, payload, rule_hit="-", api_desc="-", delay_ms=0,
                  auth_summary="-", source_code="-", api_code="-", matched_value="",
-                 auth_ok=False):
+                 auth_ok=False, matched_file=""):
         self.http_status = http_status
         self.payload = payload
         self.rule_hit = rule_hit
@@ -34,6 +35,7 @@ class MockResult(object):
         self.api_code = api_code
         self.matched_value = matched_value
         self.auth_ok = auth_ok
+        self.matched_file = matched_file
 
 
 class MockEngine(object):
@@ -323,9 +325,10 @@ class MockEngine(object):
                               api_code=api.api_code)
 
         match_field, match_value = self._match_info(api, params)
-        content, scenario = source.response_store.resolve(api.api_code, match_value)
+        content, scenario, matched_file = source.response_store.resolve(api.api_code, match_value)
         delay = 0
         if content is None:
+            matched_file = ""
             payload = resp.build(result=None)
             hit = "无匹配场景且无默认报文 -> 返回空结果"
         else:
@@ -342,7 +345,8 @@ class MockEngine(object):
             time.sleep(delay / 1000.0)
         return MockResult(200, payload, hit, api_desc, delay, auth_summary,
                           source_code=source_code, api_code=api.api_code,
-                          matched_value=match_value, auth_ok=auth_result.ok)
+                          matched_value=match_value, auth_ok=auth_result.ok,
+                          matched_file=matched_file)
 
     # -------------------------------------------------- raw 信封（原样直出）
     def _handle_raw(self, api, method, headers, params, auth_result, api_desc, source_code):
@@ -359,7 +363,7 @@ class MockEngine(object):
                               source_code=source_code, api_code=api.api_code, auth_ok=True)
 
         match_field, match_value = self._match_info(api, params)
-        content, scenario = api.source.response_store.resolve(api.api_code, match_value)
+        content, scenario, matched_file = api.source.response_store.resolve(api.api_code, match_value)
         if content is None:
             return MockResult(404, {"success": False, "code": "NOT_FOUND",
                                     "message": "无匹配报文(且无可用的 _default)"},
@@ -371,4 +375,5 @@ class MockEngine(object):
             else "未命中场景(%s=%s) -> 返回默认报文(_default)" % (match_field, match_value)
         return MockResult(200, content, hit, api_desc, 0, auth_summary=auth_result.summary(),
                           source_code=source_code, api_code=api.api_code,
-                          matched_value=match_value, auth_ok=True)
+                          matched_value=match_value, auth_ok=True,
+                          matched_file=matched_file)

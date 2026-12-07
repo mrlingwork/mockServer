@@ -133,14 +133,19 @@ class ResponseStore(object):
 
     # ----------------------------------------------------------------- 对外
     def resolve(self, api_code, match_value):
-        """返回 (content_dict_or_None, scenario_name)。scenario_name 为 _default 表示兜底。"""
+        """返回 (content_dict_or_None, scenario_name, file_name)。
+
+        scenario_name 为 _default 表示兜底；file_name 是实际命中的报文文件名
+        （含扩展名，如 ``赵六.json``），没有可用报文时为 None。
+        """
         scenarios, default = self._get(api_code)
         name = self.pick_scenario(scenarios.keys(), match_value)
         if name is not None:
-            return confloader.load_structured_file(scenarios[name]), name
+            path = scenarios[name]
+            return confloader.load_structured_file(path), name, os.path.basename(path)
         if default:
-            return confloader.load_structured_file(default), "_default"
-        return None, "_default"
+            return confloader.load_structured_file(default), "_default", os.path.basename(default)
+        return None, "_default", None
 
     def list_scenarios(self, api_code):
         scenarios, default = self._get(api_code)

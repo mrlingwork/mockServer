@@ -31,7 +31,7 @@ class CallLog(object):
     def query(self, source=None, biz_status=None, q=None, limit=100):
         """返回最近 limit 条（按时间倒序），可按 source / bizStatus / 关键字过滤。
 
-        q 模糊匹配 path / apiCode / matchedValue / client。
+        q 模糊匹配 path / apiCode / matchedValue / matchedFile / client。
         """
         source = (source or "").strip()
         biz_status = (biz_status or "").strip()
@@ -46,8 +46,9 @@ class CallLog(object):
             if biz_status and str(e.get("bizStatus")) != biz_status:
                 continue
             if q:
-                hay = "%s %s %s %s" % (e.get("path", ""), e.get("apiCode", ""),
-                                       e.get("matchedValue", ""), e.get("client", ""))
+                hay = "%s %s %s %s %s" % (e.get("path", ""), e.get("apiCode", ""),
+                                          e.get("matchedValue", ""), e.get("matchedFile", ""),
+                                          e.get("client", ""))
                 if q not in hay.lower():
                     continue
             out.append(e)

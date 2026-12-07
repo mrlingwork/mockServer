@@ -229,6 +229,19 @@ def test_e2e():
     check("732 旧接口分页正常", (d7.get("Paging") or {}).get("TotalRecords") == 6, d7.get("Paging"))
     check("732 旧接口本页 2 条", len(d7.get("Result") or []) == 2, len(d7.get("Result") or []))
 
+    # 调用记录回显实际命中的报文文件名（管理后台「命中文件」列的数据源）
+    call_with_hit({"searchKey": CODE, "personName": "赵六"})
+    lc1 = last_call()
+    check("调用记录带命中文件名", lc1.get("matchedFile") == "赵六.json", lc1.get("matchedFile"))
+    call_with_hit({"searchKey": CODE, "personName": "王五"})
+    lc2 = last_call()
+    check("兜底时命中文件为 _default.json", lc2.get("matchedFile") == "_default.json",
+          lc2.get("matchedFile"))
+    call_with_hit({"searchKey": CODE})
+    lc3 = last_call()
+    check("企业报文命中文件名正确", lc3.get("matchedFile") == CODE + ".json",
+          lc3.get("matchedFile"))
+
 
 def main():
     test_units()

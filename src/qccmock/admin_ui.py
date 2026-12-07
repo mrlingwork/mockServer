@@ -376,7 +376,7 @@ INDEX_HTML = r'''<!DOCTYPE html>
             <option value="405">405 方法不允许</option>
             <option value="401">401 鉴权失败</option>
           </select>
-          <input id="callQuery" type="search" placeholder="关键字：路径/接口/命中值/客户端IP" style="padding:6px 10px;font-size:13px;border:1px solid var(--border);border-radius:var(--radius);min-width:240px;outline:none;">
+          <input id="callQuery" type="search" placeholder="关键字：路径/接口/命中值/报文文件/客户端IP" style="padding:6px 10px;font-size:13px;border:1px solid var(--border);border-radius:var(--radius);min-width:240px;outline:none;">
           <button class="btn btn-primary" id="callRefresh">🔄 刷新</button>
           <button class="btn btn-danger" id="callClear">🗑 清空</button>
           <button class="btn" id="callBack">← 返回报文管理</button>
@@ -394,6 +394,7 @@ INDEX_HTML = r'''<!DOCTYPE html>
                 <th style="padding:8px; text-align:center; border-bottom:1px solid var(--border);">业务</th>
                 <th style="padding:8px; text-align:center; border-bottom:1px solid var(--border);">鉴权</th>
                 <th style="padding:8px; text-align:left; border-bottom:1px solid var(--border);">命中值</th>
+                <th style="padding:8px; text-align:left; border-bottom:1px solid var(--border);">命中文件</th>
                 <th style="padding:8px; text-align:center; border-bottom:1px solid var(--border);">出参报文</th>
                 <th style="padding:8px; text-align:right; border-bottom:1px solid var(--border);">耗时</th>
                 <th style="padding:8px; text-align:left; border-bottom:1px solid var(--border);">客户端</th>
@@ -1082,7 +1083,7 @@ INDEX_HTML = r'''<!DOCTYPE html>
       const calls = (r.data.Result || {}).calls || [];
       $('callMeta').textContent = '共 ' + calls.length + ' 条（内存保存，重启清空）';
       const body = $('callsBody');
-      if (!calls.length) { body.innerHTML = '<tr><td colspan="11" style="padding:20px;text-align:center;color:var(--text-muted);">暂无调用记录</td></tr>'; return; }
+      if (!calls.length) { body.innerHTML = '<tr><td colspan="12" style="padding:20px;text-align:center;color:var(--text-muted);">暂无调用记录</td></tr>'; return; }
       const bizColor = (s) => ({ '200': '#67c23a', '201': '#909399', '404': '#e6a23c', '405': '#e6a23c' }.hasOwnProperty(s) ? ({ '200': '#67c23a', '201': '#909399', '404': '#e6a23c', '405': '#e6a23c' }[s]) : '#f56c6c');
       body.innerHTML = calls.map(c => {
         const biz = String(c.bizStatus);
@@ -1095,7 +1096,14 @@ INDEX_HTML = r'''<!DOCTYPE html>
           <td style="padding:6px;text-align:center;color:${bizColor(biz)};font-weight:bold;">${biz}</td>
           <td style="padding:6px;text-align:center;color:${c.authOk ? '#67c23a' : '#f56c6c'};">${c.authOk ? '✓' : '✗'}</td>
           <td style="padding:6px;">${escapeHtml(c.matchedValue || '')}</td>
-          <td style="padding:6px;text-align:center;">${c.responseBody ? `<button class="btn" style="padding:2px 8px;font-size:11px;" onclick="showResponseBody(this.dataset.body)" data-body="${escapeHtml(c.responseBody)}">查看</button>` : '-'}</td>
+          <td style="padding:6px;max-width:240px;word-break:break-all;">${(() => {
+            const f = c.matchedFile || '';
+            if (!f) return '<span style="color:var(--text-muted);">-</span>';
+            const isDefault = f === '_default.json';
+            return `<span title="命中报文文件：${escapeHtml(f)}" style="font-family:Menlo,Consolas,monospace;font-size:11px;color:${isDefault ? '#e6a23c' : 'var(--text)'};">${escapeHtml(f)}</span>` +
+              (isDefault ? ' <span style="display:inline-block;padding:0 4px;border-radius:3px;background:#fdf6ec;color:#e6a23c;font-size:10px;">兜底</span>' : '');
+          })()}</td>
+          <td style="padding:6px;text-align:center;">${c.responseBody ? `<button class="btn" style="padding:2px 8px;font-size:11px;" onclick="showResponseBody(this.dataset.body, this.dataset.file)" data-body="${escapeHtml(c.responseBody)}" data-file="${escapeHtml(c.matchedFile || '')}">查看</button>` : '-'}</td>
           <td style="padding:6px;text-align:right;">${c.costMs}ms</td>
           <td style="padding:6px;">${escapeHtml(c.client)}</td>
         </tr>`;
@@ -1109,8 +1117,8 @@ INDEX_HTML = r'''<!DOCTYPE html>
       loadCalls();
     }
 
-    function showResponseBody(text) {
-      $('modalTitle').textContent = '出参报文';
+    function showResponseBody(text, fileName) {
+      $('modalTitle').textContent = fileName ? '出参报文 · ' + fileName : '出参报文';
       let pretty = '';
       try {
         const obj = JSON.parse(text);

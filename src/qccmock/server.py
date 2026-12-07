@@ -353,6 +353,7 @@ class MockHTTPRequestHandler(BaseHTTPRequestHandler):
             source_code = result.source_code
             api_code = result.api_code
             matched_value = result.matched_value
+            matched_file = result.matched_file or ""
             auth_ok = result.auth_ok
             http_status = result.http_status
         except Exception as exc:  # pragma: no cover
@@ -366,6 +367,7 @@ class MockHTTPRequestHandler(BaseHTTPRequestHandler):
             source_code = "-"
             api_code = "-"
             matched_value = ""
+            matched_file = ""
             auth_ok = False
             http_status = 500
 
@@ -390,6 +392,7 @@ class MockHTTPRequestHandler(BaseHTTPRequestHandler):
                 "authOk": auth_ok,
                 "authSummary": auth_summary,
                 "matchedValue": matched_value,
+                "matchedFile": matched_file,
                 "ruleHit": rule_hit,
                 "client": "%s:%s" % self.client_address[:2],
                 "responseBody": resp_text,
